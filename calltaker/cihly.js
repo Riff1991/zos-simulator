@@ -12,7 +12,7 @@
     return name;
   }
   function create(data, opts) {
-    if (!data || data.format !== 'zos-cihly/1') throw new Error('Neplatná data cihliček (formát zos-cihly/1).');
+    if (!data || data.format !== 'zos-cihly/2') throw new Error('Neplatná data cihliček (formát zos-cihly/2).');
     const known = (opts && opts.klasifs) || [];
     const T = new Map(data.tiles.map(t => [t.id, t])), B = new Map(data.bricks.map(b => [b.id, b]));
     const sheetLabel = Object.fromEntries(data.skupiny.map(g => [g.id, g.label]));
@@ -48,7 +48,7 @@
     return { indikace, page, result, run, klasifikace: () => data.tiles.map(x => x.label), strip: s => String(s), group: () => '', cihly: true, KIND_LAB, T, B };
   }
   // ---------- obrazovka „Náběr případu“: klasifikace, cihličky (kritéria) a univerzální cihly ----------
-  // Cihlička = jedno kritérium bloku tabulky, nese barvu bloku. Označení cihliček jen doporučí N a posádku (vyšší barva vyhrává), nic nenastaví.
+  // Cihličky klasifikace (data.screens) = dlaždice skutečné obrazovky. Označení jen doporučí N a posádku (vyšší barva vyhrává), nic nenastaví.
   const RANK = { n1: 5, n2: 4, n2di: 3, n3: 2, n4: 1 };
   // univerzální cihly nahoře (vždy stejné). cls: u-red, u-mag, u-pink, u-yel, u-sal, u-gray, u-empty; kind = vliv na doporučení N (jen červené TANR, a DYNAMICKÁ_INDIK = možnost DI)
   // plné znění univerzálních cihel (zobrazí se pod myší); DN_BEZ_VYPROŠTĚ podle dispečera, ostatní doplněno
@@ -65,56 +65,47 @@
     { c: 'DN_S_VYPROŠTĚNÍ', cls: 'u-sal' }, { c: 'PALIATIVA', cls: 'u-gray' }, { c: 'INFO_RADA_TELEF', cls: 'u-gray' }, { c: 'VIDEOHOVOR', cls: 'u-gray' },
     { c: 'VOLÁNÍ_3.RUKA', cls: 'u-gray' }, { c: '0', cls: 'u-empty' }, { c: '0', cls: 'u-empty' }, { c: '0', cls: 'u-empty' },
   ].map((u, i) => Object.assign({ id: 'u:' + i, d: DESC[u.c] || '' }, u));
-  // šedé cihly (popisy bez vlivu na naléhavost); u některých klasifikací podle screenů, jinak výchozí sada (doplnit podle skutečných názvů)
-  // šedé cihly (popisy bez vlivu na naléhavost) se odvozují z textu kritérií klasifikace v tabulce: co se v textu zmiňuje (choroba, část těla, účastník nehody), nabídne se jako šedá cihla;
-  // u Dušnosti, Arytmie a Křečových stavů jsou navíc šedé cihly podle screenů skutečného systému
-  const DETECT = [[/epilept/i, 'EPILEPTIK'], [/diabet|hypoglyk|hyperglyk/i, 'DIABETIK'], [/CHOPN/, 'CHOPN'], [/ICHS/, 'ICHS'], [/\bICD\b|kardiovert/i, 'ICD'], [/hypertenz/i, 'HYPERTONIK'], [/astma/i, 'ASTMATIK'], [/alkohol/i, 'ALKOHOL'],
-    [/těhotenst|gravid/i, 'TĚHOTNÁ'], [/varix/i, 'VARIXY'], [/epistax/i, 'EPISTAXE'], [/meléna|hematemeza|enterorhag/i, 'GIT_KRVÁCENÍ'], [/\bPMK\b|urokatetr/i, 'PMK'], [/paliativ/i, 'PALIATIVNÍ_PAC'], [/\bGIT\b/, 'GIT'], [/\bURO\b/, 'URO'], [/\bGYN\b/, 'GYN'], [/\bDC\b/, 'DÝCHACÍ_CESTY'],
-    [/hlav[yaě]/i, 'HLAVA'], [/\bkrk/i, 'KRK'], [/hrudník/i, 'HRUDNÍK'], [/břich/i, 'BŘICHO'], [/pánv/i, 'PÁNEV'], [/zad\b|zádech|zad,/i, 'ZÁDA'], [/horn\w* končetin|paž|ruk/i, 'HK'], [/dolní\w* končetin|noh/i, 'DK'], [/končetin/i, 'HK'], [/končetin/i, 'DK'], [/chodec/i, 'CHODEC'], [/cyklist/i, 'CYKLISTA'], [/moto/i, 'MOTOCYKL'], [/polepten/i, 'POLEPTÁNÍ'], [/elektr/i, 'ELEKTR_PROUD'], [/výbuch/i, 'VÝBUCH'], [/utonut|tonut/i, 'TONUTÍ'], [/vis[ií]c|oběšen/i, 'OBĚŠENÍ'], [/hypotermi/i, 'HYPOTERMIE'], [/agres/i, 'AGRESE'], [/sebevra/i, 'SEBEVRAŽDA'], [/halucin|blud/i, 'PSYCHÓZA']];
-  // šedé cihly ze screenů (data.gray): úplný seznam se bere beze změny, neúplný se doplní z textu kritérií
-  const NOGRAY = new Set(['Převoz', 'Vstřícná jízda', 'Posouzení stavu', 'Asistence', 'Technická jízda', 'MU – MATRA 722', 'Vysoce nebezpečná nákaza (VNN)', 'Babybox']);
-  // příznak ze skutečného katalogu, který cihla zapíše do Upřesnění (cihla bez příznaku jde jako štítek do poznámky)
+  // šedé a ostatní barvy bez bloku excelu naléhavost neurčují; tyrkysová = indikace lékařského doprovodu (doporučí lékaře, N neurčuje)
+  const DOCTOR = ['RLP', 'LZS', 'RV'], ESCORT = ['RLP', 'RV', 'RZP'];   // doprovod: „RLP či RV+RZP“
+  // příznak ze skutečného katalogu, který univerzální cihla zapíše do Upřesnění (cihla bez příznaku jde jako štítek do poznámky)
   const UNIV_SYM = { 'DÍTĚ': 'Dítě', 'DOSPĚLÝ': 'Dospělý', 'TANR': 'TANR', 'TANR_NELZE': 'TANR nelze', 'DYNAMICKÁ_INDIK': 'DYNAMICKÁ INDIKACE' };
-  const GRAY_SYM = { HLAVA: 'Hlava', KRK: 'Krk', HRUDNÍK: 'Hrudník', BŘICHO: 'Břicho', PÁNEV: 'Pánev', ZÁDA: 'Záda', HK: 'Horní končetina', DK: 'Dolní končetina', ALKOHOL: 'Alkohol', DIABETIK: 'Diabetik', EPILEPTIK: 'Epileptik', CHOPN: 'CHOPN', ZLOMENINA: 'Zavřená zlomenina', RÁNA: 'Otevřené rány' };
   const cs = (a, b) => String(a).localeCompare(String(b), 'cs');
+  const crewOf = x => String((x && x.crew) || '').split(/[,+/ ]+/).filter(Boolean);
   function createIntake(data, opts) {
-    if (!data || data.format !== 'zos-cihly/1') throw new Error('Neplatná data cihliček (formát zos-cihly/1).');
-    const known = (opts && opts.klasifs) || [], byK = new Map();
-    for (const b of data.bricks) { if (!byK.has(b.klasif)) byK.set(b.klasif, []); byK.get(b.klasif).push(b); }
-    const names = [...byK.keys()].sort(cs);
-    const textOf = k => (byK.get(k) || []).map(b => b.lines.join(' ')).join(' ');
-    const chipIndex = new Map();
-    const chipsOf = k => {
-      const groups = [];
-      for (const kind of KIND_ORD) {
-        const chips = [];
-        (byK.get(k) || []).filter(b => b.kind === kind).forEach(b => b.chips.forEach((c, i) => { const x = { id: 'k:' + b.id + ':' + i, c: c.c, t: c.t, s: c.s || [], kind, crew: b.crew, n: b.n, dyn: b.dyn, cmp: b.cmp, brick: b.id }; chipIndex.set(x.id, x); chips.push(x); }));
-        if (chips.length) groups.push({ kind, chips });
-      }
-      return groups;
-    };
-    const cache = new Map();
+    if (!data || data.format !== 'zos-cihly/2') throw new Error('Neplatná data cihliček (formát zos-cihly/2).');
+    const known = (opts && opts.klasifs) || [], B = new Map(data.bricks.map(b => [b.id, b]));
+    const names = Object.keys(data.screens).sort(cs), chipIndex = new Map(), screens = new Map();
+    // dlaždice klasifikace v pořadí a barvách skutečné obrazovky; naléhavost a posádku nese blok excelu téže barvy
+    for (const k of names) screens.set(k, data.screens[k].map(x => {
+      const b = x.b ? B.get(x.b) : null;
+      const tile = { id: 'k:' + k + ':' + x.c, c: x.c, t: x.t, s: x.s || [], col: x.col, kind: b ? b.kind : null, crew: b ? b.crew : '', n: b ? b.n : null, dyn: !!(b && b.dyn), cmp: !!(b && b.cmp), doctor: x.col === 'teal', brick: b ? b.id : null };
+      chipIndex.set(tile.id, tile); return tile;
+    }));
     return {
       classifications: () => names.map(n => ({ name: n, engine: engineKlasif(n, known) })),
-      chipsFor: k => { if (!cache.has(k)) cache.set(k, { groups: chipsOf(k), gray: NOGRAY.has(k) ? [] : (() => { const g = (data.gray && data.gray[k]) || { list: [], full: false }; if (g.full) return g.list.slice(); const extra = DETECT.filter(d => d[0].test(textOf(k))).map(d => d[1]).filter(x => !g.list.includes(x)); return g.list.concat([...new Set(extra)].sort(cs)); })() }); return cache.get(k); },
+      chipsFor: k => ({ tiles: screens.get(k) || [] }),
       universal: UNIVERSAL,
-      graySym: code => GRAY_SYM[code] || '',
-      // doporučení z označených cihliček: nejvyšší barva vyhrává; vrací N, barvu a typy posádek z bloků téže barvy
+      // doporučení z označených cihliček: nejvyšší barva vyhrává; vrací N, barvu a typy posádek z bloků téže barvy, tyrkysová přidá lékaře
       evaluate(ids) {
-        let best = null;
+        let best = null, doctor = false;
         for (const id of ids) {
           let x = chipIndex.get(id); if (!x && id.startsWith('u:')) { const u = UNIVERSAL[Number(id.slice(2))]; if (u && u.kind) x = { kind: u.kind, n: u.kind === 'n1' ? 1 : 2, crew: u.kind === 'n1' ? 'RLP' : 'DI', dyn: u.kind === 'n2di', u: true }; }
-          if (x && x.kind && (!best || RANK[x.kind] > RANK[best.kind])) best = x;
+          if (!x) continue;
+          if (x.doctor) doctor = true;
+          if (x.kind && (!best || RANK[x.kind] > RANK[best.kind])) best = x;
         }
-        if (!best) return null;
-        const crew = new Set();
-        for (const id of ids) { const x = chipIndex.get(id); if (x && x.kind === best.kind) String(x.crew || '').split(/[,+/ ]+/).filter(Boolean).forEach(c => crew.add(c)); }
-        if (!crew.size) String(best.crew || '').split(/[,+/ ]+/).filter(Boolean).forEach(c => crew.add(c));
-        return { kind: best.kind, n: best.n, crew: [...crew], dyn: best.kind === 'n2di', cmp: !!best.cmp };
+        if (!best && !doctor) return null;
+        let crew = new Set();
+        if (best) {
+          for (const id of ids) { const x = chipIndex.get(id); if (x && x.kind === best.kind) crewOf(x).forEach(c => crew.add(c)); }
+          if (!crew.size) crewOf(best).forEach(c => crew.add(c));
+        }
+        if (doctor && !DOCTOR.some(c => crew.has(c))) crew = new Set(ESCORT);
+        return { kind: best ? best.kind : null, n: best ? best.n : null, crew: [...crew], dyn: !doctor && !!best && best.kind === 'n2di', cmp: !!(best && best.cmp), doctor };
       },
       chip: id => chipIndex.get(id) || null,
     };
   }
-  const api = { create, createIntake, engineKlasif, norm, KIND_LAB, KIND_ORD, UNIVERSAL, RANK, UNIV_SYM, GRAY_SYM };
+  const api = { create, createIntake, engineKlasif, norm, KIND_LAB, KIND_ORD, UNIVERSAL, RANK, UNIV_SYM };
   if (typeof module !== 'undefined') module.exports = api; else window.CT_CIHLY = api;
 })();

@@ -441,3 +441,10 @@ Podklad: 7 334 + 8 262 výjezdů posádek (surová data se nekopírují do repoz
 - **Riziko k vědomí:** podmínky Gemini API (od 23. 3. 2026) říkají, že při zpřístupnění aplikace uživatelům v EU, Švýcarsku a UK se smí používat jen placené služby; dál požadují 18+ a profesní použití. Vlastní klíč uživatele toto ustanovení výslovně neřeší.
 - **Neověřeno:** skutečný klíč a hovor (jen atrapa a odpovědi Googlu na smyšlený klíč).
 
+
+### Calltaker: dlaždice podle fotek skutečné obrazovky (1. 12. 2026, rozhodnutí uživatele; mění dřívější generování cihliček z excelu a katalogu)
+- **Všech 33 klasifikací má dlaždice přesně podle fotek** (`tools/screens_cihly.py`: kódy, barvy, pořadí). Excel dál určuje naléhavost, posádku a text pod myší podle barvy; příznaky v Upřesnění jsou z katalogu (přiřazení dlaždice → příznak jsem udělal já, k ověření).
+- **Tyrkysové dlaždice u Převozu** = indikace lékařského doprovodu: doporučí lékaře (RLP, nebo RV+RZP), naléhavost neurčují.
+- **Oranžové a olivové u Převozu, KANDIDÁT_ECPR a PODĚKOVÁNÍ** jsou jen informační.
+- **NZO – spatřená** není klasifikace, jen dlaždice NZO_SPATŘENÁ u Poruchy vědomí; v bodování se Porucha vědomí uznává.
+- **Můj odhad k ověření:** modrá PRODL_+_LÉKAŘ patří k bloku N2 RV+RZP (časové prodlení), CMP_V_TER_OKNĚ k bloku N2 RZP (specializované pracoviště); GASPING, CHRČÍ a POUŽITÍ_AED k červenému bloku Poruchy vědomí (RLP).

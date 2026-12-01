@@ -30,52 +30,61 @@ ok(C.engineKlasif('NZO - spatřená', known) === known.find(k => /NZO/.test(k)) 
 console.log('  bez ekvivalentu v generátoru (zůstane název z tabulky):', [...unmatched].join(', '));
 const nz = sp.page([first.tiles[0].id]).tiles[0], r1 = sp.result([first.tiles[0].id, nz.id]);
 ok(JSON.stringify(sp.result([first.tiles[0].id, nz.id])) === JSON.stringify(r1) && r1.cihla === true && r1.symptoms.length === 0, 'deterministické, bez příznaků a bez pravděpodobností');
-const dn = DATA.tiles.find(t => /Dopravní nehoda/.test(t.label)), dnb = sp.page([dn.id]).tiles;
+const dnt = DATA.tiles.find(t => /Dopravní nehoda/.test(t.label)), dnb = sp.page([dnt.id]).tiles;
 ok(dnb.length === 4 && dnb.some(b => b.kind === 'n1') && dnb.some(b => b.kind === 'n2') && dnb.some(b => b.kind === 'n2di') && dnb.some(b => b.kind === 'n3'), 'dopravní nehoda: červená, modrá, růžová a zelená cihla');
 
-// obrazovka Náběr případu: klasifikace, cihličky (kritéria) a doporučení podle nejvyšší barvy
+// obrazovka Náběr případu: dlaždice podle skutečné obrazovky (kódy, barvy, pořadí) a doporučení podle nejvyšší barvy
+const it = C.createIntake(DATA, { klasifs: known }), names = it.classifications().map(c => c.name);
+const tiles = k => it.chipsFor(k).tiles, codes = (k, col) => tiles(k).filter(x => x.col === col).map(x => x.c);
+const id = (k, c) => tiles(k).find(x => x.c === c).id, ev = (k, ...c) => it.evaluate(c.map(x => id(k, x)));
 {
-  const it = C.createIntake(DATA, { klasifs: known }), cl = it.classifications();
-  ok(cl.length >= 30, 'klasifikací v rozbalovači: ' + cl.length);
-  let badCode = 0, noChips = 0, ids = 0;
-  for (const c of cl) {
-    const d = it.chipsFor(c.name), codes = [];
-    for (const g of d.groups) for (const x of g.chips) { codes.push(x.c); ids++; if (x.c.length > 24 || !x.t || x.kind !== g.kind) badCode++; }
-    if (new Set(codes).size !== codes.length) badCode++;
-    if (!codes.length) noChips++;
-  }
-  ok(badCode === 0 && noChips === 0 && ids >= 150, 'každá klasifikace má cihličky s jedinečnými kódy do 24 znaků (' + ids + ' cihliček)');
-  const pick = (k, kind) => it.chipsFor(k).groups.find(g => g.kind === kind).chips[0].id;
-  const dn = 'Dopravní nehoda', red = pick(dn, 'n1'), blue = pick(dn, 'n2'), pink = pick(dn, 'n2di'), green = pick(dn, 'n3');
-  ok(it.evaluate([green, blue, red]).n === 1 && it.evaluate([green, blue, red]).kind === 'n1', 'červená vyhrává nad modrou a zelenou (N1)');
-  ok(it.evaluate([green, blue]).n === 2 && it.evaluate([green, pink]).kind === 'n2di' && it.evaluate([green, pink]).dyn === true, 'modrá > růžová DI > zelená; růžová je jen možnost dynamiky');
-  ok(it.evaluate([blue, pink]).kind === 'n2' && !it.evaluate([blue, pink]).dyn, 'modrá N2 vyhrává nad růžovou');
+  ok(names.length === 33 && ['Ostatní', 'Baby box', 'VNN', 'MU - MATRA 722', 'Zvracení/průjem'].every(x => names.includes(x)) && !names.includes('NZO – spatřená'), 'klasifikací v rozbalovači: ' + names.length + ', názvy jako ve skutečném systému');
+  const all = names.flatMap(tiles), KIND = { red: 'n1', blue: 'n2', mag: 'n2di', green: 'n3' };
+  ok(all.length === 487, 'dlaždic klasifikací: ' + all.length);
+  ok(names.every(k => new Set(tiles(k).map(x => x.c)).size === tiles(k).length) && all.every(x => x.c.length <= 24 && x.t && x.kind === (KIND[x.col] || null)), 'jedinečné kódy, text pod myší a barva odpovídá bloku tabulky (ostatní barvy bez naléhavosti)');
+  ok(['Ostatní', 'Technická jízda', 'VNN'].every(k => tiles(k).length === 0) && it.chipsFor('neznámá').tiles.length === 0, 'Ostatní, Technická jízda a VNN mají jen univerzální cihly');
+}
+{
+  const dn = 'Dopravní nehoda', red = 'AMPUTACE_KONČET', blue = 'KATAPULT_Z_VOZI', pink = 'ROTACE_PŘES_STŘ', green = 'KOMOCE_MOZKU';
+  ok(ev(dn, green, blue, red).n === 1 && ev(dn, green, blue, red).kind === 'n1', 'červená vyhrává nad modrou a zelenou (N1)');
+  ok(ev(dn, green, blue).n === 2 && ev(dn, green, pink).kind === 'n2di' && ev(dn, green, pink).dyn === true, 'modrá > růžová DI > zelená; růžová je jen možnost dynamiky');
+  ok(ev(dn, blue, pink).kind === 'n2' && !ev(dn, blue, pink).dyn, 'modrá N2 vyhrává nad růžovou');
   ok(it.evaluate([]) === null && it.evaluate(['u:5']) === null && it.evaluate(['u:0']).n === 1, 'bez cihličky žádné doporučení; TANR doporučí N1; poznámkové cihly nic nedoporučí');
-  ok(it.evaluate([red]).crew.length > 0 && it.universal.length === 24, 'doporučení nese typ posádky; univerzálních cihel je 24');
-  ok(it.classifications().find(x => x.name === 'NZO – spatřená').engine === known.find(k => /NZO/.test(k)), 'klasifikace z tabulky se mapuje na klasifikaci generátoru');
+  ok(ev(dn, red).crew.length > 0 && it.universal.length === 24 && ev(dn, 'HLAVA') === null, 'doporučení nese typ posádky; šedá nic nedoporučí; univerzálních cihel je 24');
+  ok(['Intoxikace', 'Porucha vědomí', 'Oběšení', 'Tonutí'].every(k => ev(k, 'AVPU-A').n === 3 && ev(k, 'AVPU-P').kind === 'n2di'), 'AVPU-A je zelená a AVPU-P růžová (dřív doporučovaly N1)');
+  ok(ev('Porucha vědomí', 'CHRČÍ').n === 1 && ev('Porucha vědomí', 'NZO_SPATŘENÁ').crew.join() === 'RLP,LZS', 'CHRČÍ je červená; NZO_SPATŘENÁ doporučí RLP a LZS');
+}
+{
+  const p = 'Převoz';
+  ok(codes(p, 'teal').length === 14 && codes(p, 'teal').every(c => { const r = ev(p, c); return r.doctor && r.n === null && !r.dyn && r.crew.join() === 'RLP,RV,RZP'; }), 'tyrkysové dlaždice doporučí lékaře (RLP či RV+RZP), naléhavost neurčují');
+  ok(ev(p, 'CMP_V_TER_OKNĚ').crew.join() === 'RZP' && ev(p, 'CMP_V_TER_OKNĚ', 'UPV_ANO').n === 2 && ev(p, 'CMP_V_TER_OKNĚ', 'UPV_ANO').crew.join() === 'RLP,RV,RZP', 'doprovod přebije posádku bez lékaře, N zůstane z modré');
+  ok(ev(p, 'PRODL_+_LÉKAŘ', 'UPV_ANO').crew.join() === 'RV,RZP', 'blok s lékařem si posádku ponechá');
+  const info = [...[...codes(p, 'orange'), ...codes(p, 'olive')].map(c => [p, c]), ['Porucha vědomí', 'KANDIDÁT_ECPR'], ['Jiné', 'PODĚKOVÁNÍ']];
+  ok(info.length === 10 && info.every(([k, c]) => ev(k, c) === null), 'oranžové, olivové, ECPR a poděkování jsou jen informační');
+  ok(tiles(p).map(x => x.col).filter((v, i, a) => v !== a[i - 1]).join() === 'orange,teal,blue,olive,orange,gray', 'Převoz: pořadí barev jako na obrazovce');
 }
 // příznaky z katalogu: Upřesnění tvoří skutečné příznaky, ne text cihly
 {
-  const it = C.createIntake(DATA, { klasifs: known }), all = [];
-  for (const k of it.classifications()) for (const g of it.chipsFor(k.name).groups) for (const x of g.chips) all.push(x);
-  const withS = all.filter(x => x.s.length).length;
-  ok(withS > 70 && withS < all.length, 'cihličky s příznakem z katalogu: ' + withS + ' z ' + all.length);
+  const all = names.flatMap(tiles), withS = all.filter(x => x.s.length).length;
+  ok(withS > 450 && withS < all.length, 'dlaždice s příznakem z katalogu: ' + withS + ' z ' + all.length);
   const cat = require(path.join(R, 'src/symptoms.json')).symptomCatalog.map(x => x.replace(/^[^A-Za-zÀ-ž0-9]+/, '').trim().toLowerCase());
-  ok(all.every(x => x.s.every(n => cat.includes(n.toLowerCase()))), 'každý příznak cihličky existuje v katalogu příznaků');
-  const dn = it.chipsFor('Dopravní nehoda').groups.flatMap(g => g.chips);
-  ok(dn.some(x => x.c === 'AVPU-A' && x.s.join() === 'AVPU-A') && dn.some(x => x.s.includes('Otevřené rány')) && dn.some(x => x.s.includes('Poúrazová zmatenost')), 'AVPU-A, Otevřené rány a Poúrazová zmatenost jsou příznaky cihliček');
-  ok(it.graySym('HLAVA') === 'Hlava' && it.graySym('HK') === 'Horní končetina' && it.graySym('ASTMATIK') === '', 'šedé cihly mapují na příznaky (neznámé jdou do poznámky)');
+  ok(all.every(x => x.s.every(n => cat.includes(n.toLowerCase()))), 'každý příznak dlaždice existuje v katalogu příznaků');
+  const sym = (k, c) => tiles(k).find(x => x.c === c).s.join();
+  ok(sym('Dopravní nehoda', 'AVPU-A') === 'AVPU-A' && sym('Dopravní nehoda', 'OTEVŘENÉ_RÁNY') === 'Otevřené rány' && sym('Dopravní nehoda', 'HK') === 'Horní končetina' && sym('Intoxikace', 'HOUBY') === '', 'příznaky barevných i šedých dlaždic (bez příznaku jdou do poznámky)');
 }
-// přesné sady podle screenů skutečné obrazovky (kódy, barvy, počty a pořadí)
+// přesné sady podle fotek skutečné obrazovky
 {
-  const it = C.createIntake(DATA, { klasifs: known }), codes = (k, kind) => it.chipsFor(k).groups.filter(g => g.kind === kind).flatMap(g => g.chips.map(c => c.c));
-  const cnt = k => it.chipsFor(k).groups.reduce((a, g) => a + g.chips.length, 0);
-  ok(cnt('Křečové stavy') === 11 && cnt('Arytmie') === 11 && cnt('Dušnost') === 12 && cnt('Trauma') === 34 && cnt('Dopravní nehoda') === 34, 'počty cihliček odpovídají screenům (11, 11, 12, 34, 34)');
-  ok(codes('Křečové stavy', 'n2').join() === 'KŘEČE_FEBRILNÍ,KŘEČE_NEZNÁMÉ,KŘEČE_V_GRAVIDI,PO_KŘ_NEPROBÍRÁ,OPAK_KŘEČ_STAV' && codes('Křečové stavy', 'n2di').join() === 'KŘEČE_EPILEPTIK' && codes('Křečové stavy', 'n3').join() === 'AVPU-A,AVPU-V,PO_KŘ_PROBÍRÁ,PO_KŘ_EPILEPTI,TETANIE', 'Křečové stavy: modré, růžová a zelené jako na screenu');
-  ok(codes('Dušnost', 'n1').join() === 'DUŠ_POUZE_SLOVO,DUŠ_NEMŮŽ_MLUVI,SpO2_<74%' && codes('Dušnost', 'n2di').join() === 'DUŠ_UDRŽÍ_KONVE,SpO2_82-93%,DUŠ_VOL_3.RUKA', 'Dušnost: červené a růžové jako na screenu');
-  ok(it.chipsFor('Dušnost').gray.join() === 'ASPIRACE,ASTMATIK,DIABETIK,HYPERTONIK,CHOPN,KARDIAK,DDOT' && it.chipsFor('Arytmie').gray.join() === 'HYPERTONIK,KARDIAK', 'šedé cihly Dušnosti a Arytmie přesně podle screenu');
-  ok(codes('Arytmie', 'n1').join() === 'AS_<_30_MIN,AS_>_200_MIN,ICD_VÝBOJ_OPAK' && codes('Arytmie', 'n3').join() === 'AS_NEPRAV_VNÍMA,BEZ_ZÁVAŽ_PŘÍZN,PALPIT_NEZÁVAŽN', 'Arytmie: červené a zelené jako na screenu');
-  ok(codes('Trauma', 'n2di').join() === 'AVPU-P,POÚRAZ_ZMATENOS,ZÁVA_KRV_Z_KONČ' && codes('Dopravní nehoda', 'n2di').join() === 'AVPU-P,POÚRAZ_ZMATENOS,ROTACE_PŘES_STŘ,ZÁVA_KRV_Z_KONČ', 'Trauma a Dopravní nehoda: růžové jako na screenech');
-  ok(it.chipsFor('Trauma').groups.every(g => g.chips.every(c => c.t && c.t.length > 3)), 'každá cihla má plné znění z excelu pro popisek pod myší');
+  ok(codes('Křečové stavy', 'blue').join() === 'KŘEČE_FEBRILNÍ,KŘEČE_NEZNÁMÉ,KŘEČE_V_GRAVIDI,PO_KŘ_NEPROBÍRÁ,OPAK_KŘEČ_STAV' && codes('Křečové stavy', 'mag').join() === 'KŘEČE_EPILEPTIK' && codes('Křečové stavy', 'green').join() === 'AVPU-A,AVPU-V,PO_KŘ_PROBÍRÁ,PO_KŘ_EPILEPTI,TETANIE', 'Křečové stavy: modré, růžová a zelené');
+  ok(codes('Dušnost', 'gray').join() === 'ASPIRACE,ASTMATIK,DIABETIK,HYPERTONIK,CHOPN,KARDIAK,DDOT' && codes('Arytmie', 'red').join() === 'AS_<_30_MIN,AS_>_200_MIN,ICD_VÝBOJ_OPAK', 'Dušnost a Arytmie');
+  ok(['Trauma', 'Dopravní nehoda'].map(k => tiles(k).length).join() === '69,66' && codes('Trauma', 'gray').length === 35 && codes('Dopravní nehoda', 'gray').length === 32, 'Trauma a Dopravní nehoda včetně všech šedých');
+  ok(codes('MU - MATRA 722', 'red').length === 19 && codes('Vstřícná jízda', 'gray').join() === 'NAPROTI_RZP,NAPROTI_RLP,RV_NAPROTI_RZP', 'MU a Vstřícná jízda');
+}
+// bodování: každou klasifikaci generátoru jde na obrazovce vybrat (přímo nebo přes uznaný ekvivalent)
+{
+  const src = require('fs').readFileSync(path.join(R, 'src/sim-calltaker.js'), 'utf8').split(/\r?\n/).filter(l => /^(const ctNorm|const CT_KLASIF_ALIAS|function ctKlasifOk)/.test(l)).join('\n');
+  const klasifOk = new Function(src + '\nreturn ctKlasifOk;')();
+  const chybi = known.filter(k => !it.classifications().some(c => klasifOk(c.engine, k)));
+  ok(chybi.length === 0, 'všechny klasifikace generátoru jdou vybrat' + (chybi.length ? ': chybí ' + chybi.join(', ') : ''));
+  ok(klasifOk('Porucha vědomí', 'NZO – spatřená') && !klasifOk('Dušnost', 'NZO – spatřená'), 'u spatřené NZO se uznává Porucha vědomí');
 }
 console.log(fail ? 'SELHALO: ' + fail : 'cihly test OK'); process.exit(fail ? 1 : 0);

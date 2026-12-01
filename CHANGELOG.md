@@ -8,6 +8,14 @@ Formát: nejnovější verze nahoře. Každá verze má balíček pro Mac v sekc
 
 ---
 
+## v0.41.0 – 2026-12-01
+- **Dlaždice všech klasifikací přesně podle skutečné obrazovky:** 33 klasifikací se stejnými kódy, barvami a pořadím (dosud jen Dušnost, Arytmie, Křečové stavy a částečně Trauma a Dopravní nehoda). Přibyla klasifikace Ostatní; názvy jsou jako v systému (Baby box, VNN, MU - MATRA 722, Zvracení/průjem). Ostatní, Technická jízda a VNN mají jen univerzální cihly.
+- **Opravená doporučení naléhavosti:** AVPU-A u Intoxikace, Poruchy vědomí, Oběšení a Tonutí už nedoporučí N1 (je zelená, AVPU-P růžová); CHRČÍ a POUŽITÍ_AED u Poruchy vědomí jsou červené.
+- **Převoz:** tyrkysové dlaždice (indikace lékařského doprovodu) orámují posádku s lékařem (RLP, nebo RV+RZP); oranžové a olivové jsou jen informační, stejně jako KANDIDÁT_ECPR a PODĚKOVÁNÍ.
+- **NZO – spatřená** už není samostatná klasifikace: je to dlaždice NZO_SPATŘENÁ u Poruchy vědomí a u takového případu se Porucha vědomí hodnotí jako správná.
+
+---
+
 ## v0.40.1 – 2026-11-25
 - **Hlas zdarma pro každého, tři kroky při prvním spuštění.** Menu Calltaker ukáže bez uloženého klíče průvodce: tlačítko „Získat klíč zdarma“ (Google AI Studio), pole pro vložení klíče a „Ověřit klíč a mikrofon“. Po vložení se ověří samo skutečným hlasovým spojením a chybu popíše srozumitelně (neplatný klíč, zakázaný nebo chybějící mikrofon, vyčerpaný limit, síť). Ověřený klíč se uloží a průvodce se už neukazuje.
 - **Bez klíče se směna nespustí omylem němá:** první klik jen upozorní, že volající nebude mluvit.

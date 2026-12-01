@@ -12,7 +12,7 @@ const ctRng = seed => { let a = (Number(seed) >>> 0) ^ 0x9e3779b9; return () => 
 const ctShift = (lat, lon, d, ang) => ({ lat: lat + d * Math.cos(ang) / 111320, lon: lon + d * Math.sin(ang) / (111320 * Math.cos(lat * Math.PI / 180)) });
 const ctJaccard = (a, b) => { const A = new Set(a), B = new Set(b); if (!A.size && !B.size) return 1; let i = 0; for (const x of A) if (B.has(x)) i++; return i / (A.size + B.size - i); };
 // klasifikace zadaná podle pavouka x klasifikace generátoru: stejný název, nebo ekvivalent (v tabulce není Resuscitace, Pediatrické stavy ani Amputace jako samostatná klasifikace)
-const CT_KLASIF_ALIAS = { resuscitace: ['nzo spatrena', 'porucha vedomi'], 'pediatricke stavy': '*', amputace: ['trauma', 'dopravni nehoda'] };
+const CT_KLASIF_ALIAS = { resuscitace: ['nzo spatrena', 'porucha vedomi'], 'nzo spatrena': ['porucha vedomi'], 'pediatricke stavy': '*', amputace: ['trauma', 'dopravni nehoda'] };
 function ctKlasifOk(typed, truth) { const a = ctNorm(typed), b = ctNorm(truth); if (!a || a === b) return true; const al = CT_KLASIF_ALIAS[b]; return al === '*' || (Array.isArray(al) && al.includes(a)); }
 // začátek hovoru pro měření času: spojení hlasu (talkAt), jinak zvednutí; čekání na spojení nejde na vrub hráče
 const ctT0 = call => (call.talkAt != null ? call.talkAt : call.pickedAt);

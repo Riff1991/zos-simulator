@@ -6,6 +6,7 @@ Použití:  python tools/build_cihly.py "cesta/A_1 Klasifikační systém.xlsx" 
 List = skupina (STAV, DĚJ, OSTATNÍ). Žlutá buňka ve sloupci A = dlaždice indikace (např. DUŠNOST).
 Cihla = sloučená buňka ve sloupci D (naléhavost): řádky textu ze sloupce B, klasifikace (C), naléhavost (D), posádka (E).
 Barva cihly se čte z výplně buňky D: červená N1, modrá N2 (RLP), růžová N2 (DI = dynamická indikace), zelená N3, fialová/šedá N4.
+Dlaždice na obrazovce „Náběr případu“ (kódy, barvy, pořadí) určuje tools/screens_cihly.py (přepis fotek skutečné obrazovky).
 Soubor obsahuje jen text klasifikace (žádná osobní data). Bez závislostí mimo standardní knihovnu.
 """
 import json, re, sys, unicodedata, zipfile, xml.etree.ElementTree as ET
@@ -78,8 +79,9 @@ def join_lines(lines):
 def pretty(s):
     """VELKÁ PÍSMENA z tabulky → čitelný název (zkratky zůstávají)."""
     s = clean(s)
-    fixed = {'ZVR/PRŮ': 'Zvracení / průjem', 'ZVRACENÍ/ PRŮJEM': 'Zvracení / průjem', 'BB': 'Babybox', 'BABYBOX': 'Babybox', 'VNN': 'Vysoce nebezpečná nákaza (VNN)',
-             'JINÉ': 'Jiné', 'VSTŘ. JÍZDA': 'Vstřícná jízda', 'MU - MATRA 722': 'MU – MATRA 722', 'NZO - spatřená': 'NZO – spatřená', 'SEKUNDÁRNÍ PŘEVOZ': 'Sekundární převoz'}
+    fixed = {'ZVR/PRŮ': 'Zvracení/průjem', 'ZVRACENÍ/ PRŮJEM': 'Zvracení/průjem', 'Zvracení / průjem': 'Zvracení/průjem', 'BB': 'Baby box', 'BABYBOX': 'Baby box', 'Babybox': 'Baby box',
+             'Vysoce nebezpečná nákaza (VNN)': 'VNN', 'JINÉ': 'Jiné', 'VSTŘ. JÍZDA': 'Vstřícná jízda', 'MU – MATRA 722': 'MU - MATRA 722', 'NZO - spatřená': 'NZO – spatřená',
+             'SEKUNDÁRNÍ PŘEVOZ': 'Sekundární převoz'}  # názvy jako ve skutečném systému
     if s in fixed:
         return fixed[s]
     keep = {'CMP', 'CZS', 'NZO', 'MU', 'MATRA', 'ZOS', 'VNN', 'PČR'}
@@ -103,58 +105,6 @@ def fill_kind(fill, n, crew):
 
 
 
-STOP = set('a i nebo je se s v z na do po bez ze že pro při který která které jako u o k ve od ale být byl byla tj'.split())
-WORDS = {'objektivizovaná': 'OBJ', 'objektivizovaný': 'OBJ', 'objektiviz.': 'OBJ', 'dušnost': 'DUŠ', 'dušnosti': 'DUŠ', 'zjištění': '', 'pacient': 'PAC', 'pacienta': 'PAC',
-         'krvácení': 'KRV', 'nezastavitelné': 'NEZAST', 'masivní': 'MAS', 'závažné': 'ZÁVAŽ', 'závažný': 'ZÁVAŽ', 'rozsáhlé': 'ROZS', 'popáleniny': 'POPÁL', 'zlomenina': 'ZLOM',
-         'otevřená': 'OTEVŘ', 'otevřené': 'OTEVŘ', 'poranění': 'PORAN', 'perforační': 'PERFO', 'končetin': 'KONČ', 'končetiny': 'KONČ', 'vozidlem': 'VOZ', 'vozidla': 'VOZ',
-         'porucha': 'PORUCHA', 'poruchy': 'PORUCHY', 'vědomí': 'VĚDOMÍ', 'bolest': 'BOLEST', 'bolesti': 'BOLEST', 'schopen': 'SCHOPEN', 'říci': '', 'pouze': 'POUZE', 'nemůže': 'NEMŮŽE',
-         'vůbec': '', 'mluvit': 'MLUVIT', 'trvající': 'TRVAJÍCÍ', 'hodin': 'HOD', 'hodiny': 'HOD', 'několik': 'NĚKOL', 'minut': 'MIN', 'minuty': 'MIN', 'nezávažného': 'NEZÁVAŽ',
-         'bez': 'BEZ', 'známek': 'ZNÁMEK'}
-
-
-def abbr(t):
-    """Krátký kód cihly ve stylu obrazovky (VELKÁ_PÍSMENA_S_PODTRŽÍTKY). Skutečné názvy lze později přepsat ručně."""
-    t = re.sub(r'^\(?\s*NEBO\s*:?\s*\)?\s*', '', t, flags=re.I)
-    t = re.sub(r'^zji[sš]t\w+\s+', '', t, flags=re.I)  # „Zjištěná SpO2 …“ → „SpO2 …“
-    m = re.match(r'SpO2\s*(pod|nad)?\s*(\d+)(?:\s*-\s*(\d+))?\s*%', t, flags=re.I)
-    if m:
-        return 'SpO2_' + ('<' if (m.group(1) or '').lower() == 'pod' else '>' if (m.group(1) or '').lower() == 'nad' else '') + m.group(2) + ('-' + m.group(3) if m.group(3) else '') + '%'
-    out = []
-    for w in re.findall(r'\S+', t):
-        w = w.strip('.,;:()')
-        lw = w.lower()
-        if not lw or lw in STOP or lw in ('-', '=', '–', '/'):
-            continue
-        w2 = WORDS.get(lw, w.upper())
-        if not w2:
-            continue
-        if out and len('_'.join(out + [w2])) > 21:
-            break
-        out.append(w2)
-        if len('_'.join(out)) >= 15:
-            break
-    return ('_'.join(out) or 'KRITÉRIUM')[:24]
-
-
-# vzory textu kritéria → příznak ze skutečného katalogu (src/symptoms.json); cihlička bez shody se zapíše jen jako #štítek do poznámky
-SYMPAT = [
-    (r'AVPU-A', 'AVPU-A'), (r'AVPU-V', 'AVPU-V'), (r'AVPU-P', 'AVPU-P'), (r'AVPU-U', 'AVPU-U'),
-    (r'při vědomí', 'při vědomí'), (r'reaguje na bolest', 'reaguje na bolest'), (r'poúrazov\w* zmatenost', 'Poúrazová zmatenost'),
-    (r'komoční syndrom', 'Komoční syndrom'), (r'psychick\w* otřes', 'Psychický otřes'),
-    (r'otevřen\w* zlomenin', 'Otevřená zlomenina'), (r'zavřen\w* zlomenin', 'Zavřená zlomenina'), (r'zlomenina 2 a více dlouhých', 'Zlomenina 2 dlouhých kostí (femur, humerus, tibie)'),
-    (r'otevřen\w* rán', 'Otevřené rány'),
-    (r'závažn\w* krvácení z končetin', 'Závažné krvácení z končetin'), (r'nezávažn\w* krvácení z končetin|ošetřiteln\w* poranění', 'Nezávažné krvácení z končetin'),
-    (r'masivn\w* nezastavitelné krvácení', 'Masivní krvácení nezastavitelné'), (r'pokračující nezastavitelné krvácení', 'Pokračující krvácení většího rozsahu nezastavitelné'),
-    (r'paréz|brnění končetin', 'Paréza/brnění končetin'),
-    (r'dušnost', 'Dušnost'), (r'bolest hrudníku', 'Bolest hrudníku'),
-    (r'epileptik', 'Epileptik'), (r'diabetik', 'Diabetik'), (r'alkohol', 'Alkohol'),
-    (r'křeče febrilní|febrilní křeče', 'Křeče febrilní'), (r'křeče v těhotenství|křeče v gravid', 'Křeče v souvislosti s graviditou'),
-    (r'\bnedýchá\b', 'nedýchá'), (r'\bdýchá\b', 'dýchá'), (r'gasping', 'Gasping'),
-    (r'prekolaps|předkolaps', 'Prekolaps'), (r'po kolapsu|stav po kolapsu', 'Po kolapsu'), (r'opakovan\w* kolabuje', 'Opakovaný kolaps'),
-    (r'výboj', 'ICD výboj (kardioverter)'),
-]
-
-
 def load_catalog():
     import os
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'symptoms.json')
@@ -169,225 +119,47 @@ def load_catalog():
 CATALOG = load_catalog()
 
 
-def symptoms_of(text):
-    """Příznaky z katalogu, které text kritéria obsahuje (v pořadí výskytu, bez duplicit)."""
-    found = []
-    for rx, name in SYMPAT:
-        m = re.search(rx, text, flags=0 if rx.startswith('AVPU') else re.I)
-        real = CATALOG.get(name.lower())
-        if m and real and real not in [f[1] for f in found]:
-            found.append((m.start(), real))
-    return [n for _, n in sorted(found)]
+COLOR_KIND = {'red': 'n1', 'blue': 'n2', 'mag': 'n2di', 'green': 'n3'}  # barvy dlaždic, které nesou blok excelu (naléhavost, posádka)
 
 
-# Cihlička na obrazovce = jeden příznak z katalogu; znak před názvem v katalogu říká, ke které klasifikaci patří
-# (§ křeče, - arytmie, _ hrudník a dušnost, ° krvácení, ! CMP, $ porucha vědomí, : psychika …). Barva = blok excelu, jehož text příznak popisuje; bez shody = šedá.
-GROUPS = {
-    'Arytmie': '-', 'Bolest': '*', 'Bolesti na hrudi': '_', 'CMP': '!', 'CZS': '[', 'Gynekologické stavy': '\\', 'Horečka': '(', 'Hypertenze': '/', 'Intoxikace': '^',
-    'Neúrazové krvácení': '°', 'Oběšení': '>', 'Popálení, poleptání': ']', 'Porucha vědomí': '$', 'Psychiatrické stavy': ':', 'Tonutí': '¨', 'Zvracení / průjem': ')',
-    'NZO – spatřená': '@', 'Neurologické stavy': '+!',
-}
-NAMEFILTER = {'Diabetické stavy': r'glyk|diabet', 'Alergické reakce': r'alerg|anafyl|otok|kopřiv|výsyp'}
-ABBR = [('dušnost', 'DUŠ'), ('krvácení', 'KRVÁC'), ('nezastavitelné', 'NEZAST'), ('opakovaný', 'OPAK'), ('opakovaná', 'OPAK'), ('závažné', 'ZÁVAŽ'), ('závažný', 'ZÁVAŽ'), ('příznaky', 'PŘÍZN'), ('bez', 'BEZ'),
-        ('ověřená', 'OVĚŘ'), ('ověřená', 'OVĚŘ'), ('trvající', 'TRVAJ'), ('několik', 'NĚKOL'), ('hodin', 'HOD'), ('končetiny', 'KONČ'), ('končetin', 'KONČ'), ('v souvislosti s', 'S'), ('onemocnění', 'ONEMOC')]
-
-
-SYN = [('akce srdeční', 'TF'), ('tepů/min', 'min'), ('příznaků', 'projevů'), ('příznaky', 'projevy'), ('graviditou', 'těhotenství'), ('graviditě', 'těhotenství'), ('onemocnění', 'nemoc'),
-       ('větší', 'většího'), ('kolabující', 'kolaps'), ('alterující', 'alterace')]
-
-
-def _syn(text):
-    t = text
-    for a, b in SYN:
-        t = re.sub(a, a + ' ' + b, t, flags=re.I)
-    return t
-
-
-def _stems(text):
-    import unicodedata
-    t = unicodedata.normalize('NFD', text.lower()).encode('ascii', 'ignore').decode()
-    return {w[:5] for w in re.findall(r'[a-z0-9]{3,}', t)}
-
-
-def _code(name):
-    n = name
-    for a, b in ABBR:
-        n = re.sub(r'\b' + a + r'\b', b, n, flags=re.I)
-    c = re.sub(r'[^\wÀ-ž<>%/.-]+', '_', n.strip()).strip('_').upper()
-    return c if len(c) <= 22 else c[:22].rstrip('_')
-
-
-def catalog_chips(bricks):
-    """Cihličky klasifikací bez screenu z příznaků katalogu (skupina podle znaku), barva podle shody s textem bloků excelu."""
+def apply_screens(tiles, bricks):
+    """Obrazovka každé klasifikace: dlaždice v pořadí a barvách podle screens_cihly.py, text pod myší z excelu, příznaky z katalogu."""
     import os
-    raw = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'symptoms.json'), encoding='utf-8'))['symptomCatalog']
-    out = {}
-    for klasif in sorted({b['klasif'] for b in bricks}):
-        if klasif in GROUPS:
-            names = []
-            for x in raw:
-                if x[:1] in GROUPS[klasif]:
-                    n = re.sub(r'^[^A-Za-zÀ-ž0-9]+', '', x).strip()
-                    if n not in names:
-                        names.append(n)
-        elif klasif in NAMEFILTER:
-            names = []
-            for x in raw:
-                n = re.sub(r'^[^A-Za-zÀ-ž0-9]+', '', x).strip()
-                if re.search(NAMEFILTER[klasif], n, re.I) and n not in names:
-                    names.append(n)
-        else:
-            continue
-        bs = [b for b in bricks if b['klasif'] == klasif]
-        texts = [(b, ' '.join(b['lines'])) for b in bs]
-        chips = {b['id']: [] for b in bs}
-        gray = []
-        for n in names:
-            if re.match(r'AVPU-', n) and not any(n in t for _, t in texts) and not (n in ('AVPU-A', 'AVPU-V') and sum(1 for z in names if z.startswith('AVPU-')) == 2):
-                continue   # AVPU jen když ho kritéria zmiňují, nebo skupina nabízí právě A a V (jako u křečí)
-            st = _stems(_syn(n)) - {'bez', 'jina', 'jine'}
-            best, bscore, bline = None, 0.0, ''
-            for b, t in texts:
-                ts = _stems(t)
-                if st and len(st & _stems(_syn(t))) / len(st) > bscore:
-                    bscore, best = len(st & _stems(_syn(t))) / len(st), b
-            if best is not None and bscore >= 0.5:
-                line = max(best['lines'], key=lambda l: len(st & _stems(_syn(l))))
-                chips[best['id']].append({'c': _code(n), 't': line, 's': [n]})
-            else:
-                gray.append(_code(n))
-        out[klasif] = (chips, gray)
-    return out
-
-
-GRAY_FORCE = r'hypertonik|kardiak|diabetik|astmatik|epileptik|chopn|alkohol|aspirace|oxygenoterapie|volání z (3\.|třetí) ?ruky|^pčr$|^hzs$|osobní auto|nákladní|autobus|motocykl|cyklist|chodec'
-
-
-def profile_chips(bricks):
-    """Cihličky z výjezdů (leden a červenec 2026, src/symptoms.json): slovník = příznaky, které se u klasifikace skutečně zaklikávají (podíl v kombinacích),
-    barva = blok excelu klasifikace, jehož text příznak popisuje; bez shody podle toho, při jaké naléhavosti se v datech příznak nejčastěji vyskytuje; jinak šedá."""
-    import os, unicodedata
-    S = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'symptoms.json'), encoding='utf-8'))
-    cat, prof = S['symptomCatalog'], S['symptomProfiles']
-    nrm = lambda x: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', x.lower()).encode('ascii', 'ignore').decode()).strip()
-    keys = {nrm(k): k for k in prof}
-    strip_ = lambda x: re.sub(r'^[^A-Za-zÀ-ž0-9]+', '', x).strip()
-    skip = {'dospělý', 'dítě', 'dynamická indikace', 'gasping', 'tanr', 'tanr nelze', 'nedýchá', 'dýchá', 'při vědomí', 'reaguje na bolest', 'reaguje na oslovení', 'bezvědomí'}
-    out = {}
-    for klasif in sorted({b['klasif'] for b in bricks}):
-        pk = keys.get(nrm(klasif)) or keys.get(nrm(klasif.replace('–', '-')))
-        if not pk:
-            continue
-        W = 0.0
-        tot, byN, dyn = {}, {}, {}
-        for nn in ('N1', 'N2', 'N3'):
-            for ids, cnt in prof[pk].get(nn, []):
-                names = [strip_(cat[i]) for i in ids]
-                isdyn = any(n.lower() == 'dynamická indikace' for n in names)
-                W += cnt
-                for n in set(names):
-                    if n.lower() in skip or cat[ids[names.index(n)]][:1] == '#':
-                        continue
-                    tot[n] = tot.get(n, 0) + cnt
-                    byN.setdefault(n, {'N1': 0, 'N2': 0, 'N3': 0})[nn] += cnt
-                    if isdyn and nn == 'N2':
-                        dyn[n] = dyn.get(n, 0) + cnt
-        bs = [b for b in bricks if b['klasif'] == klasif]
-        texts = [(b, ' '.join(b['lines'])) for b in bs]
-        names = [n for n, c in sorted(tot.items(), key=lambda x: -x[1]) if c / W >= 0.012][:30] if W else []
-        grp = [strip_(x) for x in cat if GROUPS.get(klasif) and x[:1] in GROUPS[klasif] and strip_(x).lower() not in skip]   # celá skupina klasifikace v katalogu (i vzácné příznaky)
-        names = list(dict.fromkeys(names + grp))[:40]
-        chips = {b['id']: [] for b in bs}
-        gray = []
-        for n in names:
-            if re.match(r'AVPU-', n) and not any(n in t for _, t in texts):
-                continue
-            st = _stems(_syn(n)) - {'bez', 'jina', 'jine'}
-            best, bscore = None, 0.0
-            for b, t in texts:
-                sc = len(st & _stems(_syn(t))) / len(st) if st else 0
-                if sc > bscore:
-                    bscore, best = sc, b
-            kind = None
-            if re.search(GRAY_FORCE, n, re.I) and not (best is not None and bscore >= 0.8):
-                tgt = None
-            elif best is not None and bscore >= 0.5:
-                tgt = best
-            elif tot.get(n, 0) / (W or 1) < 0.03:
-                tgt = None
-            else:
-                d = byN.get(n) or {'N1': 0, 'N2': 0, 'N3': 0}; t3 = sum(d.values()) or 1
-                dom = max(d, key=d.get)
-                if sum(d.values()) and d[dom] / t3 >= 0.75:
-                    want = {'N1': 'n1', 'N2': 'n2di' if dyn.get(n, 0) / (d['N2'] or 1) > 0.5 else 'n2', 'N3': 'n3'}[dom]
-                    tgt = next((b for b in bs if b['kind'] == want), None)
-                else:
-                    tgt = None
-            if tgt is None:
-                gray.append(_code(n))
-                continue
-            line = max(tgt['lines'], key=lambda l: len(st & _stems(_syn(l))))
-            chips[tgt['id']].append({'c': _code(n), 't': line, 's': [n]})
-        # kódy jsou v rámci klasifikace jedinečné
-        seen = {}
-        def uniq(c):
-            seen[c] = seen.get(c, 0) + 1
-            return c if seen[c] == 1 else c[:20] + '_' + str(seen[c])
-        for lst in chips.values():
-            for ch in lst:
-                ch['c'] = uniq(ch['c'])
-        gray = [uniq(g) for g in gray]
-        out[klasif] = (chips, gray)
-    return out
-
-
-def apply_screens(bricks):
-    """Klasifikace, které máme ze screenů skutečné obrazovky, dostanou přesně jejich sadu cihliček (kódy, barvy, pořadí); text je z excelu."""
-    import os, sys
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from screens_cihly import SCREEN
-    for klasif, kinds in SCREEN.items():
-        bs = [b for b in bricks if b['klasif'] == klasif]
-        if not bs:
-            print('chybí klasifikace', klasif)
-            continue
-        for b in bs:
-            b['chips'] = []
-        for kind, items in kinds.items():
-            tgt = next((b for b in bs if b['kind'] == kind), None)
-            if tgt is None:
-                print('chybí cihla', klasif, kind)
-                continue
-            for code, rx, syms in items:
-                line = next((l for l in tgt['lines'] if rx and re.search(rx, l, re.I)), None) or ' '.join(tgt['lines'])
-                tgt['chips'].append({'c': code, 't': line, 's': [CATALOG[x.lower()] for x in syms if x.lower() in CATALOG]})
-
-
-def add_chips(bricks):
-    """Každé kritérium (řádek) cihly je jedna cihlička; kódy jsou v rámci klasifikace jedinečné."""
-    seen = {}
-    for b in bricks:
-        chips = []
-        for l in b['lines']:
-            if l.rstrip().endswith(':') or l == 'Bez doplňujícího popisu v tabulce':
-                continue
-            parts = [x.strip(' ,.') for x in re.split(r'\s*;\s*|\s*,?\s*\bnebo\b\s*:?\s*', l, flags=re.I)]
-            for part in [x for x in parts if len(x) > 3] or [l]:
-                code = abbr(part)
-                k = (b['klasif'], code)
-                seen[k] = seen.get(k, 0) + 1
-                if seen[k] > 1:
-                    code = code[:21] + '_' + str(seen[k])
-                avpu = re.findall(r'AVPU-[AVPU]', part)
-                if len(avpu) > 1:   # „AVPU-V, AVPU-A“ jsou dvě cihličky, ne jedna
-                    for tok in avpu:
-                        chips.append({'c': tok, 't': part[:1].upper() + part[1:], 's': [CATALOG.get(tok.lower(), tok)]})
-                    continue
-                chips.append({'c': code, 't': part[:1].upper() + part[1:], 's': symptoms_of(part)})
-        if not chips:
-            code = (b['klasif'].upper().replace(' ', '_') + '_N' + str(b['n']) + '_' + (b['crew'] or '').replace(', ', '_').replace('/', '_'))[:24]
-            chips.append({'c': code, 't': ' '.join(b['lines']), 's': []})
-        b['chips'] = chips
+    missing = sorted({b['klasif'] for b in bricks} - set(SCREEN))
+    if missing:
+        sys.exit('klasifikace z excelu bez obrazovky v screens_cihly.py: ' + ', '.join(missing))
+    escort = [x for t in tiles for x in t.get('doprovod', {}).get('polozky', [])]  # indikace lékařského doprovodu (tyrkysové dlaždice)
+    screens = {}
+    for klasif, groups in SCREEN.items():
+        out = screens[klasif] = []
+        for color, items in groups:
+            for code, syms, rx in items:
+                unknown = [x for x in syms if x.lower() not in CATALOG]
+                if unknown:
+                    sys.exit('%s %s: příznak není v katalogu: %s' % (klasif, code, ', '.join(unknown)))
+                names = [CATALOG[x.lower()] for x in syms]
+                brick, text, pool = None, None, []
+                if color in COLOR_KIND:
+                    pool = [b for b in bricks if b['klasif'] == klasif and b['kind'] == COLOR_KIND[color]]
+                    if not pool:
+                        sys.exit('%s %s: v excelu chybí blok barvy %s' % (klasif, code, color))
+                    hit = next(((b, l) for b in pool for l in b['lines'] if rx and re.search(rx, l, re.I)), None)
+                    brick, text = hit or (pool[0], ' '.join(pool[0]['lines']))
+                    if rx and not hit:
+                        print('pozn.: text pod myší bez shody (celý blok):', klasif, code)
+                elif rx:
+                    text = next((x for x in escort if re.search(rx, x, re.I)), None)
+                    if not text:
+                        sys.exit('%s %s: chybí položka lékařského doprovodu' % (klasif, code))
+                tile = {'c': code, 'col': color, 's': names, 't': text or ', '.join(names) or code}
+                if brick:
+                    tile['b'] = brick['id']
+                out.append(tile)
+            if len({x['c'] for x in out}) != len(out):
+                sys.exit(klasif + ': duplicitní kód dlaždice')
+    return screens
 
 
 def build(path):
@@ -503,27 +275,17 @@ def build(path):
                 for t in tiles:
                     if t['id'].startswith('ostatni:') and 'prevoz' in t['id']:
                         t['doprovod'] = {'titul': 'Indikace lékařského doprovodu – posádka RLP či RV+RZP', 'polozky': items, 'poznamky': join_lines(notes)}
-    add_chips(bricks)
-    gen = profile_chips(bricks)
-    gen = {k: v for k, v in gen.items() if any(v[0].values())}   # klasifikace bez použitelných příznaků (Převoz, Technická jízda) zůstanou s cihličkami z textu excelu
-    for b in bricks:
-        g = gen.get(b['klasif'])
-        if g is not None:
-            b['chips'] = g[0].get(b['id'], [])
-    apply_screens(bricks)
+    for x in bricks:
+        if x['klasif'] == 'NZO – spatřená':   # ve skutečném systému to není klasifikace, ale dlaždice NZO_SPATŘENÁ u Poruchy vědomí
+            x['klasif'] = 'Porucha vědomí'
     for t in tiles:
         t['bricks'] = [b['id'] for b in bricks if b['tile'] == t['id']]
         if not t['poznamky']:
             del t['poznamky']
     tiles = [t for t in tiles if t['bricks']]
-    import os, sys
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from screens_cihly import GRAY_SCREEN
-    gray = {k: {'list': v[0], 'full': v[1]} for k, v in GRAY_SCREEN.items()}
-    for k, (_, gl) in gen.items():
-        if k not in gray:
-            gray[k] = {'list': gl, 'full': True}
-    return {'format': 'zos-cihly/1', 'gray': gray, 'skupiny': [{'id': k, 'label': v} for k, v in GR.items()][::-1] if False else [{'id': 'stav', 'label': GR['stav']}, {'id': 'dej', 'label': GR['dej']}, {'id': 'ostatni', 'label': GR['ostatni']}], 'tiles': tiles, 'bricks': bricks}
+    skupiny = [{'id': k, 'label': v} for k, v in GR.items()]
+    skupiny.sort(key=lambda x: ['stav', 'dej', 'ostatni'].index(x['id']))
+    return {'format': 'zos-cihly/2', 'screens': apply_screens(tiles, bricks), 'skupiny': skupiny, 'tiles': tiles, 'bricks': bricks}
 
 
 if __name__ == '__main__':

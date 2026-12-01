@@ -1,301 +1,4254 @@
 {
- "format": "zos-cihly/1",
- "gray": {
-  "Křečové stavy": {
-   "list": [
-    "DIABETIK",
-    "EPILEPTIK"
-   ],
-   "full": true
-  },
-  "Arytmie": {
-   "list": [
-    "HYPERTONIK",
-    "KARDIAK"
-   ],
-   "full": true
-  },
-  "Dušnost": {
-   "list": [
-    "ASPIRACE",
-    "ASTMATIK",
-    "DIABETIK",
-    "HYPERTONIK",
-    "CHOPN",
-    "KARDIAK",
-    "DDOT"
-   ],
-   "full": true
-  },
-  "Trauma": {
-   "list": [
-    "ALKOHOL",
-    "BÉREC",
-    "BODNÉ_PORANĚNÍ",
-    "BŘICHO",
-    "CIZÍ_TĚLESO",
-    "CYKLISTA",
-    "DK",
-    "ELEKTR_PROUD",
-    "HK",
-    "HLAVA"
-   ],
-   "full": false
-  },
-  "Dopravní nehoda": {
-   "list": [
-    "ALKOHOL",
-    "BÉREC",
-    "BŘICHO",
-    "BUS",
-    "CYKLISTA",
-    "DK",
-    "HK",
-    "HLAVA",
-    "HRUDNÍK",
-    "CHODEC"
-   ],
-   "full": false
-  },
-  "Alergické reakce": {
-   "list": [
-    "POTRAVINY",
-    "LÉKY",
-    "BODAVÝ_HMYZ",
-    "NOXA_NEZNÁMÁ",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY"
-   ],
-   "full": true
-  },
-  "Asistence": {
-   "list": [
-    "HZS",
-    "PČR",
-    "OTEVŘENÍ_PROSTOR",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY"
-   ],
-   "full": true
-  },
-  "Bolest": {
-   "list": [
-    "PREKOLAPS",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "ZÁNĚT"
-   ],
-   "full": true
-  },
-  "Bolesti na hrudi": {
-   "list": [
-    "KARDIAK",
-    "HYPERTONIK",
-    "DIABETIK",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "ASPIRACE",
-    "ASTMATIK",
-    "CHOPN",
-    "DLOUHODOBÁ_DOMÁCÍ_OXYG",
-    "DUŠ_Z_VOLÁNÍ_Z_3.RUKY",
-    "HYPERVENTILUJE",
-    "LARYNGITIDA"
-   ],
-   "full": true
-  },
-  "CMP": {
-   "list": [
-    "HYPERTONIK",
-    "DIABETIK",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "EPILEPTIK"
-   ],
-   "full": true
-  },
-  "CZS": {
-   "list": [
-    "VOLÁNÍ_Z_TŘETÍ_RUKY"
-   ],
-   "full": true
-  },
-  "Diabetické stavy": {
-   "list": [
-    "VOLÁNÍ_Z_TŘETÍ_RUKY"
-   ],
-   "full": true
-  },
-  "Gynekologické stavy": {
-   "list": [
-    "GRAVIDITA",
-    "ODTEKLÁ_PLODOVÁ_VODA",
-    "ZZUM_VÝJEZD_BEZ_LÉKAŘE"
-   ],
-   "full": true
-  },
-  "Horečka": {
-   "list": [
-    "NEREAGUJE_NA_TERAPII_2",
-    "TEPLOTA_DOSPĚLÝ_VOLÁNÍ",
-    "NEREAGUJE_NA_TERAPII",
-    "NEREAGUJE_NA_TERAPII_3",
-    "NEREAGUJE_NA_TERAPII_4"
-   ],
-   "full": true
-  },
-  "Hypertenze": {
-   "list": [
-    "KARDIAK",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY"
-   ],
-   "full": true
-  },
-  "Intoxikace": {
-   "list": [
-    "LÉKY",
-    "PČR",
-    "NOXA_NEZNÁMÁ",
-    "NOXA_JINÁ",
-    "OXID_UHELNATÝ"
-   ],
-   "full": true
-  },
-  "Jiné": {
-   "list": [
-    "PČR"
-   ],
-   "full": true
-  },
-  "MU – MATRA 722": {
-   "list": [
-    "HZS",
-    "PČR"
-   ],
-   "full": true
-  },
-  "NZO – spatřená": {
-   "list": [
-    "HZS"
-   ],
-   "full": true
-  },
-  "Neurologické stavy": {
-   "list": [
-    "DIABETIK",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "2_A_VÍCE_VEDLEJŠÍ_KRIT",
-    "ASYMETRIE_OBLIČEJE",
-    "EPILEPTIK",
-    "HEMIPARÉZA",
-    "MONOPARÉZA",
-    "NÁHLE_VZNIKLÁ_OPOZICE",
-    "NÁHLE_VZNIKLÁ_PRUDKÁ_/",
-    "NÁHLE_VZNIKLÝ_VÝPADEK",
-    "PLEGIE_KONČ",
-    "POKLES_KOUTKU",
-    "PORUCHY_ŘEČI_AFÁZIE/DY",
-    "PŘÍZN_TRVAJ_DO_4_5_HOD",
-    "HZS",
-    "PČR"
-   ],
-   "full": true
-  },
-  "Neúrazové krvácení": {
-   "list": [
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "HEMOPTÝZA"
-   ],
-   "full": true
-  },
-  "Oběšení": {
-   "list": [
-    "PČR",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "HZS"
-   ],
-   "full": true
-  },
-  "Popálení, poleptání": {
-   "list": [
-    "RUKA",
-    "BŘICHO",
-    "HRUDNÍK",
-    "PČR",
-    "HZS",
-    "ZZUM_VÝJEZD_BEZ_LÉKAŘE",
-    "VIDEOHOVOR",
-    "ZÁDA"
-   ],
-   "full": true
-  },
-  "Porucha vědomí": {
-   "list": [
-    "DIABETIK",
-    "KARDIAK",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "CHRČÍ",
-    "PČR",
-    "HZS",
-    "OHLEDÁNÍ",
-    "EPILEPTIK",
-    "POUŽITÍ_AED"
-   ],
-   "full": true
-  },
-  "Posouzení stavu": {
-   "list": [
-    "HLAVA",
-    "ZMATENOST_BEZ_ANAMNÉZY",
-    "HALUCINACE_/_BLUDY",
-    "STRESOVÁ_REAKCE_NA_PSY",
-    "ALKOHOL",
-    "AKUTNÍ_ÚZKOST",
-    "DUŠ",
-    "SCHOPEN_UDRŽET_KONVERZ",
-    "DEPRESIVNÍ_STAV",
-    "PREKOLAPS"
-   ],
-   "full": true
-  },
-  "Psychiatrické stavy": {
-   "list": [
-    "PČR",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY"
-   ],
-   "full": true
-  },
-  "Tonutí": {
-   "list": [
-    "PČR",
-    "HZS"
-   ],
-   "full": true
-  },
-  "Vstřícná jízda": {
-   "list": [
-    "HYPERTONIK",
-    "DUŠ",
-    "SCHOPEN_UDRŽET_KONVERZ",
-    "KARDIAK",
-    "DUŠ_TRVAJ_NĚKOL_HOD",
-    "HORNÍ_KONČETINA",
-    "BOLEST_BŘICHA",
-    "PO_KOLAPSU",
-    "PČR",
-    "KOLIKA",
-    "STENOKARDIE_0-6_HOD.TR",
-    "BOLEST_OPAK",
-    "STENOKARDIE_NAD_6_HOD.",
-    "KOMOČNÍ_SYNDROM",
-    "NEREAGUJE_NA_TERAPII",
-    "OBLIČEJ",
-    "NEPRAVIDELNĚ_VNÍMANÁ_S",
-    "VOLÁNÍ_Z_TŘETÍ_RUKY",
-    "UROLOGICKÁ_BOLEST",
-    "OPAK_PRŮJEM"
-   ],
-   "full": true
-  },
-  "Zvracení / průjem": {
-   "list": [],
-   "full": true
-  }
+ "format": "zos-cihly/2",
+ "screens": {
+  "Alergické reakce": [
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
+    "b": "c037"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
+    "b": "c037"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
+    "b": "c037"
+   },
+   {
+    "c": "MASIVNÍ_OTOK_DC",
+    "col": "red",
+    "s": [
+     "Masivní otok DC"
+    ],
+    "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
+    "b": "c037"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle",
+    "b": "c038"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle",
+    "b": "c038"
+   },
+   {
+    "c": "KOLABUJE_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "Kolabuje"
+    ],
+    "t": "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle",
+    "b": "c038"
+   },
+   {
+    "c": "MAS_OTOK_VZDÁLE",
+    "col": "blue",
+    "s": [
+     "Masivní otok vzdálený"
+    ],
+    "t": "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle",
+    "b": "c038"
+   },
+   {
+    "c": "ANAFYL_V_ANAMNE",
+    "col": "mag",
+    "s": [
+     "Anafylaxe v anamnéze"
+    ],
+    "t": "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci, RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii",
+    "b": "c039"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci, RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii",
+    "b": "c039"
+   },
+   {
+    "c": "DUŠ_UDRŽÍ_KONVE",
+    "col": "mag",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci, RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii",
+    "b": "c039"
+   },
+   {
+    "c": "NEREAG_NA_TERAP",
+    "col": "mag",
+    "s": [
+     "Nereaguje na terapii"
+    ],
+    "t": "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci, RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii",
+    "b": "c039"
+   },
+   {
+    "c": "ROZVOJ_<30MIN",
+    "col": "mag",
+    "s": [
+     "Rychlý rozvoj"
+    ],
+    "t": "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci, RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii",
+    "b": "c039"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
+    "b": "c040"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
+    "b": "c040"
+   },
+   {
+    "c": "CELK_STAV_DOBRÝ",
+    "col": "green",
+    "s": [
+     "Celkový stav dobrý"
+    ],
+    "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
+    "b": "c040"
+   },
+   {
+    "c": "KOŽNÍ_PROJEVY",
+    "col": "green",
+    "s": [
+     "Kožní projevy"
+    ],
+    "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
+    "b": "c040"
+   },
+   {
+    "c": "OTOK_RŮZNÝ/JINÝ",
+    "col": "green",
+    "s": [
+     "Otok různý/jiný"
+    ],
+    "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
+    "b": "c040"
+   },
+   {
+    "c": "BODAVÝ_HMYZ",
+    "col": "gray",
+    "s": [
+     "Bodavý hmyz"
+    ],
+    "t": "Bodavý hmyz"
+   },
+   {
+    "c": "LÉKY",
+    "col": "gray",
+    "s": [
+     "Léky"
+    ],
+    "t": "Léky"
+   },
+   {
+    "c": "NOXA_NEZNÁMÁ",
+    "col": "gray",
+    "s": [
+     "Noxa neznámá"
+    ],
+    "t": "Noxa neznámá"
+   },
+   {
+    "c": "POTRAVINY",
+    "col": "gray",
+    "s": [
+     "Potraviny"
+    ],
+    "t": "Potraviny"
+   }
+  ],
+  "Arytmie": [
+   {
+    "c": "AS_<_30_MIN",
+    "col": "red",
+    "s": [],
+    "t": "Zjištěná TF < 30/min nebo TF > 200/min",
+    "b": "c019"
+   },
+   {
+    "c": "AS_>_200_MIN",
+    "col": "red",
+    "s": [],
+    "t": "Zjištěná TF < 30/min nebo TF > 200/min",
+    "b": "c019"
+   },
+   {
+    "c": "ICD_VÝBOJ_OPAK",
+    "col": "red",
+    "s": [
+     "Opakovaný ICD výboj (kardioverter)"
+    ],
+    "t": "Opakovaný výboj ICD (kardioverter)",
+    "b": "c019"
+   },
+   {
+    "c": "AS_150-200_MIN",
+    "col": "blue",
+    "s": [
+     "Akce srdeční 150-200 tepů/min"
+    ],
+    "t": "Zjištěná TF 30-45/min nebo TF 150-200/min",
+    "b": "c020"
+   },
+   {
+    "c": "AS_30-45_MIN",
+    "col": "blue",
+    "s": [
+     "Akce srdeční 30-45 tepů/min"
+    ],
+    "t": "Zjištěná TF 30-45/min nebo TF 150-200/min",
+    "b": "c020"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Náhle nově vzniklé palpitace nebo palpitace spojené s klidovou dušností či kolapsem či BNH",
+    "b": "c020"
+   },
+   {
+    "c": "ICD_VÝBOJ_JEDEN",
+    "col": "blue",
+    "s": [
+     "ICD výboj (kardioverter)"
+    ],
+    "t": "Izolovaný výboj ICD (kardioverter)",
+    "b": "c020"
+   },
+   {
+    "c": "NÁHL_PALP_ZÁVAŽ",
+    "col": "blue",
+    "s": [
+     "Náhle vzniklé silné palpitace"
+    ],
+    "t": "Náhle nově vzniklé palpitace nebo palpitace spojené s klidovou dušností či kolapsem či BNH",
+    "b": "c020"
+   },
+   {
+    "c": "AS_NEPRAV_VNÍMA",
+    "col": "green",
+    "s": [
+     "Nepravidelně vnímaná srdeční akce"
+    ],
+    "t": "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů",
+    "b": "c021"
+   },
+   {
+    "c": "BEZ_ZÁVAŽ_PŘÍZN",
+    "col": "green",
+    "s": [
+     "Bez závažných příznaků"
+    ],
+    "t": "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů",
+    "b": "c021"
+   },
+   {
+    "c": "PALPIT_NEZÁVAŽN",
+    "col": "green",
+    "s": [
+     "Palpitace nepříjemně vnímané"
+    ],
+    "t": "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů",
+    "b": "c021"
+   },
+   {
+    "c": "HYPERTONIK",
+    "col": "gray",
+    "s": [
+     "Hypertonik"
+    ],
+    "t": "Hypertonik"
+   },
+   {
+    "c": "KARDIAK",
+    "col": "gray",
+    "s": [
+     "Kardiak"
+    ],
+    "t": "Kardiak"
+   }
+  ],
+  "Asistence": [
+   {
+    "c": "AUTOM_VOLÁNÍ",
+    "col": "green",
+    "s": [
+     "Automatické volání - bez možnosti ověřit stav"
+    ],
+    "t": "Reakce ze strany ZOS na tísňové zprávy / volání bez možnosti ověřit zdravotní stav (eCALL, SMS, autom.volání)",
+    "b": "c090"
+   },
+   {
+    "c": "eCALL",
+    "col": "green",
+    "s": [
+     "eCALL - bez možnosti ověřit stav"
+    ],
+    "t": "Reakce ze strany ZOS na tísňové zprávy / volání bez možnosti ověřit zdravotní stav (eCALL, SMS, autom.volání)",
+    "b": "c090"
+   },
+   {
+    "c": "SMS",
+    "col": "green",
+    "s": [],
+    "t": "Reakce ze strany ZOS na tísňové zprávy / volání bez možnosti ověřit zdravotní stav (eCALL, SMS, autom.volání)",
+    "b": "c090"
+   },
+   {
+    "c": "ASIST_HZS",
+    "col": "gray",
+    "s": [
+     "Asistence u zásahu HZS"
+    ],
+    "t": "Asistence u zásahu HZS"
+   },
+   {
+    "c": "ASIST_PČR",
+    "col": "gray",
+    "s": [
+     "Asistence u zásahu PČR"
+    ],
+    "t": "Asistence u zásahu PČR"
+   },
+   {
+    "c": "ASIST_MěP",
+    "col": "gray",
+    "s": [
+     "Asistence u zásahu MěP"
+    ],
+    "t": "Asistence u zásahu MěP"
+   },
+   {
+    "c": "OTEVÍRÁNÍ_BYTU",
+    "col": "gray",
+    "s": [
+     "Otevírání bytu"
+    ],
+    "t": "Otevírání bytu"
+   }
+  ],
+  "Baby box": [
+   {
+    "c": "DÍTĚ_V_BABYBOXU",
+    "col": "blue",
+    "s": [],
+    "t": "Dítě v babyboxu",
+    "b": "c052"
+   }
+  ],
+  "Bolest": [
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Náhle vzniklá prudká, intenzivní bolest + alterace celkového stavu s celkovými příznaky (kolaps, dušnost) NEBO: Tlumení bolesti u paliativního pacienta",
+    "b": "c045"
+   },
+   {
+    "c": "ALTERUJE_KOLABU",
+    "col": "mag",
+    "s": [
+     "Bolest alterující / zničující / kolabující"
+    ],
+    "t": "Náhle vzniklá prudká, intenzivní bolest + alterace celkového stavu s celkovými příznaky (kolaps, dušnost)",
+    "b": "c045"
+   },
+   {
+    "c": "TLUM_BOL_PALIAT",
+    "col": "mag",
+    "s": [
+     "Tlumení bolesti u paliativního pacienta"
+    ],
+    "t": "NEBO: Tlumení bolesti u paliativního pacienta",
+    "b": "c045"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast) NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha",
+    "b": "c046"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast) NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha",
+    "b": "c046"
+   },
+   {
+    "c": "BOLEST_OPAKOVAN",
+    "col": "green",
+    "s": [
+     "Bolest opakovaná"
+    ],
+    "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
+    "b": "c046"
+   },
+   {
+    "c": "KOLIKA",
+    "col": "green",
+    "s": [
+     "Kolika"
+    ],
+    "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast) NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha",
+    "b": "c046"
+   },
+   {
+    "c": "NEREAG_NA_TERAP",
+    "col": "green",
+    "s": [
+     "Nereaguje na terapii"
+    ],
+    "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast) NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha",
+    "b": "c046"
+   },
+   {
+    "c": "PREKOLAPS",
+    "col": "green",
+    "s": [
+     "Prekolaps"
+    ],
+    "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast) NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha",
+    "b": "c046"
+   },
+   {
+    "c": "UROTECHN_POTÍŽE",
+    "col": "green",
+    "s": [
+     "Urotechnické potíže"
+    ],
+    "t": "NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha",
+    "b": "c046"
+   },
+   {
+    "c": "BOLEST_JINÁ",
+    "col": "gray",
+    "s": [
+     "Bolest jiná"
+    ],
+    "t": "Bolest jiná"
+   },
+   {
+    "c": "BŘICHO",
+    "col": "gray",
+    "s": [
+     "Břicho"
+    ],
+    "t": "Břicho"
+   },
+   {
+    "c": "DK",
+    "col": "gray",
+    "s": [
+     "Dolní končetina"
+    ],
+    "t": "Dolní končetina"
+   },
+   {
+    "c": "HK",
+    "col": "gray",
+    "s": [
+     "Horní končetina"
+    ],
+    "t": "Horní končetina"
+   },
+   {
+    "c": "HLAVA",
+    "col": "gray",
+    "s": [
+     "Hlava"
+    ],
+    "t": "Hlava"
+   },
+   {
+    "c": "ORL",
+    "col": "gray",
+    "s": [
+     "Bolest ORL oblasti"
+    ],
+    "t": "Bolest ORL oblasti"
+   },
+   {
+    "c": "UROLOGICKÁ",
+    "col": "gray",
+    "s": [
+     "Urologická bolest"
+    ],
+    "t": "Urologická bolest"
+   },
+   {
+    "c": "ZÁDA",
+    "col": "gray",
+    "s": [
+     "Záda"
+    ],
+    "t": "Záda"
+   },
+   {
+    "c": "ZÁNĚT",
+    "col": "gray",
+    "s": [
+     "Zánět"
+    ],
+    "t": "Zánět"
+   }
+  ],
+  "Bolesti na hrudi": [
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
+    "b": "c008"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
+    "b": "c008"
+   },
+   {
+    "c": "SpO2_<74%",
+    "col": "red",
+    "s": [],
+    "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
+    "b": "c008"
+   },
+   {
+    "c": "STENOKA+PROPAGA",
+    "col": "blue",
+    "s": [
+     "Stenokardie s propagací"
+    ],
+    "t": "Anginosní bolest = stenokardie (bolest klidová, svíravá, pálivá, neohraničená) s propagací nebo přítomný (pre)kolaps",
+    "b": "c009"
+   },
+   {
+    "c": "STENO+(PRE)KOLA",
+    "col": "blue",
+    "s": [
+     "Stenokardie + kolabuje"
+    ],
+    "t": "Anginosní bolest = stenokardie (bolest klidová, svíravá, pálivá, neohraničená) s propagací nebo přítomný (pre)kolaps",
+    "b": "c009"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Objektivizovaná dušnost - schopen říci pouze větu, nebo zjištěná SpO2 75 - 81%",
+    "b": "c009"
+   },
+   {
+    "c": "SpO2_75-81%",
+    "col": "blue",
+    "s": [],
+    "t": "Objektivizovaná dušnost - schopen říci pouze větu, nebo zjištěná SpO2 75 - 81%",
+    "b": "c009"
+   },
+   {
+    "c": "DUŠ_UDRŽÍ_KONVE",
+    "col": "mag",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
+    "b": "c010"
+   },
+   {
+    "c": "SpO2_82-93%",
+    "col": "mag",
+    "s": [],
+    "t": "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
+    "b": "c010"
+   },
+   {
+    "c": "STENOKA_0-6_HOD",
+    "col": "mag",
+    "s": [
+     "Stenokardie 0-6 hod.trvající"
+    ],
+    "t": "Stenokardie trvající 0-6 hodin",
+    "b": "c010"
+   },
+   {
+    "c": "STENOKA_>6_HOD",
+    "col": "green",
+    "s": [
+     "Stenokardie nad 6 hod.trvající"
+    ],
+    "t": "Stenokardie trvající nad 6 hodin",
+    "b": "c011"
+   },
+   {
+    "c": "BNH_RŮZNÁ/JINÁ",
+    "col": "green",
+    "s": [
+     "Bolest na hrudi jiná/lokalizov."
+    ],
+    "t": "Bolest různé intenzity, kolísavá, nebo přesně lokalizovatelná",
+    "b": "c011"
+   },
+   {
+    "c": "DUŠ_NĚKOL_HODIN",
+    "col": "green",
+    "s": [
+     "Dušnost trvající několik hodin"
+    ],
+    "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin, nebo zjištěná SpO2 nad 94%",
+    "b": "c011"
+   },
+   {
+    "c": "DUŠ_POCITO/JINÁ",
+    "col": "green",
+    "s": [
+     "Dušnost pocitová"
+    ],
+    "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin, nebo zjištěná SpO2 nad 94%",
+    "b": "c011"
+   },
+   {
+    "c": "DIABETIK",
+    "col": "gray",
+    "s": [
+     "Diabetik"
+    ],
+    "t": "Diabetik"
+   },
+   {
+    "c": "HYPERTONIK",
+    "col": "gray",
+    "s": [
+     "Hypertonik"
+    ],
+    "t": "Hypertonik"
+   },
+   {
+    "c": "KARDIAK",
+    "col": "gray",
+    "s": [
+     "Kardiak"
+    ],
+    "t": "Kardiak"
+   }
+  ],
+  "CMP": [
+   {
+    "c": "AFÁZIE/DYSARTRI",
+    "col": "blue",
+    "s": [
+     "Poruchy řeči (afázie/dysartrie)"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "ASYMETRIE_OBLIČ",
+    "col": "blue",
+    "s": [
+     "Asymetrie obličeje"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "HEMIPARÉZA",
+    "col": "blue",
+    "s": [
+     "Hemiparéza"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "MONOPARÉZA",
+    "col": "blue",
+    "s": [
+     "Monoparéza"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "PLEGIE_KONČ",
+    "col": "blue",
+    "s": [
+     "Plegie končetiny"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "POKLES_KOUTKU",
+    "col": "blue",
+    "s": [
+     "Pokles koutku"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "VEDL_KRITÉR_>_2",
+    "col": "blue",
+    "s": [
+     "2 a více vedlejší kritéria"
+    ],
+    "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
+    "b": "c024"
+   },
+   {
+    "c": "FAST+_<_4,5_HOD",
+    "col": "blue",
+    "s": [
+     "Příznaky trvající do 4,5 hodin"
+    ],
+    "t": "FAST pozitivní kritérium se vznikem do 4,5 hodiny",
+    "b": "c025"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Příznaky CMP s poruchou vědomí AVPU-U, bezvědomí, dýchá",
+    "b": "c023"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "blue",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Příznaky CMP s poruchou vědomí AVPU-P, reaguje na bolest",
+    "b": "c024"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "DVOJITÉ_VIDĚNÍ",
+    "col": "green",
+    "s": [
+     "Náhle vzniklé dvojité vidění"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "NÁHLÉ_VERTIGO",
+    "col": "green",
+    "s": [
+     "Náhle vzniklé vertigo"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "OPOZICE_ŠÍJE",
+    "col": "green",
+    "s": [
+     "Náhle vzniklá opozice (ztuhlost) šíje"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "POR_ČITÍ_1/2_TĚ",
+    "col": "green",
+    "s": [
+     "Náhle vzniklé poruchy čití 1/2 těla"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "PRUDKÁ_CEFALEA",
+    "col": "green",
+    "s": [
+     "Náhle vzniklá prudká / atypická cefalea"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "VÝP_1/2_ZOR_POL",
+    "col": "green",
+    "s": [
+     "Náhle vzniklý výpadek 1/2 zorného pole"
+    ],
+    "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
+    "b": "c026"
+   },
+   {
+    "c": "DIABETIK",
+    "col": "gray",
+    "s": [
+     "Diabetik"
+    ],
+    "t": "Diabetik"
+   },
+   {
+    "c": "EPILEPTIK",
+    "col": "gray",
+    "s": [
+     "Epileptik"
+    ],
+    "t": "Epileptik"
+   },
+   {
+    "c": "HYPERTONIK",
+    "col": "gray",
+    "s": [
+     "Hypertonik"
+    ],
+    "t": "Hypertonik"
+   }
+  ],
+  "CZS": [
+   {
+    "c": "GERIATRIC_PACIE",
+    "col": "green",
+    "s": [
+     "Geriatrický pacient"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "NEREAG_NA_TERAP",
+    "col": "green",
+    "s": [
+     "Nereaguje na terapii"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "NEVOLNOST",
+    "col": "green",
+    "s": [
+     "Nevolnost (nespecifická)"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "NEZVLÁDAJÍ_PÉČI",
+    "col": "green",
+    "s": [
+     "Nezvládají péči"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "ONKOLOGIC_PACIE",
+    "col": "green",
+    "s": [
+     "Onkologický pacient"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "POLYMORN_OBTÍŽE",
+    "col": "green",
+    "s": [
+     "Chronické polymorfní obtíže"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "PREKOLAPS",
+    "col": "green",
+    "s": [
+     "Prekolaps"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "SOCIÁLNÍ_PŘÍPAD",
+    "col": "green",
+    "s": [
+     "Sociální případ"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   },
+   {
+    "c": "UROLOGIC_POTÍŽE",
+    "col": "green",
+    "s": [
+     "Urologické potíže"
+    ],
+    "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th. NEBO: sociální případ, nezvládají péči",
+    "b": "c050"
+   }
+  ],
+  "Diabetické stavy": [
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, porucha vědomí, nereaguje, neudrží hrnek v ruce s pitím",
+    "b": "c031"
+   },
+   {
+    "c": "HYPOGLYK_NEREAG",
+    "col": "mag",
+    "s": [
+     "Hypoglykémie ověřená",
+     "nereaguje"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, porucha vědomí, nereaguje, neudrží hrnek v ruce s pitím",
+    "b": "c031"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce NEBO: jiné obtíže v souvislosti DM, hyperglykémie",
+    "b": "c032"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce NEBO: jiné obtíže v souvislosti DM, hyperglykémie",
+    "b": "c032"
+   },
+   {
+    "c": "HYPERGLYKÉMIE",
+    "col": "green",
+    "s": [
+     "Hyperglykémie ověřená"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce NEBO: jiné obtíže v souvislosti DM, hyperglykémie",
+    "b": "c032"
+   },
+   {
+    "c": "HYPOGLYK_REAGUJ",
+    "col": "green",
+    "s": [
+     "Hypoglykémie ověřená",
+     "reaguje"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce NEBO: jiné obtíže v souvislosti DM, hyperglykémie",
+    "b": "c032"
+   },
+   {
+    "c": "JINÉ_DIAB_POTÍŽ",
+    "col": "green",
+    "s": [
+     "Jiné diabetické potíže"
+    ],
+    "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce NEBO: jiné obtíže v souvislosti DM, hyperglykémie",
+    "b": "c032"
+   }
+  ],
+  "Dopravní nehoda": [
+   {
+    "c": "AMPUTACE_KONČET",
+    "col": "red",
+    "s": [
+     "Amputace HK/DK"
+    ],
+    "t": "Masivní nezastavitelné krvácení, amputace končetiny",
+    "b": "c064"
+   },
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Poruchy vědomí = AVPU-U nedýchá",
+    "b": "c064"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
+    "b": "c064"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
+    "b": "c064"
+   },
+   {
+    "c": "MAS_KRVÁ_NEZAST",
+    "col": "red",
+    "s": [
+     "Masivní krvácení nezastavitelné"
+    ],
+    "t": "Masivní nezastavitelné krvácení, amputace končetiny",
+    "b": "c064"
+   },
+   {
+    "c": "POPÁL_ROZS/HLUB",
+    "col": "red",
+    "s": [
+     "Popálení/poleptání rozsáhlé/hluboké"
+    ],
+    "t": "Závažné rozsáhlé popáleniny / poleptání",
+    "b": "c064"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Porucha vědomí = AVPU-U dýchá",
+    "b": "c065"
+   },
+   {
+    "c": "ČEL_NÁR_VYS_RYC",
+    "col": "blue",
+    "s": [
+     "Čelní náraz ve vysoké rychlosti"
+    ],
+    "t": "Čelní náraz ve vysoké rychlosti bez zn stavu",
+    "b": "c065"
+   },
+   {
+    "c": "DÍTĚ_ SUSP_ANALG",
+    "col": "blue",
+    "s": [
+     "Dítě - předpoklad potřeby analgezie/sedace"
+    ],
+    "t": "Dítě - předpoklad potřeby analgezie/sedace",
+    "b": "c065"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Dušnost nekritická, bez známek dušení, schopen říci pouze větu",
+    "b": "c065"
+   },
+   {
+    "c": "KATAPULT_Z_VOZI",
+    "col": "blue",
+    "s": [
+     "Katapultáž z vozidla"
+    ],
+    "t": "Katapultáž z vozidla",
+    "b": "c065"
+   },
+   {
+    "c": "PARÉZ/BRNĚ_KONČ",
+    "col": "blue",
+    "s": [
+     "Paréza/brnění končetin"
+    ],
+    "t": "Paréza nebo brnění končetin",
+    "b": "c065"
+   },
+   {
+    "c": "PERFO_DUTIN_POR",
+    "col": "blue",
+    "s": [
+     "Perforační dutinové poranění"
+    ],
+    "t": "Perforační poranění hlavy, krku, hrudníku, břicha, pánve",
+    "b": "c065"
+   },
+   {
+    "c": "POK_KRVÁ_NEZAST",
+    "col": "blue",
+    "s": [
+     "Pokračující krvácení většího rozsahu nezastavitelné"
+    ],
+    "t": "Pokračující nezastavitelné krvácení většího rozsahu",
+    "b": "c065"
+   },
+   {
+    "c": "PŘEJETÍ_VOZIDLE",
+    "col": "blue",
+    "s": [
+     "Přejetí vozidlem"
+    ],
+    "t": "Přejetí vozidlem",
+    "b": "c065"
+   },
+   {
+    "c": "SRAŽENÍ_VOZIDLE",
+    "col": "blue",
+    "s": [
+     "Sražení vozidlem nad 35km/h"
+    ],
+    "t": "Sražení vozidlem rychlostí >35 km/hod (chodec,cyklista,moto)",
+    "b": "c065"
+   },
+   {
+    "c": "ZAKLÍNĚNÍ_VE_VO",
+    "col": "blue",
+    "s": [
+     "Zaklínění ve vozidle"
+    ],
+    "t": "Zaklínění ve vozidle",
+    "b": "c065"
+   },
+   {
+    "c": "ZAVAL_TĚŽK_PŘED",
+    "col": "blue",
+    "s": [
+     "Zavalení těžkými předměty"
+    ],
+    "t": "Zavalení těžkými předměty",
+    "b": "c065"
+   },
+   {
+    "c": "ZLOM_2_DL_KOST",
+    "col": "blue",
+    "s": [
+     "Zlomenina 2 dlouhých kostí (femur, humerus, tibie)"
+    ],
+    "t": "Zlomenina 2 a více dlouhých kostí (bérec/stehno/paže)",
+    "b": "c065"
+   },
+   {
+    "c": "ZLOM_OTEVŘ_KOST",
+    "col": "blue",
+    "s": [
+     "Otevřená zlomenina"
+    ],
+    "t": "Otevřená zlomenina",
+    "b": "c065"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "AVPU-P, poúrazová zmatenost",
+    "b": "c066"
+   },
+   {
+    "c": "POÚRAZ_ZMATENOS",
+    "col": "mag",
+    "s": [
+     "Poúrazová zmatenost"
+    ],
+    "t": "AVPU-P, poúrazová zmatenost",
+    "b": "c066"
+   },
+   {
+    "c": "ROTACE_PŘES_STŘ",
+    "col": "mag",
+    "s": [
+     "Rotace vozidla přes střechu"
+    ],
+    "t": "Rotace vozidla přes střechu",
+    "b": "c066"
+   },
+   {
+    "c": "ZÁVA_KRV_Z_KONČ",
+    "col": "mag",
+    "s": [
+     "Závažné krvácení z končetin"
+    ],
+    "t": "Závažné krvácení z končetin",
+    "b": "c066"
+   },
+   {
+    "c": "AMPUTACE_PRSTŮ",
+    "col": "green",
+    "s": [
+     "Amputace prstů"
+    ],
+    "t": "Ztrátové poranění prstů",
+    "b": "c067"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení NEBO: Pacient bez viditelného poranění a není triage pozitivní",
+    "b": "c067"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení NEBO: Pacient bez viditelného poranění a není triage pozitivní",
+    "b": "c067"
+   },
+   {
+    "c": "BEZ_ZÁVAŽ_PŘÍZN",
+    "col": "green",
+    "s": [
+     "Bez závažných příznaků"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A",
+    "b": "c067"
+   },
+   {
+    "c": "BOLEST_HRUDNÍKU",
+    "col": "green",
+    "s": [
+     "Bolest hrudníku"
+    ],
+    "t": "Tupé trauma hrudníku, břicha, pánve, zad",
+    "b": "c067"
+   },
+   {
+    "c": "KOMOCE_MOZKU",
+    "col": "green",
+    "s": [
+     "Komoční syndrom"
+    ],
+    "t": "Komoční syndrom nebo psychický otřes",
+    "b": "c067"
+   },
+   {
+    "c": "NEZÁV_KRV_Z_KON",
+    "col": "green",
+    "s": [
+     "Nezávažné krvácení z končetin"
+    ],
+    "t": "Ošetřitelné poranění bez masivního krvácení",
+    "b": "c067"
+   },
+   {
+    "c": "OTEVŘENÉ_RÁNY",
+    "col": "green",
+    "s": [
+     "Otevřené rány"
+    ],
+    "t": "Otevřené rány menšího rozsahu",
+    "b": "c067"
+   },
+   {
+    "c": "PSYCHICKÝ_OTŘES",
+    "col": "green",
+    "s": [
+     "Psychický otřes"
+    ],
+    "t": "Komoční syndrom nebo psychický otřes",
+    "b": "c067"
+   },
+   {
+    "c": "ZLOM_ZAVŘENÁ",
+    "col": "green",
+    "s": [
+     "Zavřená zlomenina"
+    ],
+    "t": "Zavřená zlomenina, vykloubení",
+    "b": "c067"
+   },
+   {
+    "c": "ALKOHOL",
+    "col": "gray",
+    "s": [
+     "Alkohol"
+    ],
+    "t": "Alkohol"
+   },
+   {
+    "c": "BÉREC",
+    "col": "gray",
+    "s": [
+     "Bérec"
+    ],
+    "t": "Bérec"
+   },
+   {
+    "c": "BŘICHO",
+    "col": "gray",
+    "s": [
+     "Břicho"
+    ],
+    "t": "Břicho"
+   },
+   {
+    "c": "BUS",
+    "col": "gray",
+    "s": [
+     "Autobus"
+    ],
+    "t": "Autobus"
+   },
+   {
+    "c": "CYKLISTA",
+    "col": "gray",
+    "s": [
+     "Cyklista"
+    ],
+    "t": "Cyklista"
+   },
+   {
+    "c": "DK",
+    "col": "gray",
+    "s": [
+     "Dolní končetina"
+    ],
+    "t": "Dolní končetina"
+   },
+   {
+    "c": "HK",
+    "col": "gray",
+    "s": [
+     "Horní končetina"
+    ],
+    "t": "Horní končetina"
+   },
+   {
+    "c": "HLAVA",
+    "col": "gray",
+    "s": [
+     "Hlava"
+    ],
+    "t": "Hlava"
+   },
+   {
+    "c": "HRUDNÍK",
+    "col": "gray",
+    "s": [
+     "Hrudník"
+    ],
+    "t": "Hrudník"
+   },
+   {
+    "c": "CHODEC",
+    "col": "gray",
+    "s": [
+     "Chodec"
+    ],
+    "t": "Chodec"
+   },
+   {
+    "c": "KOLENO",
+    "col": "gray",
+    "s": [
+     "Koleno"
+    ],
+    "t": "Koleno"
+   },
+   {
+    "c": "KOLOBĚŽKA",
+    "col": "gray",
+    "s": [
+     "Koloběžka"
+    ],
+    "t": "Koloběžka"
+   },
+   {
+    "c": "KOTNÍK",
+    "col": "gray",
+    "s": [
+     "Kotník"
+    ],
+    "t": "Kotník"
+   },
+   {
+    "c": "KRK",
+    "col": "gray",
+    "s": [
+     "Krk"
+    ],
+    "t": "Krk"
+   },
+   {
+    "c": "LOKET",
+    "col": "gray",
+    "s": [
+     "Loket"
+    ],
+    "t": "Loket"
+   },
+   {
+    "c": "MOTOCYKLIS",
+    "col": "gray",
+    "s": [
+     "Motocyklista"
+    ],
+    "t": "Motocyklista"
+   },
+   {
+    "c": "NA",
+    "col": "gray",
+    "s": [
+     "Nákladní automobil"
+    ],
+    "t": "Nákladní automobil"
+   },
+   {
+    "c": "NOS",
+    "col": "gray",
+    "s": [
+     "Nos"
+    ],
+    "t": "Nos"
+   },
+   {
+    "c": "OA",
+    "col": "gray",
+    "s": [
+     "Osobní automobil"
+    ],
+    "t": "Osobní automobil"
+   },
+   {
+    "c": "OBLIČEJ",
+    "col": "gray",
+    "s": [
+     "Obličej"
+    ],
+    "t": "Obličej"
+   },
+   {
+    "c": "OKO",
+    "col": "gray",
+    "s": [
+     "Oko"
+    ],
+    "t": "Oko"
+   },
+   {
+    "c": "PÁNEV",
+    "col": "gray",
+    "s": [
+     "Pánev"
+    ],
+    "t": "Pánev"
+   },
+   {
+    "c": "PÁTEŘ",
+    "col": "gray",
+    "s": [
+     "Páteř"
+    ],
+    "t": "Páteř"
+   },
+   {
+    "c": "PAŽE",
+    "col": "gray",
+    "s": [
+     "Paže"
+    ],
+    "t": "Paže"
+   },
+   {
+    "c": "PRSTY",
+    "col": "gray",
+    "s": [
+     "Prsty"
+    ],
+    "t": "Prsty"
+   },
+   {
+    "c": "PŘEDLOKTÍ",
+    "col": "gray",
+    "s": [
+     "Předloktí"
+    ],
+    "t": "Předloktí"
+   },
+   {
+    "c": "RAMENO",
+    "col": "gray",
+    "s": [
+     "Rameno"
+    ],
+    "t": "Rameno"
+   },
+   {
+    "c": "RUKA",
+    "col": "gray",
+    "s": [
+     "Ruka"
+    ],
+    "t": "Ruka"
+   },
+   {
+    "c": "STEHNO",
+    "col": "gray",
+    "s": [
+     "Stehno"
+    ],
+    "t": "Stehno"
+   },
+   {
+    "c": "UCHO",
+    "col": "gray",
+    "s": [
+     "Ucho"
+    ],
+    "t": "Ucho"
+   },
+   {
+    "c": "VLAK",
+    "col": "gray",
+    "s": [
+     "Vlak"
+    ],
+    "t": "Vlak"
+   },
+   {
+    "c": "ZÁDA",
+    "col": "gray",
+    "s": [
+     "Záda"
+    ],
+    "t": "Záda"
+   }
+  ],
+  "Dušnost": [
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
+    "b": "c012"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
+    "b": "c012"
+   },
+   {
+    "c": "SpO2_<74%",
+    "col": "red",
+    "s": [],
+    "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
+    "b": "c012"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Objektivizovaná dušnost - schopen říci pouze větu na 1 nádech,",
+    "b": "c013"
+   },
+   {
+    "c": "SpO2_75-81%",
+    "col": "blue",
+    "s": [],
+    "t": "Progrese dušnosti v poslední hodině nebo zjištěná SpO2 75 - 81% příznaky LARYNGITIDY (stridor, štěkavý suchý drsný kašel)",
+    "b": "c013"
+   },
+   {
+    "c": "LARYNGITIDA",
+    "col": "blue",
+    "s": [
+     "Laryngitida"
+    ],
+    "t": "Progrese dušnosti v poslední hodině nebo zjištěná SpO2 75 - 81% příznaky LARYNGITIDY (stridor, štěkavý suchý drsný kašel)",
+    "b": "c013"
+   },
+   {
+    "c": "DUŠ_UDRŽÍ_KONVE",
+    "col": "mag",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
+    "b": "c014"
+   },
+   {
+    "c": "SpO2_82-93%",
+    "col": "mag",
+    "s": [],
+    "t": "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
+    "b": "c014"
+   },
+   {
+    "c": "DUŠ_VOL_3.RUKA",
+    "col": "mag",
+    "s": [
+     "Dušnost z volání z 3.ruky"
+    ],
+    "t": "Dušnost trvající déle než 1 hodinu, nebo dušnost volání z 3.ruky",
+    "b": "c014"
+   },
+   {
+    "c": "DUŠ_NĚKOL_HODIN",
+    "col": "green",
+    "s": [
+     "Dušnost trvající několik hodin"
+    ],
+    "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin,",
+    "b": "c015"
+   },
+   {
+    "c": "DUŠ_POCITO/JINÁ",
+    "col": "green",
+    "s": [
+     "Dušnost pocitová"
+    ],
+    "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin,",
+    "b": "c015"
+   },
+   {
+    "c": "HYPERVENTICE",
+    "col": "green",
+    "s": [
+     "Hyperventiluje"
+    ],
+    "t": "Hyperventilace, celkový stav dobrý, nebo zjištěná SpO2 nad 94%",
+    "b": "c015"
+   },
+   {
+    "c": "ASPIRACE",
+    "col": "gray",
+    "s": [
+     "Aspirace"
+    ],
+    "t": "Aspirace"
+   },
+   {
+    "c": "ASTMATIK",
+    "col": "gray",
+    "s": [
+     "Astmatik"
+    ],
+    "t": "Astmatik"
+   },
+   {
+    "c": "DIABETIK",
+    "col": "gray",
+    "s": [
+     "Diabetik"
+    ],
+    "t": "Diabetik"
+   },
+   {
+    "c": "HYPERTONIK",
+    "col": "gray",
+    "s": [
+     "Hypertonik"
+    ],
+    "t": "Hypertonik"
+   },
+   {
+    "c": "CHOPN",
+    "col": "gray",
+    "s": [
+     "CHOPN"
+    ],
+    "t": "CHOPN"
+   },
+   {
+    "c": "KARDIAK",
+    "col": "gray",
+    "s": [
+     "Kardiak"
+    ],
+    "t": "Kardiak"
+   },
+   {
+    "c": "DDOT",
+    "col": "gray",
+    "s": [
+     "Dlouhodobá domácí oxygenoterapie"
+    ],
+    "t": "Dlouhodobá domácí oxygenoterapie"
+   }
+  ],
+  "Gynekologické stavy": [
+   {
+    "c": "POROZENÉ_DÍTĚ",
+    "col": "red",
+    "s": [
+     "Porozené dítě"
+    ],
+    "t": "NEBO: bezprostředně porozené dítě",
+    "b": "c033"
+   },
+   {
+    "c": "RODÍ_SE",
+    "col": "red",
+    "s": [
+     "rodí se"
+    ],
+    "t": "Porod v chodu, je vidět část dítěte v porodních cestách,",
+    "b": "c033"
+   },
+   {
+    "c": "DUŠNOST_V_GRAVI",
+    "col": "blue",
+    "s": [
+     "Dušnost v graviditě"
+    ],
+    "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
+    "b": "c034"
+   },
+   {
+    "c": "HYPERTENZ_V_GRA",
+    "col": "blue",
+    "s": [
+     "Hypertenze v graviditě"
+    ],
+    "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
+    "b": "c034"
+   },
+   {
+    "c": "KŘEČE_V_GRAVIDI",
+    "col": "blue",
+    "s": [
+     "Křeče v souvislosti s graviditou"
+    ],
+    "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
+    "b": "c034"
+   },
+   {
+    "c": "ZÁV_KOMPL_GRAVI",
+    "col": "blue",
+    "s": [
+     "Závažné komplikace v graviditě"
+    ],
+    "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
+    "b": "c034"
+   },
+   {
+    "c": "KONTR_<_5_MIN",
+    "col": "mag",
+    "s": [
+     "Kontrakce pod 5 minut"
+    ],
+    "t": "Hrozící porod, trvalý tlak na konečník, kontrakce < 5 minut bez ohledu na odtok plodové vody",
+    "b": "c035"
+   },
+   {
+    "c": "BOLEST_PODBŘIŠK",
+    "col": "green",
+    "s": [
+     "Bolest v podbřišku"
+    ],
+    "t": "Všeobecné komplikace v těhotenství, zejm. bolesti zad, břicha, nezávažného průběhu, bez krvácení, bez křečí",
+    "b": "c036"
+   },
+   {
+    "c": "KONTR_>_5_MIN",
+    "col": "green",
+    "s": [
+     "Kontrakce nad 5 minut"
+    ],
+    "t": "NEBO: hrozící porod, kontrakce > 5 minut či pouze odteklá PV",
+    "b": "c036"
+   },
+   {
+    "c": "NEZÁV_KOMP_GRAV",
+    "col": "green",
+    "s": [
+     "Nezávažné komplikace v graviditě"
+    ],
+    "t": "Všeobecné komplikace v těhotenství, zejm. bolesti zad, břicha, nezávažného průběhu, bez krvácení, bez křečí",
+    "b": "c036"
+   },
+   {
+    "c": "ODTEK_PLOD_VODA",
+    "col": "green",
+    "s": [
+     "Odteklá plodová voda"
+    ],
+    "t": "NEBO: hrozící porod, kontrakce > 5 minut či pouze odteklá PV",
+    "b": "c036"
+   },
+   {
+    "c": "GRAVIDITA",
+    "col": "gray",
+    "s": [
+     "Gravidita"
+    ],
+    "t": "Gravidita"
+   },
+   {
+    "c": "POROD",
+    "col": "gray",
+    "s": [
+     "Porod"
+    ],
+    "t": "Porod"
+   }
+  ],
+  "Horečka": [
+   {
+    "c": "KOŽNÍ_SKVRNY",
+    "col": "blue",
+    "s": [
+     "Rozvíjející se kožní skvrny"
+    ],
+    "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
+    "b": "c047"
+   },
+   {
+    "c": "OPOZICE_ŠÍJE",
+    "col": "blue",
+    "s": [
+     "Opozice (váznutí) šíje"
+    ],
+    "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
+    "b": "c047"
+   },
+   {
+    "c": "SVĚTLOPLACHOST",
+    "col": "blue",
+    "s": [
+     "Světloplachost"
+    ],
+    "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
+    "b": "c047"
+   },
+   {
+    "c": "NEREAG_NA_TERAP",
+    "col": "green",
+    "s": [
+     "Nereaguje na terapii"
+    ],
+    "t": "Teploty ostatní",
+    "b": "c048"
+   },
+   {
+    "c": "TEPLOTA",
+    "col": "green",
+    "s": [
+     "Teplota"
+    ],
+    "t": "Teploty ostatní",
+    "b": "c048"
+   }
+  ],
+  "Hypertenze": [
+   {
+    "c": "NEREAG_NA_TERAP",
+    "col": "green",
+    "s": [
+     "Nereaguje na terapii"
+    ],
+    "t": "Objektivizovaná hypertenze, bez dalších závažných příznaků; hyperteze nereagjící na terapii",
+    "b": "c022"
+   },
+   {
+    "c": "PREKOLAPS",
+    "col": "green",
+    "s": [
+     "Prekolaps"
+    ],
+    "t": "Objektivizovaná hypertenze, bez dalších závažných příznaků; hyperteze nereagjící na terapii",
+    "b": "c022"
+   },
+   {
+    "c": "KARDIAK",
+    "col": "gray",
+    "s": [
+     "Kardiak"
+    ],
+    "t": "Kardiak"
+   },
+   {
+    "c": "HYPERTONIK",
+    "col": "gray",
+    "s": [
+     "Hypertonik"
+    ],
+    "t": "Hypertonik"
+   }
+  ],
+  "Intoxikace": [
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
+    "b": "c072"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
+    "b": "c072"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
+    "b": "c072"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Závažný stav - nereaguje na oslovení ani bolest, dýchá normálně, nekritická dušnost, schopen říci pouze větu, AVPU-U dýchá",
+    "b": "c073"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Závažný stav - nereaguje na oslovení ani bolest, dýchá normálně, nekritická dušnost, schopen říci pouze větu, AVPU-U dýchá",
+    "b": "c073"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Závažný stav - nereaguje na oslovení, ale reaguje na bolest slovní reakcí, AVPU-P, dušnost udrží konverzaci",
+    "b": "c074"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Nezávažný stav - probuditelný, reaguje na oslovení, bez dušnosti, pravděpodobně v souvislosti s alkoholem, AVPU-V, AVPU-A",
+    "b": "c075"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Nezávažný stav - probuditelný, reaguje na oslovení, bez dušnosti, pravděpodobně v souvislosti s alkoholem, AVPU-V, AVPU-A",
+    "b": "c075"
+   },
+   {
+    "c": "ALKOHOL",
+    "col": "gray",
+    "s": [
+     "Alkohol"
+    ],
+    "t": "Alkohol"
+   },
+   {
+    "c": "CO",
+    "col": "gray",
+    "s": [
+     "Oxid uhelnatý"
+    ],
+    "t": "Oxid uhelnatý"
+   },
+   {
+    "c": "DROGY",
+    "col": "gray",
+    "s": [
+     "Drogy"
+    ],
+    "t": "Drogy"
+   },
+   {
+    "c": "HOUBY",
+    "col": "gray",
+    "s": [],
+    "t": "HOUBY"
+   },
+   {
+    "c": "LÉKY",
+    "col": "gray",
+    "s": [
+     "Léky"
+    ],
+    "t": "Léky"
+   },
+   {
+    "c": "NOXA_JINÁ",
+    "col": "gray",
+    "s": [
+     "Noxa jiná"
+    ],
+    "t": "Noxa jiná"
+   },
+   {
+    "c": "NOXA_NEZNÁMÁ",
+    "col": "gray",
+    "s": [
+     "Noxa neznámá"
+    ],
+    "t": "Noxa neznámá"
+   },
+   {
+    "c": "POTRAVINY",
+    "col": "gray",
+    "s": [
+     "Potraviny"
+    ],
+    "t": "Potraviny"
+   }
+  ],
+  "Jiné": [
+   {
+    "c": "UROTECHN_POTÍŽE",
+    "col": "green",
+    "s": [
+     "Urotechnické potíže"
+    ],
+    "t": "NEBO: neodvádějící/vypadlý urokatetr, výměna PMK, bez celkových příznaků, DRNR nedostupná",
+    "b": "c051"
+   },
+   {
+    "c": "PODĚKOVÁNÍ",
+    "col": "yellow",
+    "s": [],
+    "t": "PODĚKOVÁNÍ"
+   }
+  ],
+  "Křečové stavy": [
+   {
+    "c": "KŘEČE_FEBRILNÍ",
+    "col": "blue",
+    "s": [
+     "Křeče febrilní"
+    ],
+    "t": "Febrilní křeče / křeče v těhotenství / neznámá příčina",
+    "b": "c016"
+   },
+   {
+    "c": "KŘEČE_NEZNÁMÉ",
+    "col": "blue",
+    "s": [
+     "Křeče bez známého původu"
+    ],
+    "t": "Křeče neznámého původu, celotělové s poruchou vědomí",
+    "b": "c016"
+   },
+   {
+    "c": "KŘEČE_V_GRAVIDI",
+    "col": "blue",
+    "s": [
+     "Křeče v souvislosti s graviditou"
+    ],
+    "t": "Febrilní křeče / křeče v těhotenství / neznámá příčina",
+    "b": "c016"
+   },
+   {
+    "c": "PO_KŘ_NEPROBÍRÁ",
+    "col": "blue",
+    "s": [
+     "neprobírá se"
+    ],
+    "t": "Opakovaný křečový stav s rozestupy mezi jednotlivými záchvaty, nebo po křečích několik minut a neprobírá se (hrozící status epil.)",
+    "b": "c016"
+   },
+   {
+    "c": "OPAK_KŘEČ_STAV",
+    "col": "blue",
+    "s": [
+     "Opakovaný křečový stav"
+    ],
+    "t": "Opakovaný křečový stav s rozestupy mezi jednotlivými záchvaty, nebo po křečích několik minut a neprobírá se (hrozící status epil.)",
+    "b": "c016"
+   },
+   {
+    "c": "KŘEČE_EPILEPTIK",
+    "col": "mag",
+    "s": [
+     "Epileptik"
+    ],
+    "t": "Křeče probíhající u léčeného nebo známého epileptika",
+    "b": "c017"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Stav po epileptickém záchvatu u známého epileptika Probírá se, začíná komunikovat nebo hyperventilační tetanie",
+    "b": "c018"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Stav po epileptickém záchvatu u známého epileptika Probírá se, začíná komunikovat nebo hyperventilační tetanie",
+    "b": "c018"
+   },
+   {
+    "c": "PO_KŘ_PROBÍRÁ",
+    "col": "green",
+    "s": [
+     "Po křečích"
+    ],
+    "t": "Probírá se, začíná komunikovat nebo hyperventilační tetanie",
+    "b": "c018"
+   },
+   {
+    "c": "PO_KŘ_EPILEPTI",
+    "col": "green",
+    "s": [
+     "Po epileptickém záchvatu"
+    ],
+    "t": "Stav po epileptickém záchvatu u známého epileptika",
+    "b": "c018"
+   },
+   {
+    "c": "TETANIE",
+    "col": "green",
+    "s": [
+     "Tetanie"
+    ],
+    "t": "Probírá se, začíná komunikovat nebo hyperventilační tetanie",
+    "b": "c018"
+   },
+   {
+    "c": "DIABETIK",
+    "col": "gray",
+    "s": [
+     "Diabetik"
+    ],
+    "t": "Diabetik"
+   },
+   {
+    "c": "EPILEPTIK",
+    "col": "gray",
+    "s": [
+     "Epileptik"
+    ],
+    "t": "Epileptik"
+   }
+  ],
+  "MU - MATRA 722": [
+   {
+    "c": "AKTIVNÍ_STŘELEC",
+    "col": "red",
+    "s": [
+     "AKTIVNÍ STŘELEC !!! DODRŽUJ BEZPEČNOST"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "AUTOBUS_NEHODA",
+    "col": "red",
+    "s": [
+     "Nehoda autobusu"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "BYTOVKA",
+    "col": "red",
+    "s": [
+     "Bytový dům"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "DOPRAVNÍ_NEHODA",
+    "col": "red",
+    "s": [
+     "Dopravní nehoda"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "EPIDEMIE",
+    "col": "red",
+    "s": [
+     "Epidemie"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "EVAKU_NEMOCNICE",
+    "col": "red",
+    "s": [
+     "Evakuace nemocnice"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "INTOXIKACE",
+    "col": "red",
+    "s": [
+     "Intoxikace"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "LETADLO_NEHODA",
+    "col": "red",
+    "s": [
+     "Nehoda letadla"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "NA",
+    "col": "red",
+    "s": [
+     "Nákladní automobil"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "OA",
+    "col": "red",
+    "s": [
+     "Osobní automobil"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "PANELÁK",
+    "col": "red",
+    "s": [
+     "Panelový dům"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "POVODEŇ",
+    "col": "red",
+    "s": [
+     "Povodeň"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "POŽÁR",
+    "col": "red",
+    "s": [
+     "Požár"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "PRŮMYSL_AREÁL",
+    "col": "red",
+    "s": [
+     "Průmyslový areál"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "RD",
+    "col": "red",
+    "s": [
+     "Rodinný dům"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "TROLEJBUS_NEHOD",
+    "col": "red",
+    "s": [
+     "Nehoda trolejbusu"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "ÚNIK_NEBEZ_LÁTK",
+    "col": "red",
+    "s": [
+     "Únik nebezpečných látek (CBRNE)"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "VLAK_NEHODA",
+    "col": "red",
+    "s": [
+     "Nehoda vlaku"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   },
+   {
+    "c": "VÝBUCH",
+    "col": "red",
+    "s": [
+     "Výbuch"
+    ],
+    "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
+    "b": "c076"
+   }
+  ],
+  "Neúrazové krvácení": [
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Bledost, kolaps a MASIVNÍ krvácení z nezastavitelné oblasti (zejm. GIT, URO, GYN, DC)., AVPU - U (nedýchá)",
+    "b": "c041"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "KONTINUÁLNÍ krvác. většího char. z nezastavitelné oblasti (GIT, URO, GYN, DC), ekviv. 150 ml/min, AVPU-U (dýchá)",
+    "b": "c042"
+   },
+   {
+    "c": "ZÁVA_KRV_NEZAST",
+    "col": "blue",
+    "s": [
+     "Kontinuální závažné nezastavitelné krvácení"
+    ],
+    "t": "KONTINUÁLNÍ krvác. většího char. z nezastavitelné oblasti (GIT, URO, GYN, DC), ekviv. 150 ml/min, AVPU-U (dýchá)",
+    "b": "c042"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "ZÁVAŽNÉ krvácení z končetin (varixy), AVPU- P",
+    "b": "c043"
+   },
+   {
+    "c": "ZÁVA_KRV_Z_KONČ",
+    "col": "mag",
+    "s": [
+     "Závažné krvácení z končetin"
+    ],
+    "t": "ZÁVAŽNÉ krvácení z končetin (varixy), AVPU- P",
+    "b": "c043"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe, ZASTAVITELNÉ neúr. krvácení z končetin, celkový stav dobrý",
+    "b": "c044"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe, ZASTAVITELNÉ neúr. krvácení z končetin, celkový stav dobrý",
+    "b": "c044"
+   },
+   {
+    "c": "JEDNORÁZ_KRVÁCE",
+    "col": "green",
+    "s": [
+     "Jednorázové krvácení"
+    ],
+    "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe, ZASTAVITELNÉ neúr. krvácení z končetin, celkový stav dobrý",
+    "b": "c044"
+   },
+   {
+    "c": "NEZÁV_KRV_Z_KON",
+    "col": "green",
+    "s": [
+     "Nezávažné krvácení z končetin"
+    ],
+    "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe, ZASTAVITELNÉ neúr. krvácení z končetin, celkový stav dobrý",
+    "b": "c044"
+   },
+   {
+    "c": "ENTERORHAGIE",
+    "col": "gray",
+    "s": [
+     "Enterorhagie"
+    ],
+    "t": "Enterorhagie"
+   },
+   {
+    "c": "GYNEKOLOGICKÉ",
+    "col": "gray",
+    "s": [
+     "Gynekologické krvácení"
+    ],
+    "t": "Gynekologické krvácení"
+   },
+   {
+    "c": "HEMATEMEZA",
+    "col": "gray",
+    "s": [
+     "Hemateméza"
+    ],
+    "t": "Hemateméza"
+   },
+   {
+    "c": "HEMOPTÝZA",
+    "col": "gray",
+    "s": [
+     "Hemoptýza"
+    ],
+    "t": "Hemoptýza"
+   },
+   {
+    "c": "MELÉNA",
+    "col": "gray",
+    "s": [
+     "Meléna"
+    ],
+    "t": "Meléna"
+   },
+   {
+    "c": "ORL",
+    "col": "gray",
+    "s": [
+     "ORL krvácení"
+    ],
+    "t": "ORL krvácení"
+   },
+   {
+    "c": "UROLOGICKÉ",
+    "col": "gray",
+    "s": [
+     "Urologické krvácení"
+    ],
+    "t": "Urologické krvácení"
+   },
+   {
+    "c": "VARIXY",
+    "col": "gray",
+    "s": [
+     "Krvácení z varixu"
+    ],
+    "t": "Krvácení z varixu"
+   }
+  ],
+  "Neurologické stavy": [
+   {
+    "c": "HYPERVENTILACE",
+    "col": "green",
+    "s": [
+     "Hyperventilace"
+    ],
+    "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
+    "b": "c027"
+   },
+   {
+    "c": "PARESTEZIE",
+    "col": "green",
+    "s": [
+     "Parestezie"
+    ],
+    "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
+    "b": "c027"
+   },
+   {
+    "c": "PREKOLAPS",
+    "col": "green",
+    "s": [
+     "Prekolaps"
+    ],
+    "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
+    "b": "c027"
+   },
+   {
+    "c": "TŘES",
+    "col": "green",
+    "s": [
+     "Třes"
+    ],
+    "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
+    "b": "c027"
+   },
+   {
+    "c": "VERTIGO",
+    "col": "green",
+    "s": [
+     "Vertigo"
+    ],
+    "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
+    "b": "c027"
+   },
+   {
+    "c": "ZMATENOST",
+    "col": "green",
+    "s": [
+     "Zmatenost bez anamnézy"
+    ],
+    "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
+    "b": "c027"
+   },
+   {
+    "c": "DIABETIK",
+    "col": "gray",
+    "s": [
+     "Diabetik"
+    ],
+    "t": "Diabetik"
+   },
+   {
+    "c": "EPILEPTIK",
+    "col": "gray",
+    "s": [
+     "Epileptik"
+    ],
+    "t": "Epileptik"
+   },
+   {
+    "c": "HYPERTONIK",
+    "col": "gray",
+    "s": [
+     "Hypertonik"
+    ],
+    "t": "Hypertonik"
+   }
+  ],
+  "Oběšení": [
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá, NEBO: kritická dušnost, nejsou jisté známky smrti,",
+    "b": "c068"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá, NEBO: kritická dušnost, nejsou jisté známky smrti,",
+    "b": "c068"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá, NEBO: kritická dušnost, nejsou jisté známky smrti,",
+    "b": "c068"
+   },
+   {
+    "c": "STÁLE_VISÍCÍ",
+    "col": "red",
+    "s": [
+     "Nalezen stále visící"
+    ],
+    "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá, NEBO: kritická dušnost, nejsou jisté známky smrti,",
+    "b": "c068"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Stavy po oběšení, porucha vědomí, AVPU-U dýchá, nebo již při vědomí, komunikuje + další závažný příznak (nekritická dušnost, paréza končetin, psychiatrické přízn.),",
+    "b": "c069"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Stavy po oběšení, porucha vědomí, AVPU-U dýchá, nebo již při vědomí, komunikuje + další závažný příznak (nekritická dušnost, paréza končetin, psychiatrické přízn.),",
+    "b": "c069"
+   },
+   {
+    "c": "PARÉZ/BRNĚ_KONČ",
+    "col": "blue",
+    "s": [
+     "Paréza/brnění končetin"
+    ],
+    "t": "Stavy po oběšení, porucha vědomí, AVPU-U dýchá, nebo již při vědomí, komunikuje + další závažný příznak (nekritická dušnost, paréza končetin, psychiatrické přízn.),",
+    "b": "c069"
+   },
+   {
+    "c": "PO_ODŘÍZNUTÍ",
+    "col": "blue",
+    "s": [],
+    "t": "Stavy po oběšení, porucha vědomí, AVPU-U dýchá, nebo již při vědomí, komunikuje + další závažný příznak (nekritická dušnost, paréza končetin, psychiatrické přízn.),",
+    "b": "c069"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Porucha vědomí AVPU-P není přítomná další závažná okolnost",
+    "b": "c070"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Pacient po oběšení, AVPU-V, AVPU-A, není přítomná další závažná okolnost",
+    "b": "c071"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Pacient po oběšení, AVPU-V, AVPU-A, není přítomná další závažná okolnost",
+    "b": "c071"
+   }
+  ],
+  "Ostatní": [],
+  "Popálení, poleptání": [
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "NEBO: popáleniny + dušnost (nemůže mluvit, schopen říci max slovo)",
+    "b": "c061"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "NEBO: popáleniny + dušnost (nemůže mluvit, schopen říci max slovo)",
+    "b": "c061"
+   },
+   {
+    "c": "MASIVNÍ_POP_ORL",
+    "col": "red",
+    "s": [
+     "Závažné popáleniny ORL oblasti"
+    ],
+    "t": "Masivní popáleniny ORL oblasti či očí",
+    "b": "c061"
+   },
+   {
+    "c": "POPÁL_ROZS/HLUB",
+    "col": "red",
+    "s": [
+     "Popálení/poleptání rozsáhlé/hluboké"
+    ],
+    "t": "Hluboké popáleniny / rozsáhlé popáleniny",
+    "b": "c061"
+   },
+   {
+    "c": "VÝBUCH",
+    "col": "red",
+    "s": [
+     "Výbuch"
+    ],
+    "t": "NEBO: Výbuch",
+    "b": "c061"
+   },
+   {
+    "c": "POPÁL_DÍTĚ",
+    "col": "blue",
+    "s": [
+     "Popáleniny dítěte"
+    ],
+    "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
+    "b": "c062"
+   },
+   {
+    "c": "POPÁL_DOSP_>_9%",
+    "col": "blue",
+    "s": [
+     "Popáleniny dospělý nad 9%"
+    ],
+    "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
+    "b": "c062"
+   },
+   {
+    "c": "POPÁL_EL_PROUD",
+    "col": "blue",
+    "s": [
+     "Elektrický proud"
+    ],
+    "t": "NEBO: popáleniny El.proudem",
+    "b": "c062"
+   },
+   {
+    "c": "POPÁL_GENITÁL",
+    "col": "blue",
+    "s": [],
+    "t": "NEBO: pop. v predikovatelné oblasti = obličej, krk, genitál",
+    "b": "c062"
+   },
+   {
+    "c": "ZÁVAŽ_POP_OBLIČ",
+    "col": "blue",
+    "s": [
+     "Závažné popáleniny obličeje"
+    ],
+    "t": "NEBO: pop. v predikovatelné oblasti = obličej, krk, genitál",
+    "b": "c062"
+   },
+   {
+    "c": "ZÁVAŽ_POP_ORL",
+    "col": "blue",
+    "s": [
+     "Závažné popáleniny ORL oblasti"
+    ],
+    "t": "NEBO: závažné popáleniny ORL oblasti či očí",
+    "b": "c062"
+   },
+   {
+    "c": "POPÁL_DOSP_<_9%",
+    "col": "green",
+    "s": [
+     "Popáleniny dospělý pod 9%"
+    ],
+    "t": "Povrchové popáleniny menšího rozsahu a hloubky, nepatřící do skupiny výše, popáleniny dospělého < 9%",
+    "b": "c063"
+   },
+   {
+    "c": "POPÁL_POVRCHOVÉ",
+    "col": "green",
+    "s": [
+     "Popáleniny povrchové"
+    ],
+    "t": "Povrchové popáleniny menšího rozsahu a hloubky, nepatřící do skupiny výše, popáleniny dospělého < 9%",
+    "b": "c063"
+   },
+   {
+    "c": "BŘICHO",
+    "col": "gray",
+    "s": [
+     "Břicho"
+    ],
+    "t": "Břicho"
+   },
+   {
+    "c": "DK",
+    "col": "gray",
+    "s": [
+     "Dolní končetina"
+    ],
+    "t": "Dolní končetina"
+   },
+   {
+    "c": "HK",
+    "col": "gray",
+    "s": [
+     "Horní končetina"
+    ],
+    "t": "Horní končetina"
+   },
+   {
+    "c": "HLAVA",
+    "col": "gray",
+    "s": [
+     "Hlava"
+    ],
+    "t": "Hlava"
+   },
+   {
+    "c": "HRUDNÍK",
+    "col": "gray",
+    "s": [
+     "Hrudník"
+    ],
+    "t": "Hrudník"
+   },
+   {
+    "c": "RUKA",
+    "col": "gray",
+    "s": [
+     "Ruka"
+    ],
+    "t": "Ruka"
+   },
+   {
+    "c": "ZÁDA",
+    "col": "gray",
+    "s": [
+     "Záda"
+    ],
+    "t": "Záda"
+   }
+  ],
+  "Porucha vědomí": [
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
+    "b": "c002"
+   },
+   {
+    "c": "GASPING",
+    "col": "red",
+    "s": [
+     "Gasping"
+    ],
+    "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
+    "b": "c002"
+   },
+   {
+    "c": "CHRČÍ",
+    "col": "red",
+    "s": [
+     "Chrčí"
+    ],
+    "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
+    "b": "c002"
+   },
+   {
+    "c": "POUŽITÍ_AED",
+    "col": "red",
+    "s": [
+     "Použití AED"
+    ],
+    "t": "TANR indikován či TANR nelze",
+    "b": "c002"
+   },
+   {
+    "c": "NZO_SPATŘENÁ",
+    "col": "red",
+    "s": [],
+    "t": "Spatřený kolaps, nereaguje na oslovení, bolest, nedýchá normálně (gasping), zahájení TANR",
+    "b": "c001"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Nereaguje na oslovení a bolest, nebo pouze grimasuje, dýchá normálně, pravidelně, opakovaně kolabuje (probere se, následně ihned kolaps), AVPU-U dýchá",
+    "b": "c003"
+   },
+   {
+    "c": "STÁLE_KOLABUJE",
+    "col": "blue",
+    "s": [
+     "Opakovaný kolaps"
+    ],
+    "t": "Nereaguje na oslovení a bolest, nebo pouze grimasuje, dýchá normálně, pravidelně, opakovaně kolabuje (probere se, následně ihned kolaps), AVPU-U dýchá",
+    "b": "c003"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Nereaguje na oslovení, ale reaguje na bolestivý podnět slovní reakcí, zachovalé spontánní dýchání, AVPU-P",
+    "b": "c004"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Stav po kolapsu/prekolaps, nyní při vědomí, bez obtíží, AVPU-A",
+    "b": "c005"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "AVPU-V",
+    "b": "c005"
+   },
+   {
+    "c": "BEZV_OHLEDÁNÍ",
+    "col": "green",
+    "s": [
+     "ohledání"
+    ],
+    "t": "Nález těla zemřelého a koroner nedostupný",
+    "b": "c006"
+   },
+   {
+    "c": "LEŽ_OSOB_STAV_?",
+    "col": "green",
+    "s": [
+     "Ležící osoba"
+    ],
+    "t": "Ležící osoba, nelze ověřit stav životních funkcí",
+    "b": "c005"
+   },
+   {
+    "c": "PO_KOLAPSU",
+    "col": "green",
+    "s": [
+     "Po kolapsu"
+    ],
+    "t": "Stav po kolapsu/prekolaps, nyní při vědomí, bez obtíží, AVPU-A",
+    "b": "c005"
+   },
+   {
+    "c": "PREKOLAPS",
+    "col": "green",
+    "s": [
+     "Prekolaps"
+    ],
+    "t": "Stav po kolapsu/prekolaps, nyní při vědomí, bez obtíží, AVPU-A",
+    "b": "c005"
+   },
+   {
+    "c": "DIABETIK",
+    "col": "gray",
+    "s": [
+     "Diabetik"
+    ],
+    "t": "Diabetik"
+   },
+   {
+    "c": "EPILEPTIK",
+    "col": "gray",
+    "s": [
+     "Epileptik"
+    ],
+    "t": "Epileptik"
+   },
+   {
+    "c": "KARDIAK",
+    "col": "gray",
+    "s": [
+     "Kardiak"
+    ],
+    "t": "Kardiak"
+   },
+   {
+    "c": "KANDIDÁT_ECPR",
+    "col": "orange",
+    "s": [],
+    "t": "KANDIDÁT_ECPR"
+   }
+  ],
+  "Posouzení stavu": [
+   {
+    "c": "NA_ŽÁDOST_PČR",
+    "col": "gray",
+    "s": [
+     "Na žádost PČR"
+    ],
+    "t": "Na žádost PČR"
+   }
+  ],
+  "Převoz": [
+   {
+    "c": "NA_VYŠŠÍ_PRACOV",
+    "col": "orange",
+    "s": [
+     "Na vyšší pracoviště"
+    ],
+    "t": "Na vyšší pracoviště"
+   },
+   {
+    "c": "PRODLE_INTERVEN",
+    "col": "orange",
+    "s": [
+     "Navazuje intervence"
+    ],
+    "t": "Navazuje intervence"
+   },
+   {
+    "c": "PRODLE_TRIAGE+",
+    "col": "orange",
+    "s": [
+     "Triage pozitivita"
+    ],
+    "t": "Triage pozitivita"
+   },
+   {
+    "c": "PRODLE_NEODKLAD",
+    "col": "orange",
+    "s": [
+     "Akutní - nesnese odkladu"
+    ],
+    "t": "Akutní - nesnese odkladu"
+   },
+   {
+    "c": "GCS_<_NEBO_=_12",
+    "col": "teal",
+    "s": [
+     "GCS pod 12"
+    ],
+    "t": "GCS 12 a méně"
+   },
+   {
+    "c": "VENTILA_PODPORA",
+    "col": "teal",
+    "s": [
+     "Dýchání s ventilační podporou"
+    ],
+    "t": "Dýchání s ventilační podporou"
+   },
+   {
+    "c": "UPV_ANO",
+    "col": "teal",
+    "s": [
+     "Pacient na UPV"
+    ],
+    "t": "Pacient na UPV (NE samotná inhalace O2 polomaskou či nosními brýlemi)"
+   },
+   {
+    "c": "SpO2_s_O2_<_90%",
+    "col": "teal",
+    "s": [
+     "SpO2 s O2 pod 90%"
+    ],
+    "t": "SpO2 pod 90 % při inhalační kyslíkové léčbě"
+   },
+   {
+    "c": "OBĚH_NESTABILNÍ",
+    "col": "teal",
+    "s": [
+     "Oběhově nestabilní"
+    ],
+    "t": "Známky oběhové nestability s nutností aktivní kontinuální farmakologické podpory"
+   },
+   {
+    "c": "OBĚH_VAZOAKTIV",
+    "col": "teal",
+    "s": [
+     "Kontinuálně vazoaktivní léky"
+    ],
+    "t": "Známky oběhové nestability s nutností aktivní kontinuální farmakologické podpory"
+   },
+   {
+    "c": "OBĚH_PODPORA",
+    "col": "teal",
+    "s": [
+     "Kontinuálně podpora oběhu"
+    ],
+    "t": "Známky oběhové nestability s nutností aktivní kontinuální farmakologické podpory"
+   },
+   {
+    "c": "AKS_<_3H_OD_DG",
+    "col": "teal",
+    "s": [
+     "AKS do 3 hodin od diagnózy"
+    ],
+    "t": "Akutní infarkt myokardu do 3 hodin od diagnostiky nebo AIM s kardiogenním šokem"
+   },
+   {
+    "c": "POLYTRAUMA_ANO",
+    "col": "teal",
+    "s": [
+     "Polytrauma"
+    ],
+    "t": "Polytrauma"
+   },
+   {
+    "c": "NEOŠETŘITEL_ŽOK",
+    "col": "teal",
+    "s": [
+     "Neošetřitelný ŽOK (velké cévy/GIT/GYN)"
+    ],
+    "t": "Neošetřit. zdroj život ohrož. krvácení (zejm. ruptury velkých cév, neoš. zdroj krvácení z GIT, GYN)"
+   },
+   {
+    "c": "INKUBÁTOR_TÝM",
+    "col": "teal",
+    "s": [
+     "Patologický novorozenec s NEO lékařem"
+    ],
+    "t": "Patologický novorozenec – převoz inkubátoru neonatologickým týmem"
+   },
+   {
+    "c": "POPÁL_ANALGOSED",
+    "col": "teal",
+    "s": [
+     "Rozsáhlé popáleniny s analgosedací"
+    ],
+    "t": "Rozsáhlé popáleniny, pac. analgosedovaný se sníženou kvalitou vědomí v důsledku analgosedace"
+   },
+   {
+    "c": "KONTRAKC_<_5MIN",
+    "col": "teal",
+    "s": [
+     "Hrozící porod kontrakce pod 5 min"
+    ],
+    "t": "Hrozící porod, kontrakce pod 5 minut nebo kontinuální aplikace tokolýzy (transport in utero)"
+   },
+   {
+    "c": "TOKOLÝZA_ANO",
+    "col": "teal",
+    "s": [
+     "Kontinuálně tokolýza"
+    ],
+    "t": "Hrozící porod, kontrakce pod 5 minut nebo kontinuální aplikace tokolýzy (transport in utero)"
+   },
+   {
+    "c": "CMP_V_TER_OKNĚ",
+    "col": "blue",
+    "s": [
+     "CMP triage pozitivní"
+    ],
+    "t": "Převoz na specializované pracoviště",
+    "b": "c081"
+   },
+   {
+    "c": "PRODL_+_LÉKAŘ",
+    "col": "blue",
+    "s": [
+     "Časové prodlení + lékař"
+    ],
+    "t": "Nebezpečí časového prodlení",
+    "b": "c080"
+   },
+   {
+    "c": "MEZIKRAJSKÝ",
+    "col": "olive",
+    "s": [
+     "Mezikrajský převoz"
+    ],
+    "t": "Mezikrajský převoz"
+   },
+   {
+    "c": "MEZISTÁTNÍ",
+    "col": "olive",
+    "s": [],
+    "t": "MEZISTÁTNÍ"
+   },
+   {
+    "c": "VNITRO",
+    "col": "olive",
+    "s": [
+     "Vnitronemocniční převoz"
+    ],
+    "t": "Vnitronemocniční převoz"
+   },
+   {
+    "c": "MEDITRANS",
+    "col": "orange",
+    "s": [
+     "Předáno MEDITRANSU"
+    ],
+    "t": "Předáno MEDITRANSU"
+   },
+   {
+    "c": "CŽK",
+    "col": "gray",
+    "s": [
+     "CŽK"
+    ],
+    "t": "CŽK"
+   },
+   {
+    "c": "DÁVKOVAČ",
+    "col": "gray",
+    "s": [
+     "Dávkovač"
+    ],
+    "t": "Dávkovač"
+   },
+   {
+    "c": "HRUDNÍ_SÁNÍ",
+    "col": "gray",
+    "s": [
+     "Hrudní sání"
+    ],
+    "t": "Hrudní sání"
+   },
+   {
+    "c": "INKUBÁTOR",
+    "col": "gray",
+    "s": [
+     "Inkubátor"
+    ],
+    "t": "Inkubátor"
+   },
+   {
+    "c": "KYSLÍK",
+    "col": "gray",
+    "s": [
+     "Kyslík"
+    ],
+    "t": "Kyslík"
+   },
+   {
+    "c": "MONITOR",
+    "col": "gray",
+    "s": [
+     "Monitor"
+    ],
+    "t": "Monitor"
+   },
+   {
+    "c": "NOSÍTKA",
+    "col": "gray",
+    "s": [
+     "Nosítka"
+    ],
+    "t": "Nosítka"
+   },
+   {
+    "c": "OXYMETR",
+    "col": "gray",
+    "s": [
+     "Oxymetr"
+    ],
+    "t": "Oxymetr"
+   },
+   {
+    "c": "PMK",
+    "col": "gray",
+    "s": [
+     "PMK"
+    ],
+    "t": "PMK"
+   },
+   {
+    "c": "PŽK",
+    "col": "gray",
+    "s": [
+     "PŽK"
+    ],
+    "t": "PŽK"
+   },
+   {
+    "c": "TSK",
+    "col": "gray",
+    "s": [
+     "Tracheostomická kanyla"
+    ],
+    "t": "Tracheostomická kanyla"
+   },
+   {
+    "c": "VAKUOVÁ_MATRACE",
+    "col": "gray",
+    "s": [
+     "Vakuová matrace"
+    ],
+    "t": "Vakuová matrace"
+   },
+   {
+    "c": "VENTILÁTOR",
+    "col": "gray",
+    "s": [
+     "Ventilátor"
+    ],
+    "t": "Ventilátor"
+   }
+  ],
+  "Psychiatrické stavy": [
+   {
+    "c": "HALUC/BLUD+AGRE",
+    "col": "blue",
+    "s": [
+     "Halucinace / bludy + agrese"
+    ],
+    "t": "Halucinace nebo bludy + agrese vůči sobě či jiné osobě",
+    "b": "c028"
+   },
+   {
+    "c": "SUICID_POK_ZÁVA",
+    "col": "blue",
+    "s": [
+     "Suicidální pokus závažný"
+    ],
+    "t": "NEBO: závažný pokus o sebevraždu",
+    "b": "c028"
+   },
+   {
+    "c": "HALUCINAC/BLUDY",
+    "col": "mag",
+    "s": [
+     "Halucinace / bludy"
+    ],
+    "t": "Halucinace nebo bludy bez agrese vůči sobě či jiné osobě",
+    "b": "c029"
+   },
+   {
+    "c": "AKUTNÍ_ÚZKOST",
+    "col": "green",
+    "s": [
+     "Akutní úzkost"
+    ],
+    "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací NEBO: stresová reakce na psychickou zátěž, hyperventilace",
+    "b": "c030"
+   },
+   {
+    "c": "DEPRESE",
+    "col": "green",
+    "s": [
+     "Depresivní stav"
+    ],
+    "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
+    "b": "c030"
+   },
+   {
+    "c": "HYPERVENTILACE",
+    "col": "green",
+    "s": [
+     "Hyperventilace"
+    ],
+    "t": "NEBO: stresová reakce na psychickou zátěž, hyperventilace",
+    "b": "c030"
+   },
+   {
+    "c": "POUZE_AGRESE",
+    "col": "green",
+    "s": [
+     "Izolovaná agrese"
+    ],
+    "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
+    "b": "c030"
+   },
+   {
+    "c": "STRES_REAKCE",
+    "col": "green",
+    "s": [
+     "Stresová reakce na psychickou zátěž"
+    ],
+    "t": "NEBO: stresová reakce na psychickou zátěž, hyperventilace",
+    "b": "c030"
+   },
+   {
+    "c": "SUICID_ÚMYSLY",
+    "col": "green",
+    "s": [
+     "Suicidální úmysly"
+    ],
+    "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací NEBO: stresová reakce na psychickou zátěž, hyperventilace",
+    "b": "c030"
+   },
+   {
+    "c": "ZMATENOST",
+    "col": "green",
+    "s": [
+     "Zmatenost bez anamnézy"
+    ],
+    "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
+    "b": "c030"
+   }
+  ],
+  "Technická jízda": [],
+  "Tonutí": [
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
+    "b": "c057"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
+    "b": "c057"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
+    "b": "c057"
+   },
+   {
+    "c": "TOPÍ_SE_VE_VODĚ",
+    "col": "red",
+    "s": [],
+    "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
+    "b": "c057"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)",
+    "b": "c058"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)",
+    "b": "c058"
+   },
+   {
+    "c": "NA_BŘEHU_PO_TON",
+    "col": "blue",
+    "s": [
+     "Na břehu po tonutí"
+    ],
+    "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)",
+    "b": "c058"
+   },
+   {
+    "c": "PARÉZ/BRNĚ_KONČ",
+    "col": "blue",
+    "s": [
+     "Paréza/brnění končetin"
+    ],
+    "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)",
+    "b": "c058"
+   },
+   {
+    "c": "VYKAŠLÁVÁ_VODU",
+    "col": "blue",
+    "s": [
+     "Vykašlává vodu"
+    ],
+    "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)",
+    "b": "c058"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-P není přítomná další závažná okolnost",
+    "b": "c059"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Pacient po tonutí, AVPU-V, AVPU-A, není přítomná další závažná okolnost",
+    "b": "c060"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Pacient po tonutí, AVPU-V, AVPU-A, není přítomná další závažná okolnost",
+    "b": "c060"
+   }
+  ],
+  "Trauma": [
+   {
+    "c": "AMPUTACE_KONČET",
+    "col": "red",
+    "s": [
+     "Amputace HK/DK"
+    ],
+    "t": "Masivní nezastavitelné krvácení, amputace končetiny",
+    "b": "c053"
+   },
+   {
+    "c": "AVPU-U_NEDÝCHÁ",
+    "col": "red",
+    "s": [
+     "AVPU-U",
+     "nedýchá"
+    ],
+    "t": "Poruchy vědomí = AVPU-U nedýchá",
+    "b": "c053"
+   },
+   {
+    "c": "DUŠ_NEMŮŽ_MLUVI",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
+    "b": "c053"
+   },
+   {
+    "c": "DUŠ_POUZE_SLOVO",
+    "col": "red",
+    "s": [
+     "Dušnost kritická"
+    ],
+    "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
+    "b": "c053"
+   },
+   {
+    "c": "MAS_KRVÁ_NEZAST",
+    "col": "red",
+    "s": [
+     "Masivní krvácení nezastavitelné"
+    ],
+    "t": "Masivní nezastavitelné krvácení, amputace končetiny",
+    "b": "c053"
+   },
+   {
+    "c": "POPÁL_ROZS/HLUB",
+    "col": "red",
+    "s": [
+     "Popálení/poleptání rozsáhlé/hluboké"
+    ],
+    "t": "Závažné rozsáhlé popáleniny / poleptání",
+    "b": "c053"
+   },
+   {
+    "c": "AVPU-U_DÝCHÁ",
+    "col": "blue",
+    "s": [
+     "AVPU-U",
+     "dýchá"
+    ],
+    "t": "Porucha vědomí = AVPU-U dýchá,",
+    "b": "c054"
+   },
+   {
+    "c": "DÍTĚ_ SUSP_ANALG",
+    "col": "blue",
+    "s": [
+     "Dítě - předpoklad potřeby analgezie/sedace"
+    ],
+    "t": "Dítě - předpoklad potřeby analgezie/sedace",
+    "b": "c054"
+   },
+   {
+    "c": "DUŠ_POUZE_VĚTU",
+    "col": "blue",
+    "s": [
+     "Dušnost"
+    ],
+    "t": "Dušnost nekritická, bez známek dušení, schopen říci pouze větu",
+    "b": "c054"
+   },
+   {
+    "c": "PÁD_DÍTĚ_>3xVÝŠ",
+    "col": "blue",
+    "s": [
+     "Pád z výše > 3 x výška dítěte"
+    ],
+    "t": "Pád z výše >6 m NEBO: trojnásobek své výšky (děti)",
+    "b": "c054"
+   },
+   {
+    "c": "PÁD_Z_VÝŠE_>6M",
+    "col": "blue",
+    "s": [
+     "Pád z výše > 6 m"
+    ],
+    "t": "Pád z výše >6 m NEBO: trojnásobek své výšky (děti)",
+    "b": "c054"
+   },
+   {
+    "c": "PARÉZ/BRNĚ_KONČ",
+    "col": "blue",
+    "s": [
+     "Paréza/brnění končetin"
+    ],
+    "t": "Paréza nebo brnění končetin",
+    "b": "c054"
+   },
+   {
+    "c": "PERFO_DUTIN_POR",
+    "col": "blue",
+    "s": [
+     "Perforační dutinové poranění"
+    ],
+    "t": "Perforační poranění hlavy, krku, hrudníku, břicha, pánve",
+    "b": "c054"
+   },
+   {
+    "c": "POK_KRVÁ_NEZAST",
+    "col": "blue",
+    "s": [
+     "Pokračující krvácení většího rozsahu nezastavitelné"
+    ],
+    "t": "Pokračující nezastavitelné krvácení většího rozsahu",
+    "b": "c054"
+   },
+   {
+    "c": "PŘEJETÍ_VOZIDLE",
+    "col": "blue",
+    "s": [
+     "Přejetí vozidlem"
+    ],
+    "t": "Přejetí vozidlem",
+    "b": "c054"
+   },
+   {
+    "c": "ZAVAL_TĚŽK_PŘED",
+    "col": "blue",
+    "s": [
+     "Zavalení těžkými předměty"
+    ],
+    "t": "Zavalení těžkými předměty",
+    "b": "c054"
+   },
+   {
+    "c": "ZLOM_2_DL_KOST",
+    "col": "blue",
+    "s": [
+     "Zlomenina 2 dlouhých kostí (femur, humerus, tibie)"
+    ],
+    "t": "Zlomenina 2 a více dlouhých kostí (bérec/stehno/paže)",
+    "b": "c054"
+   },
+   {
+    "c": "ZLOM_OTEVŘ_KOST",
+    "col": "blue",
+    "s": [
+     "Otevřená zlomenina"
+    ],
+    "t": "Otevřená zlomenina",
+    "b": "c054"
+   },
+   {
+    "c": "AVPU-P",
+    "col": "mag",
+    "s": [
+     "AVPU-P"
+    ],
+    "t": "AVPU-P, poúrazová zmatenost",
+    "b": "c055"
+   },
+   {
+    "c": "POÚRAZ_ZMATENOS",
+    "col": "mag",
+    "s": [
+     "Poúrazová zmatenost"
+    ],
+    "t": "AVPU-P, poúrazová zmatenost",
+    "b": "c055"
+   },
+   {
+    "c": "ZÁVA_KRV_Z_KONČ",
+    "col": "mag",
+    "s": [
+     "Závažné krvácení z končetin"
+    ],
+    "t": "Závažné krvácení z končetin",
+    "b": "c055"
+   },
+   {
+    "c": "AMPUTACE_PRSTŮ",
+    "col": "green",
+    "s": [
+     "Amputace prstů"
+    ],
+    "t": "Ztrátové poranění prstů",
+    "b": "c056"
+   },
+   {
+    "c": "AVPU-A",
+    "col": "green",
+    "s": [
+     "AVPU-A"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení",
+    "b": "c056"
+   },
+   {
+    "c": "AVPU-V",
+    "col": "green",
+    "s": [
+     "AVPU-V"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení",
+    "b": "c056"
+   },
+   {
+    "c": "BEZ_ZÁVAŽ_PŘÍZN",
+    "col": "green",
+    "s": [
+     "Bez závažných příznaků"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A",
+    "b": "c056"
+   },
+   {
+    "c": "BOLEST_HRUDNÍKU",
+    "col": "green",
+    "s": [
+     "Bolest hrudníku"
+    ],
+    "t": "Tupé trauma hrudníku, břicha, pánve, zad",
+    "b": "c056"
+   },
+   {
+    "c": "KOMOCE_MOZKU",
+    "col": "green",
+    "s": [
+     "Komoční syndrom"
+    ],
+    "t": "Komoční syndrom nebo psychický otřes",
+    "b": "c056"
+   },
+   {
+    "c": "KRČEK_STEH_KOST",
+    "col": "green",
+    "s": [
+     "Krček stehnní kosti"
+    ],
+    "t": "Zavřená zlomenina, vykloubení",
+    "b": "c056"
+   },
+   {
+    "c": "LUXACE_KLOUBU",
+    "col": "green",
+    "s": [
+     "Luxace kloubu"
+    ],
+    "t": "Zavřená zlomenina, vykloubení",
+    "b": "c056"
+   },
+   {
+    "c": "OTEVŘENÉ_RÁNY",
+    "col": "green",
+    "s": [
+     "Otevřené rány"
+    ],
+    "t": "Otevřené rány menšího rozsahu",
+    "b": "c056"
+   },
+   {
+    "c": "PÁD_Z_VÝŠE_<6M",
+    "col": "green",
+    "s": [
+     "Pád z výše < 6 m"
+    ],
+    "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení",
+    "b": "c056"
+   },
+   {
+    "c": "PSYCHICKÝ_OTŘES",
+    "col": "green",
+    "s": [
+     "Psychický otřes"
+    ],
+    "t": "Komoční syndrom nebo psychický otřes",
+    "b": "c056"
+   },
+   {
+    "c": "NEZÁV_KRV_Z_KON",
+    "col": "green",
+    "s": [
+     "Nezávažné krvácení z končetin"
+    ],
+    "t": "Ošetřitelné poranění bez masivního krvácení",
+    "b": "c056"
+   },
+   {
+    "c": "ZLOM_ZAVŘENÁ",
+    "col": "green",
+    "s": [
+     "Zavřená zlomenina"
+    ],
+    "t": "Zavřená zlomenina, vykloubení",
+    "b": "c056"
+   },
+   {
+    "c": "ALKOHOL",
+    "col": "gray",
+    "s": [
+     "Alkohol"
+    ],
+    "t": "Alkohol"
+   },
+   {
+    "c": "BÉREC",
+    "col": "gray",
+    "s": [
+     "Bérec"
+    ],
+    "t": "Bérec"
+   },
+   {
+    "c": "BODNÉ_PORANĚNÍ",
+    "col": "gray",
+    "s": [
+     "Bodné poranění"
+    ],
+    "t": "Bodné poranění"
+   },
+   {
+    "c": "BŘICHO",
+    "col": "gray",
+    "s": [
+     "Břicho"
+    ],
+    "t": "Břicho"
+   },
+   {
+    "c": "CIZÍ_TĚLESO",
+    "col": "gray",
+    "s": [
+     "Cizí těleso"
+    ],
+    "t": "Cizí těleso"
+   },
+   {
+    "c": "CYKLISTA",
+    "col": "gray",
+    "s": [
+     "Cyklista"
+    ],
+    "t": "Cyklista"
+   },
+   {
+    "c": "DK",
+    "col": "gray",
+    "s": [
+     "Dolní končetina"
+    ],
+    "t": "Dolní končetina"
+   },
+   {
+    "c": "ELEKTR_PROUD",
+    "col": "gray",
+    "s": [
+     "Elektrický proud"
+    ],
+    "t": "Elektrický proud"
+   },
+   {
+    "c": "HK",
+    "col": "gray",
+    "s": [
+     "Horní končetina"
+    ],
+    "t": "Horní končetina"
+   },
+   {
+    "c": "HLAVA",
+    "col": "gray",
+    "s": [
+     "Hlava"
+    ],
+    "t": "Hlava"
+   },
+   {
+    "c": "HRUDNÍK",
+    "col": "gray",
+    "s": [
+     "Hrudník"
+    ],
+    "t": "Hrudník"
+   },
+   {
+    "c": "CHODEC",
+    "col": "gray",
+    "s": [
+     "Chodec"
+    ],
+    "t": "Chodec"
+   },
+   {
+    "c": "KOLENO",
+    "col": "gray",
+    "s": [
+     "Koleno"
+    ],
+    "t": "Koleno"
+   },
+   {
+    "c": "KOLOBĚŽKA",
+    "col": "gray",
+    "s": [
+     "Koloběžka"
+    ],
+    "t": "Koloběžka"
+   },
+   {
+    "c": "KOTNÍK",
+    "col": "gray",
+    "s": [
+     "Kotník"
+    ],
+    "t": "Kotník"
+   },
+   {
+    "c": "KRK",
+    "col": "gray",
+    "s": [
+     "Krk"
+    ],
+    "t": "Krk"
+   },
+   {
+    "c": "LOKET",
+    "col": "gray",
+    "s": [
+     "Loket"
+    ],
+    "t": "Loket"
+   },
+   {
+    "c": "NAPADENÍ",
+    "col": "gray",
+    "s": [
+     "Napadení"
+    ],
+    "t": "Napadení"
+   },
+   {
+    "c": "NAPADENÍ_ZVÍŘET",
+    "col": "gray",
+    "s": [
+     "Napadení zvířetem"
+    ],
+    "t": "Napadení zvířetem"
+   },
+   {
+    "c": "NOS",
+    "col": "gray",
+    "s": [
+     "Nos"
+    ],
+    "t": "Nos"
+   },
+   {
+    "c": "OBLIČEJ",
+    "col": "gray",
+    "s": [
+     "Obličej"
+    ],
+    "t": "Obličej"
+   },
+   {
+    "c": "OKO",
+    "col": "gray",
+    "s": [
+     "Oko"
+    ],
+    "t": "Oko"
+   },
+   {
+    "c": "PÁD",
+    "col": "gray",
+    "s": [
+     "Pád"
+    ],
+    "t": "Pád"
+   },
+   {
+    "c": "PÁNEV",
+    "col": "gray",
+    "s": [
+     "Pánev"
+    ],
+    "t": "Pánev"
+   },
+   {
+    "c": "PÁTEŘ",
+    "col": "gray",
+    "s": [
+     "Páteř"
+    ],
+    "t": "Páteř"
+   },
+   {
+    "c": "PAŽE",
+    "col": "gray",
+    "s": [
+     "Paže"
+    ],
+    "t": "Paže"
+   },
+   {
+    "c": "PODCHLAZENÍ",
+    "col": "gray",
+    "s": [
+     "Podchlazení"
+    ],
+    "t": "Podchlazení"
+   },
+   {
+    "c": "PRSTY",
+    "col": "gray",
+    "s": [
+     "Prsty"
+    ],
+    "t": "Prsty"
+   },
+   {
+    "c": "PŘEDLOKTÍ",
+    "col": "gray",
+    "s": [
+     "Předloktí"
+    ],
+    "t": "Předloktí"
+   },
+   {
+    "c": "RAMENO",
+    "col": "gray",
+    "s": [
+     "Rameno"
+    ],
+    "t": "Rameno"
+   },
+   {
+    "c": "RUKA",
+    "col": "gray",
+    "s": [
+     "Ruka"
+    ],
+    "t": "Ruka"
+   },
+   {
+    "c": "STEHNO",
+    "col": "gray",
+    "s": [
+     "Stehno"
+    ],
+    "t": "Stehno"
+   },
+   {
+    "c": "STŘELNÉ_PORANĚN",
+    "col": "gray",
+    "s": [
+     "Střelné poranění"
+    ],
+    "t": "Střelné poranění"
+   },
+   {
+    "c": "UCHO",
+    "col": "gray",
+    "s": [
+     "Ucho"
+    ],
+    "t": "Ucho"
+   },
+   {
+    "c": "ZÁDA",
+    "col": "gray",
+    "s": [
+     "Záda"
+    ],
+    "t": "Záda"
+   }
+  ],
+  "VNN": [],
+  "Vstřícná jízda": [
+   {
+    "c": "NAPROTI_RZP",
+    "col": "gray",
+    "s": [],
+    "t": "NAPROTI_RZP"
+   },
+   {
+    "c": "NAPROTI_RLP",
+    "col": "gray",
+    "s": [],
+    "t": "NAPROTI_RLP"
+   },
+   {
+    "c": "RV_NAPROTI_RZP",
+    "col": "gray",
+    "s": [],
+    "t": "RV_NAPROTI_RZP"
+   }
+  ],
+  "Zvracení/průjem": [
+   {
+    "c": "BOLEST_BŘICHA",
+    "col": "green",
+    "s": [
+     "Bolest břicha"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   },
+   {
+    "c": "DEHYDRATACE",
+    "col": "green",
+    "s": [
+     "Dehydratace"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   },
+   {
+    "c": "NEREAG_NA_TERAP",
+    "col": "green",
+    "s": [
+     "Nereaguje na terapii"
+    ],
+    "t": "NEBO: nereaguje na základní terapii a je alterace stavu",
+    "b": "c049"
+   },
+   {
+    "c": "OPAK_PRŮJEM",
+    "col": "green",
+    "s": [
+     "Opakovaný průjem"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   },
+   {
+    "c": "OPAK_ZVRACENÍ",
+    "col": "green",
+    "s": [
+     "Opakované zvracení"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   },
+   {
+    "c": "PREKOLAPS",
+    "col": "green",
+    "s": [
+     "Prekolaps"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   },
+   {
+    "c": "TEPLOTA",
+    "col": "green",
+    "s": [
+     "Teplota"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   },
+   {
+    "c": "ZHORŠENÍ_STAVU",
+    "col": "green",
+    "s": [
+     "Zhoršení stavu"
+    ],
+    "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
+    "b": "c049"
+   }
+  ]
  },
  "skupiny": [
   {
@@ -480,7 +4433,7 @@
   },
   {
    "id": "stav:zvraceni-prujem",
-   "label": "Zvracení / průjem",
+   "label": "Zvracení/průjem",
    "sheet": "stav",
    "skupina": "Ostatní",
    "bricks": [
@@ -506,8 +4459,8 @@
    ]
   },
   {
-   "id": "stav:babybox",
-   "label": "Babybox",
+   "id": "stav:baby-box",
+   "label": "Baby box",
    "sheet": "stav",
    "skupina": "Ostatní",
    "bricks": [
@@ -587,7 +4540,7 @@
   },
   {
    "id": "dej:mu-matra-722",
-   "label": "MU – MATRA 722",
+   "label": "MU - MATRA 722",
    "sheet": "dej",
    "skupina": "Děj, mechanismus",
    "bricks": [
@@ -595,8 +4548,8 @@
    ]
   },
   {
-   "id": "dej:vysoce-nebezpecna-nakaza-vnn",
-   "label": "Vysoce nebezpečná nákaza (VNN)",
+   "id": "dej:vnn",
+   "label": "VNN",
    "sheet": "dej",
    "skupina": "Děj, mechanismus",
    "bricks": [
@@ -667,7 +4620,7 @@
   {
    "id": "c001",
    "tile": "stav:porucha-vedomi",
-   "klasif": "NZO – spatřená",
+   "klasif": "Porucha vědomí",
    "n": 1,
    "cmp": false,
    "dyn": false,
@@ -675,15 +4628,6 @@
    "kind": "n1",
    "lines": [
     "Spatřený kolaps, nereaguje na oslovení, bolest, nedýchá normálně (gasping), zahájení TANR"
-   ],
-   "chips": [
-    {
-     "c": "CHRČÍ",
-     "t": "Spatřený kolaps, nereaguje na oslovení, bolest, nedýchá normálně (gasping), zahájení TANR",
-     "s": [
-      "Chrčí"
-     ]
-    }
    ]
   },
   {
@@ -698,36 +4642,6 @@
    "lines": [
     "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
     "TANR indikován či TANR nelze"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-U",
-     "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
-     "s": [
-      "AVPU-U"
-     ]
-    },
-    {
-     "c": "AVPU-A",
-     "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
-     "s": [
-      "AVPU-A"
-     ]
-    },
-    {
-     "c": "AVPU-P",
-     "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
-     "s": [
-      "AVPU-P"
-     ]
-    },
-    {
-     "c": "AVPU-V",
-     "t": "Nalezen nereagující na bolest, oslovení, nejde o nález těla zemřelého, nedýchá normálně, AVPU-U nedýchá",
-     "s": [
-      "AVPU-V"
-     ]
-    }
    ]
   },
   {
@@ -741,22 +4655,6 @@
    "kind": "n2",
    "lines": [
     "Nereaguje na oslovení a bolest, nebo pouze grimasuje, dýchá normálně, pravidelně, opakovaně kolabuje (probere se, následně ihned kolaps), AVPU-U dýchá"
-   ],
-   "chips": [
-    {
-     "c": "PO_KOLAPSU",
-     "t": "Nereaguje na oslovení a bolest, nebo pouze grimasuje, dýchá normálně, pravidelně, opakovaně kolabuje (probere se, následně ihned kolaps), AVPU-U dýchá",
-     "s": [
-      "Po kolapsu"
-     ]
-    },
-    {
-     "c": "OPAK_KOLAPS",
-     "t": "Nereaguje na oslovení a bolest, nebo pouze grimasuje, dýchá normálně, pravidelně, opakovaně kolabuje (probere se, následně ihned kolaps), AVPU-U dýchá",
-     "s": [
-      "Opakovaný kolaps"
-     ]
-    }
    ]
   },
   {
@@ -770,8 +4668,7 @@
    "kind": "n2di",
    "lines": [
     "Nereaguje na oslovení, ale reaguje na bolestivý podnět slovní reakcí, zachovalé spontánní dýchání, AVPU-P"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c005",
@@ -787,22 +4684,6 @@
     "AVPU-V",
     "Stav po kolapsu/prekolaps, nyní při vědomí, bez obtíží, AVPU-A",
     "Ležící osoba, nelze ověřit stav životních funkcí"
-   ],
-   "chips": [
-    {
-     "c": "PREKOLAPS",
-     "t": "Stav po kolapsu/prekolaps, nyní při vědomí, bez obtíží, AVPU-A",
-     "s": [
-      "Prekolaps"
-     ]
-    },
-    {
-     "c": "LEŽÍCÍ_OSOBA",
-     "t": "Ležící osoba, nelze ověřit stav životních funkcí",
-     "s": [
-      "Ležící osoba"
-     ]
-    }
    ]
   },
   {
@@ -816,15 +4697,6 @@
    "kind": "n3",
    "lines": [
     "Nález těla zemřelého a koroner nedostupný"
-   ],
-   "chips": [
-    {
-     "c": "KORONER_NEDOSTUPNÝ",
-     "t": "Nález těla zemřelého a koroner nedostupný",
-     "s": [
-      "koroner nedostupný"
-     ]
-    }
    ]
   },
   {
@@ -838,8 +4710,7 @@
    "kind": "n4",
    "lines": [
     "NZO v prokazatelné době více jak 30 min bez podmínek hypotermie terminální stádium nevyléčit.nemoci bez zn.aktivity vitálních fcí jisté známky smrti (posrmtná ztuhlost, hnilobný rozklad) zranění neslučitelné se životem, nález kosterních ostatků oznámení o nálezu těla zemřelého nahláš.lékařem / vedoucím VS"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c008",
@@ -852,29 +4723,6 @@
    "kind": "n1",
    "lines": [
     "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%"
-   ],
-   "chips": [
-    {
-     "c": "DUŠ",
-     "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "DUŠ_KRITICKÁ",
-     "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "DUŠ_NÁMAHOVÁ",
-     "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
-     "s": [
-      "Dušnost námahová"
-     ]
-    }
    ]
   },
   {
@@ -889,43 +4737,6 @@
    "lines": [
     "Anginosní bolest = stenokardie (bolest klidová, svíravá, pálivá, neohraničená) s propagací nebo přítomný (pre)kolaps",
     "Objektivizovaná dušnost - schopen říci pouze větu, nebo zjištěná SpO2 75 - 81%"
-   ],
-   "chips": [
-    {
-     "c": "STENOKARDIE_S_PROPAGAC",
-     "t": "Anginosní bolest = stenokardie (bolest klidová, svíravá, pálivá, neohraničená) s propagací nebo přítomný (pre)kolaps",
-     "s": [
-      "Stenokardie s propagací"
-     ]
-    },
-    {
-     "c": "SCHOPEN_UDRŽET_KONVERZ",
-     "t": "Objektivizovaná dušnost - schopen říci pouze větu, nebo zjištěná SpO2 75 - 81%",
-     "s": [
-      "schopen udržet konverzaci"
-     ]
-    },
-    {
-     "c": "STENOKARDIE_KOLABUJE",
-     "t": "Anginosní bolest = stenokardie (bolest klidová, svíravá, pálivá, neohraničená) s propagací nebo přítomný (pre)kolaps",
-     "s": [
-      "Stenokardie + kolabuje"
-     ]
-    },
-    {
-     "c": "SCHOPEN_ŘÍCI_POUZE_VĚT",
-     "t": "Objektivizovaná dušnost - schopen říci pouze větu, nebo zjištěná SpO2 75 - 81%",
-     "s": [
-      "schopen říci pouze větu"
-     ]
-    },
-    {
-     "c": "DUŠ_KLIDOVÁ",
-     "t": "Anginosní bolest = stenokardie (bolest klidová, svíravá, pálivá, neohraničená) s propagací nebo přítomný (pre)kolaps",
-     "s": [
-      "Dušnost klidová"
-     ]
-    }
    ]
   },
   {
@@ -941,15 +4752,6 @@
     "Stenokardie bez propagace",
     "Stenokardie trvající 0-6 hodin",
     "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%"
-   ],
-   "chips": [
-    {
-     "c": "STENOKARDIE_0-6_HOD.TR",
-     "t": "Stenokardie trvající 0-6 hodin",
-     "s": [
-      "Stenokardie 0-6 hod.trvající"
-     ]
-    }
    ]
   },
   {
@@ -965,36 +4767,6 @@
     "Bolest různé intenzity, kolísavá, nebo přesně lokalizovatelná",
     "Stenokardie trvající nad 6 hodin",
     "Subjektivní dušnost - dušnost pocitová, trvající několik hodin, nebo zjištěná SpO2 nad 94%"
-   ],
-   "chips": [
-    {
-     "c": "STENOKARDIE_NAD_6_HOD.",
-     "t": "Stenokardie trvající nad 6 hodin",
-     "s": [
-      "Stenokardie nad 6 hod.trvající"
-     ]
-    },
-    {
-     "c": "BOLEST_NA_HRUDI_JINÁ/L",
-     "t": "Bolest různé intenzity, kolísavá, nebo přesně lokalizovatelná",
-     "s": [
-      "Bolest na hrudi jiná/lokalizov."
-     ]
-    },
-    {
-     "c": "DUŠ_POCITOVÁ",
-     "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin, nebo zjištěná SpO2 nad 94%",
-     "s": [
-      "Dušnost pocitová"
-     ]
-    },
-    {
-     "c": "DUŠ_TRVAJ_NĚKOL_HOD",
-     "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin, nebo zjištěná SpO2 nad 94%",
-     "s": [
-      "Dušnost trvající několik hodin"
-     ]
-    }
    ]
   },
   {
@@ -1010,27 +4782,6 @@
     "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
     "Náhlý vznik",
     "Zapojuje pomocné dýchácí svaly, neklid, apatie"
-   ],
-   "chips": [
-    {
-     "c": "DUŠ_POUZE_SLOVO",
-     "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "DUŠ_NEMŮŽ_MLUVI",
-     "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "SpO2_<74%",
-     "t": "Objektivizovaná dušnost - nemůže vůbec mluvit, pro dušnost schopen říci pouze slovo, nebo zjištěná SpO2 pod 74%",
-     "s": []
-    }
    ]
   },
   {
@@ -1045,25 +4796,6 @@
    "lines": [
     "Objektivizovaná dušnost - schopen říci pouze větu na 1 nádech,",
     "Progrese dušnosti v poslední hodině nebo zjištěná SpO2 75 - 81% příznaky LARYNGITIDY (stridor, štěkavý suchý drsný kašel)"
-   ],
-   "chips": [
-    {
-     "c": "DUŠ_POUZE_VĚTU",
-     "t": "Objektivizovaná dušnost - schopen říci pouze větu na 1 nádech,",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "SpO2_75-81%",
-     "t": "Progrese dušnosti v poslední hodině nebo zjištěná SpO2 75 - 81% příznaky LARYNGITIDY (stridor, štěkavý suchý drsný kašel)",
-     "s": []
-    },
-    {
-     "c": "LARYNGITIDA",
-     "t": "Progrese dušnosti v poslední hodině nebo zjištěná SpO2 75 - 81% příznaky LARYNGITIDY (stridor, štěkavý suchý drsný kašel)",
-     "s": []
-    }
    ]
   },
   {
@@ -1079,27 +4811,6 @@
     "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
     "Dušnost trvající déle než 1 hodinu, nebo dušnost volání z 3.ruky",
     "Nebo výrazné zhoršení chronického stavu (zejm. CHOPN, ICHS)"
-   ],
-   "chips": [
-    {
-     "c": "DUŠ_UDRŽÍ_KONVE",
-     "t": "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "SpO2_82-93%",
-     "t": "Objektiviz. dušnost - udrží konverzaci, nebo SpO2 82 - 93%",
-     "s": []
-    },
-    {
-     "c": "DUŠ_VOL_3.RUKA",
-     "t": "Dušnost trvající déle než 1 hodinu, nebo dušnost volání z 3.ruky",
-     "s": [
-      "Dušnost z volání z 3.ruky"
-     ]
-    }
    ]
   },
   {
@@ -1114,27 +4825,6 @@
    "lines": [
     "Subjektivní dušnost - dušnost pocitová, trvající několik hodin,",
     "Hyperventilace, celkový stav dobrý, nebo zjištěná SpO2 nad 94%"
-   ],
-   "chips": [
-    {
-     "c": "DUŠ_NĚKOL_HODIN",
-     "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin,",
-     "s": [
-      "Dušnost trvající několik hodin"
-     ]
-    },
-    {
-     "c": "DUŠ_POCITO/JINÁ",
-     "t": "Subjektivní dušnost - dušnost pocitová, trvající několik hodin,",
-     "s": [
-      "Dušnost pocitová"
-     ]
-    },
-    {
-     "c": "HYPERVENTICE",
-     "t": "Hyperventilace, celkový stav dobrý, nebo zjištěná SpO2 nad 94%",
-     "s": []
-    }
    ]
   },
   {
@@ -1151,41 +4841,6 @@
     "Nejde o léčeného epileptika nebo toto nelze zjistit",
     "Opakovaný křečový stav s rozestupy mezi jednotlivými záchvaty, nebo po křečích několik minut a neprobírá se (hrozící status epil.)",
     "Febrilní křeče / křeče v těhotenství / neznámá příčina"
-   ],
-   "chips": [
-    {
-     "c": "KŘEČE_FEBRILNÍ",
-     "t": "Febrilní křeče / křeče v těhotenství / neznámá příčina",
-     "s": [
-      "Křeče febrilní"
-     ]
-    },
-    {
-     "c": "KŘEČE_NEZNÁMÉ",
-     "t": "Křeče neznámého původu, celotělové s poruchou vědomí",
-     "s": [
-      "Křeče bez známého původu"
-     ]
-    },
-    {
-     "c": "KŘEČE_V_GRAVIDI",
-     "t": "Febrilní křeče / křeče v těhotenství / neznámá příčina",
-     "s": [
-      "Křeče v souvislosti s graviditou"
-     ]
-    },
-    {
-     "c": "PO_KŘ_NEPROBÍRÁ",
-     "t": "Opakovaný křečový stav s rozestupy mezi jednotlivými záchvaty, nebo po křečích několik minut a neprobírá se (hrozící status epil.)",
-     "s": []
-    },
-    {
-     "c": "OPAK_KŘEČ_STAV",
-     "t": "Opakovaný křečový stav s rozestupy mezi jednotlivými záchvaty, nebo po křečích několik minut a neprobírá se (hrozící status epil.)",
-     "s": [
-      "Opakovaný křečový stav"
-     ]
-    }
    ]
   },
   {
@@ -1200,15 +4855,6 @@
    "lines": [
     "Křeče probíhající u léčeného nebo známého epileptika",
     "Křeče s typickým průběhem svědčící pro epileptický záchvat"
-   ],
-   "chips": [
-    {
-     "c": "KŘEČE_EPILEPTIK",
-     "t": "Křeče probíhající u léčeného nebo známého epileptika",
-     "s": [
-      "Epileptik"
-     ]
-    }
    ]
   },
   {
@@ -1223,41 +4869,6 @@
    "lines": [
     "Stav po epileptickém záchvatu u známého epileptika",
     "Probírá se, začíná komunikovat nebo hyperventilační tetanie"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-A",
-     "t": "Stav po epileptickém záchvatu u známého epileptika Probírá se, začíná komunikovat nebo hyperventilační tetanie",
-     "s": [
-      "AVPU-A"
-     ]
-    },
-    {
-     "c": "AVPU-V",
-     "t": "Stav po epileptickém záchvatu u známého epileptika Probírá se, začíná komunikovat nebo hyperventilační tetanie",
-     "s": [
-      "AVPU-V"
-     ]
-    },
-    {
-     "c": "PO_KŘ_PROBÍRÁ",
-     "t": "Probírá se, začíná komunikovat nebo hyperventilační tetanie",
-     "s": [
-      "Po křečích"
-     ]
-    },
-    {
-     "c": "PO_KŘ_EPILEPTI",
-     "t": "Stav po epileptickém záchvatu u známého epileptika",
-     "s": [
-      "Po epileptickém záchvatu"
-     ]
-    },
-    {
-     "c": "TETANIE",
-     "t": "Probírá se, začíná komunikovat nebo hyperventilační tetanie",
-     "s": []
-    }
    ]
   },
   {
@@ -1272,25 +4883,6 @@
    "lines": [
     "Opakovaný výboj ICD (kardioverter)",
     "Zjištěná TF < 30/min nebo TF > 200/min"
-   ],
-   "chips": [
-    {
-     "c": "AS_<_30_MIN",
-     "t": "Zjištěná TF < 30/min nebo TF > 200/min",
-     "s": []
-    },
-    {
-     "c": "AS_>_200_MIN",
-     "t": "Zjištěná TF < 30/min nebo TF > 200/min",
-     "s": []
-    },
-    {
-     "c": "ICD_VÝBOJ_OPAK",
-     "t": "Opakovaný výboj ICD (kardioverter)",
-     "s": [
-      "Opakovaný ICD výboj (kardioverter)"
-     ]
-    }
    ]
   },
   {
@@ -1306,37 +4898,6 @@
     "Zjištěná TF 30-45/min nebo TF 150-200/min",
     "Náhle nově vzniklé palpitace nebo palpitace spojené s klidovou dušností či kolapsem či BNH",
     "Izolovaný výboj ICD (kardioverter)"
-   ],
-   "chips": [
-    {
-     "c": "AS_150-200_MIN",
-     "t": "Zjištěná TF 30-45/min nebo TF 150-200/min",
-     "s": []
-    },
-    {
-     "c": "AS_30-45_MIN",
-     "t": "Zjištěná TF 30-45/min nebo TF 150-200/min",
-     "s": []
-    },
-    {
-     "c": "DUŠ_POUZE_VĚTU",
-     "t": "Náhle nově vzniklé palpitace nebo palpitace spojené s klidovou dušností či kolapsem či BNH",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "ICD_VÝBOJ_JEDEN",
-     "t": "Izolovaný výboj ICD (kardioverter)",
-     "s": [
-      "ICD výboj (kardioverter)"
-     ]
-    },
-    {
-     "c": "NÁHL_PALP_ZÁVAŽ",
-     "t": "Náhle nově vzniklé palpitace nebo palpitace spojené s klidovou dušností či kolapsem či BNH",
-     "s": []
-    }
    ]
   },
   {
@@ -1350,23 +4911,6 @@
    "kind": "n3",
    "lines": [
     "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů"
-   ],
-   "chips": [
-    {
-     "c": "AS_NEPRAV_VNÍMA",
-     "t": "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů",
-     "s": []
-    },
-    {
-     "c": "BEZ_ZÁVAŽ_PŘÍZN",
-     "t": "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů",
-     "s": []
-    },
-    {
-     "c": "PALPIT_NEZÁVAŽN",
-     "t": "Bušení srdce nepříjemně vnímané, nepravidelně vnímaná srdeční akce, bez dalších přidružených závažných projevů",
-     "s": []
-    }
    ]
   },
   {
@@ -1380,29 +4924,6 @@
    "kind": "n3",
    "lines": [
     "Objektivizovaná hypertenze, bez dalších závažných příznaků; hyperteze nereagjící na terapii"
-   ],
-   "chips": [
-    {
-     "c": "HYPERTONIK",
-     "t": "Objektivizovaná hypertenze, bez dalších závažných příznaků; hyperteze nereagjící na terapii",
-     "s": [
-      "Hypertonik"
-     ]
-    },
-    {
-     "c": "NEREAGUJE_NA_TERAPII",
-     "t": "Objektivizovaná hypertenze, bez dalších závažných příznaků; hyperteze nereagjící na terapii",
-     "s": [
-      "Nereaguje na terapii"
-     ]
-    },
-    {
-     "c": "PREKOLAPS",
-     "t": "Objektivizovaná hypertenze, bez dalších závažných příznaků; hyperteze nereagjící na terapii",
-     "s": [
-      "Prekolaps"
-     ]
-    }
    ]
   },
   {
@@ -1416,36 +4937,6 @@
    "kind": "n2",
    "lines": [
     "Příznaky CMP s poruchou vědomí AVPU-U, bezvědomí, dýchá"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-V",
-     "t": "Příznaky CMP s poruchou vědomí AVPU-U, bezvědomí, dýchá",
-     "s": [
-      "AVPU-V"
-     ]
-    },
-    {
-     "c": "AVPU-U",
-     "t": "Příznaky CMP s poruchou vědomí AVPU-U, bezvědomí, dýchá",
-     "s": [
-      "AVPU-U"
-     ]
-    },
-    {
-     "c": "PŘÍZN_TRVAJ_DO_4_5_HOD",
-     "t": "Příznaky CMP s poruchou vědomí AVPU-U, bezvědomí, dýchá",
-     "s": [
-      "Příznaky trvající do 4,5 hodin"
-     ]
-    },
-    {
-     "c": "AVPU-P",
-     "t": "Příznaky CMP s poruchou vědomí AVPU-U, bezvědomí, dýchá",
-     "s": [
-      "AVPU-P"
-     ]
-    }
    ]
   },
   {
@@ -1460,57 +4951,6 @@
    "lines": [
     "Příznaky CMP s poruchou vědomí AVPU-P, reaguje na bolest",
     "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria"
-   ],
-   "chips": [
-    {
-     "c": "PORUCHY_ŘEČI_AFÁZIE/DY",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "Poruchy řeči (afázie/dysartrie)"
-     ]
-    },
-    {
-     "c": "POKLES_KOUTKU",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "Pokles koutku"
-     ]
-    },
-    {
-     "c": "PLEGIE_KONČ",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "Plegie končetiny"
-     ]
-    },
-    {
-     "c": "HEMIPARÉZA",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "Hemiparéza"
-     ]
-    },
-    {
-     "c": "ASYMETRIE_OBLIČEJE",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "Asymetrie obličeje"
-     ]
-    },
-    {
-     "c": "MONOPARÉZA",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "Monoparéza"
-     ]
-    },
-    {
-     "c": "2_A_VÍCE_VEDLEJŠÍ_KRIT",
-     "t": "FAST: asymetrie obličeje, pokles koutku, poruchy řeči (afázie, dysratrie), hemiparéza či monoparéza končetin, plegie konč., nebo 2 a více vedlejší kritéria",
-     "s": [
-      "2 a více vedlejší kritéria"
-     ]
-    }
    ]
   },
   {
@@ -1524,8 +4964,7 @@
    "kind": "n2",
    "lines": [
     "FAST pozitivní kritérium se vznikem do 4,5 hodiny"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c026",
@@ -1539,50 +4978,6 @@
    "lines": [
     "Vedlejší kritérium:",
     "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea"
-   ],
-   "chips": [
-    {
-     "c": "NÁHLE_VZNIKLÉ_VERTIGO",
-     "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
-     "s": [
-      "Náhle vzniklé vertigo"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÁ_PRUDKÁ_/",
-     "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
-     "s": [
-      "Náhle vzniklá prudká / atypická cefalea"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÉ_PORUCHY",
-     "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
-     "s": [
-      "Náhle vzniklé poruchy čití 1/2 těla"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÉ_DVOJITÉ",
-     "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
-     "s": [
-      "Náhle vzniklé dvojité vidění"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÁ_OPOZICE",
-     "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
-     "s": [
-      "Náhle vzniklá opozice (ztuhlost) šíje"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÝ_VÝPADEK",
-     "t": "AVPU-V, náhle vzniklé - poruchy čití 1/2 těla, vertigo s nauzeou, výpadek 1/2 zorného pole, dvojité vidění, opozice šíje, prudká / atypická cefalea",
-     "s": [
-      "Náhle vzniklý výpadek 1/2 zorného pole"
-     ]
-    }
    ]
   },
   {
@@ -1596,78 +4991,6 @@
    "kind": "n3",
    "lines": [
     "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy"
-   ],
-   "chips": [
-    {
-     "c": "VERTIGO",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Vertigo"
-     ]
-    },
-    {
-     "c": "PREKOLAPS",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Prekolaps"
-     ]
-    },
-    {
-     "c": "TŘES",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Třes"
-     ]
-    },
-    {
-     "c": "ZMATENOST_BEZ_ANAMNÉZY",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Zmatenost bez anamnézy"
-     ]
-    },
-    {
-     "c": "HYPERTONIK",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Hypertonik"
-     ]
-    },
-    {
-     "c": "PARESTEZIE",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Parestezie"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÉ_DVOJITÉ",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Náhle vzniklé dvojité vidění"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÉ_PORUCHY",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Náhle vzniklé poruchy čití 1/2 těla"
-     ]
-    },
-    {
-     "c": "NÁHLE_VZNIKLÉ_VERTIGO",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Náhle vzniklé vertigo"
-     ]
-    },
-    {
-     "c": "HYPERVENTILACE",
-     "t": "Hyperventilace, parestezie nespecifické, prokolaps, třes těla, vertigo bez náhlého vzniku, zmatenost bez známé anamnézy",
-     "s": [
-      "Hyperventilace"
-     ]
-    }
    ]
   },
   {
@@ -1682,29 +5005,6 @@
    "lines": [
     "Halucinace nebo bludy + agrese vůči sobě či jiné osobě",
     "NEBO: závažný pokus o sebevraždu"
-   ],
-   "chips": [
-    {
-     "c": "HALUCINACE_/_BLUDY",
-     "t": "Halucinace nebo bludy + agrese vůči sobě či jiné osobě",
-     "s": [
-      "Halucinace / bludy"
-     ]
-    },
-    {
-     "c": "HALUCINACE_/_BLUDY_AGR",
-     "t": "Halucinace nebo bludy + agrese vůči sobě či jiné osobě",
-     "s": [
-      "Halucinace / bludy + agrese"
-     ]
-    },
-    {
-     "c": "SUICIDÁLNÍ_POKUS_ZÁVAŽ",
-     "t": "NEBO: závažný pokus o sebevraždu",
-     "s": [
-      "Suicidální pokus závažný"
-     ]
-    }
    ]
   },
   {
@@ -1719,8 +5019,7 @@
    "lines": [
     "Halucinace nebo bludy bez agrese vůči sobě či jiné osobě",
     "(NEBO: psychotické jednání s pouze verbální agresí)"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c030",
@@ -1734,57 +5033,6 @@
    "lines": [
     "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
     "NEBO: stresová reakce na psychickou zátěž, hyperventilace"
-   ],
-   "chips": [
-    {
-     "c": "SUICIDÁLNÍ_ÚMYSLY",
-     "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
-     "s": [
-      "Suicidální úmysly"
-     ]
-    },
-    {
-     "c": "AKUTNÍ_ÚZKOST",
-     "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
-     "s": [
-      "Akutní úzkost"
-     ]
-    },
-    {
-     "c": "ZMATENOST_BEZ_ANAMNÉZY",
-     "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
-     "s": [
-      "Zmatenost bez anamnézy"
-     ]
-    },
-    {
-     "c": "STRESOVÁ_REAKCE_NA_PSY",
-     "t": "NEBO: stresová reakce na psychickou zátěž, hyperventilace",
-     "s": [
-      "Stresová reakce na psychickou zátěž"
-     ]
-    },
-    {
-     "c": "DEPRESIVNÍ_STAV",
-     "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
-     "s": [
-      "Depresivní stav"
-     ]
-    },
-    {
-     "c": "IZOLOVANÁ_AGRESE",
-     "t": "Zmatenost bez anamnézy, deprese, poruchy chování nezávažného stupně, izolovaná agrese BEZ bludů/halucinací",
-     "s": [
-      "Izolovaná agrese"
-     ]
-    },
-    {
-     "c": "HYPERVENTILACE",
-     "t": "NEBO: stresová reakce na psychickou zátěž, hyperventilace",
-     "s": [
-      "Hyperventilace"
-     ]
-    }
    ]
   },
   {
@@ -1798,29 +5046,6 @@
    "kind": "n2di",
    "lines": [
     "Ověřená hypoglykémie, potvrzený a léčený diabetik, porucha vědomí, nereaguje, neudrží hrnek v ruce s pitím"
-   ],
-   "chips": [
-    {
-     "c": "HYPOGLYKÉMIE_OVĚŘ",
-     "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, porucha vědomí, nereaguje, neudrží hrnek v ruce s pitím",
-     "s": [
-      "Hypoglykémie ověřená"
-     ]
-    },
-    {
-     "c": "NEREAGUJE",
-     "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, porucha vědomí, nereaguje, neudrží hrnek v ruce s pitím",
-     "s": [
-      "nereaguje"
-     ]
-    },
-    {
-     "c": "JINÉ_DIABETICKÉ_POTÍŽE",
-     "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, porucha vědomí, nereaguje, neudrží hrnek v ruce s pitím",
-     "s": [
-      "Jiné diabetické potíže"
-     ]
-    }
    ]
   },
   {
@@ -1835,22 +5060,6 @@
    "lines": [
     "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce",
     "NEBO: jiné obtíže v souvislosti DM, hyperglykémie"
-   ],
-   "chips": [
-    {
-     "c": "HYPERGLYKÉMIE_OVĚŘ",
-     "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce",
-     "s": [
-      "Hyperglykémie ověřená"
-     ]
-    },
-    {
-     "c": "REAGUJE",
-     "t": "Ověřená hypoglykémie, potvrzený a léčený diabetik, při vědomí, reaguje na oslovení, udrží hrnek s pitím v ruce",
-     "s": [
-      "reaguje"
-     ]
-    }
    ]
   },
   {
@@ -1865,36 +5074,6 @@
    "lines": [
     "Porod v chodu, je vidět část dítěte v porodních cestách,",
     "NEBO: bezprostředně porozené dítě"
-   ],
-   "chips": [
-    {
-     "c": "POROD",
-     "t": "Porod v chodu, je vidět část dítěte v porodních cestách,",
-     "s": [
-      "Porod"
-     ]
-    },
-    {
-     "c": "POROD_V_CHODU",
-     "t": "Porod v chodu, je vidět část dítěte v porodních cestách,",
-     "s": [
-      "Porod v chodu"
-     ]
-    },
-    {
-     "c": "RODÍ_SE",
-     "t": "Porod v chodu, je vidět část dítěte v porodních cestách,",
-     "s": [
-      "rodí se"
-     ]
-    },
-    {
-     "c": "POROZENÉ_DÍTĚ",
-     "t": "NEBO: bezprostředně porozené dítě",
-     "s": [
-      "Porozené dítě"
-     ]
-    }
    ]
   },
   {
@@ -1908,36 +5087,6 @@
    "kind": "n2",
    "lines": [
     "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)"
-   ],
-   "chips": [
-    {
-     "c": "ZÁVAŽ_KOMPLIKACE_V_GRA",
-     "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
-     "s": [
-      "Závažné komplikace v graviditě"
-     ]
-    },
-    {
-     "c": "KŘEČE_S_GRAVIDITOU",
-     "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
-     "s": [
-      "Křeče v souvislosti s graviditou"
-     ]
-    },
-    {
-     "c": "HYPERTENZE_V_GRAVIDITĚ",
-     "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
-     "s": [
-      "Hypertenze v graviditě"
-     ]
-    },
-    {
-     "c": "DUŠ_V_GRAVIDITĚ",
-     "t": "Závažné komplikace v těhotenství - dušnost, obj. hypertenze křeče, prudká cefalea (NE krvácení--> klasif. KRVÁCENÍ)",
-     "s": [
-      "Dušnost v graviditě"
-     ]
-    }
    ]
   },
   {
@@ -1951,22 +5100,6 @@
    "kind": "n2di",
    "lines": [
     "Hrozící porod, trvalý tlak na konečník, kontrakce < 5 minut bez ohledu na odtok plodové vody"
-   ],
-   "chips": [
-    {
-     "c": "KONTRAKCE_POD_5_MINUT",
-     "t": "Hrozící porod, trvalý tlak na konečník, kontrakce < 5 minut bez ohledu na odtok plodové vody",
-     "s": [
-      "Kontrakce pod 5 minut"
-     ]
-    },
-    {
-     "c": "KONTRAKCE_NAD_5_MINUT",
-     "t": "Hrozící porod, trvalý tlak na konečník, kontrakce < 5 minut bez ohledu na odtok plodové vody",
-     "s": [
-      "Kontrakce nad 5 minut"
-     ]
-    }
    ]
   },
   {
@@ -1981,22 +5114,6 @@
    "lines": [
     "Všeobecné komplikace v těhotenství, zejm. bolesti zad, břicha, nezávažného průběhu, bez krvácení, bez křečí",
     "NEBO: hrozící porod, kontrakce > 5 minut či pouze odteklá PV"
-   ],
-   "chips": [
-    {
-     "c": "BOLEST_V_PODBŘIŠKU",
-     "t": "Všeobecné komplikace v těhotenství, zejm. bolesti zad, břicha, nezávažného průběhu, bez krvácení, bez křečí",
-     "s": [
-      "Bolest v podbřišku"
-     ]
-    },
-    {
-     "c": "NEZÁVAŽNÉ_KOMPLIKACE_V",
-     "t": "Všeobecné komplikace v těhotenství, zejm. bolesti zad, břicha, nezávažného průběhu, bez krvácení, bez křečí",
-     "s": [
-      "Nezávažné komplikace v graviditě"
-     ]
-    }
    ]
   },
   {
@@ -2010,50 +5127,6 @@
    "kind": "n1",
    "lines": [
     "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se"
-   ],
-   "chips": [
-    {
-     "c": "DUŠ",
-     "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "MASIVNÍ_OTOK_VZDÁLENÝ",
-     "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
-     "s": [
-      "Masivní otok vzdálený"
-     ]
-    },
-    {
-     "c": "ANAFYLAXE_V_ANAMNÉZE",
-     "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
-     "s": [
-      "Anafylaxe v anamnéze"
-     ]
-    },
-    {
-     "c": "MASIVNÍ_OTOK_DC",
-     "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
-     "s": [
-      "Masivní otok DC"
-     ]
-    },
-    {
-     "c": "AVPU-U",
-     "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
-     "s": [
-      "AVPU-U"
-     ]
-    },
-    {
-     "c": "NEMŮŽE_MLUVIT",
-     "t": "Anafylaxe s AVPU-U (nedýchá), nebo dušnost - nemůže vůbec mluvit / mluvit / schopen říci pouze slovo; masivní rychlý otok DC, dusí se",
-     "s": [
-      "nemůže mluvit"
-     ]
-    }
    ]
   },
   {
@@ -2067,22 +5140,6 @@
    "kind": "n2",
    "lines": [
     "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle"
-   ],
-   "chips": [
-    {
-     "c": "SCHOPEN_ŘÍCI_POUZE_VĚT",
-     "t": "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle",
-     "s": [
-      "schopen říci pouze větu"
-     ]
-    },
-    {
-     "c": "KOLABUJE",
-     "t": "Alergická reakce s AVPU-U (dýchá), dušnost - schopen řici pouze větu, kolabuje, patrný vzdálený (generalizovaný) otok na těle",
-     "s": [
-      "Kolabuje"
-     ]
-    }
    ]
   },
   {
@@ -2097,22 +5154,6 @@
    "lines": [
     "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci,",
     "RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii"
-   ],
-   "chips": [
-    {
-     "c": "RYCHLÝ_ROZVOJ",
-     "t": "RIZIKA! - rychlý rozvoj, alergie na noxu v anamnéze, nereaguje na podanou medikamentosní terapii",
-     "s": [
-      "Rychlý rozvoj"
-     ]
-    },
-    {
-     "c": "SCHOPEN_UDRŽET_KONVERZ",
-     "t": "Alergická reakce s AVPU-P, dušnost - schopen udržet konverzaci,",
-     "s": [
-      "schopen udržet konverzaci"
-     ]
-    }
    ]
   },
   {
@@ -2126,29 +5167,6 @@
    "kind": "n3",
    "lines": [
     "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý"
-   ],
-   "chips": [
-    {
-     "c": "KOŽNÍ_PROJEVY",
-     "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
-     "s": [
-      "Kožní projevy"
-     ]
-    },
-    {
-     "c": "OTOK_RŮZNÝ/JINÝ",
-     "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
-     "s": [
-      "Otok různý/jiný"
-     ]
-    },
-    {
-     "c": "CELKOVÝ_STAV_DOBRÝ",
-     "t": "Alergická reakce pouze s kožními příznaky, bez vývoje, AVPU A/V, otok lokálního charakteru, celkový stav dobrý",
-     "s": [
-      "Celkový stav dobrý"
-     ]
-    }
    ]
   },
   {
@@ -2162,36 +5180,6 @@
    "kind": "n1",
    "lines": [
     "Bledost, kolaps a MASIVNÍ krvácení z nezastavitelné oblasti (zejm. GIT, URO, GYN, DC)., AVPU - U (nedýchá)"
-   ],
-   "chips": [
-    {
-     "c": "ORL_KRVÁC",
-     "t": "Bledost, kolaps a MASIVNÍ krvácení z nezastavitelné oblasti (zejm. GIT, URO, GYN, DC)., AVPU - U (nedýchá)",
-     "s": [
-      "ORL krvácení"
-     ]
-    },
-    {
-     "c": "UROLOGICKÉ_KRVÁC",
-     "t": "Bledost, kolaps a MASIVNÍ krvácení z nezastavitelné oblasti (zejm. GIT, URO, GYN, DC)., AVPU - U (nedýchá)",
-     "s": [
-      "Urologické krvácení"
-     ]
-    },
-    {
-     "c": "GYNEKOLOGICKÉ_KRVÁC",
-     "t": "Bledost, kolaps a MASIVNÍ krvácení z nezastavitelné oblasti (zejm. GIT, URO, GYN, DC)., AVPU - U (nedýchá)",
-     "s": [
-      "Gynekologické krvácení"
-     ]
-    },
-    {
-     "c": "AVPU-U",
-     "t": "Bledost, kolaps a MASIVNÍ krvácení z nezastavitelné oblasti (zejm. GIT, URO, GYN, DC)., AVPU - U (nedýchá)",
-     "s": [
-      "AVPU-U"
-     ]
-    }
    ]
   },
   {
@@ -2205,15 +5193,6 @@
    "kind": "n2",
    "lines": [
     "KONTINUÁLNÍ krvác. většího char. z nezastavitelné oblasti (GIT, URO, GYN, DC), ekviv. 150 ml/min, AVPU-U (dýchá)"
-   ],
-   "chips": [
-    {
-     "c": "KONTINUÁLNÍ_ZÁVAŽ_NEZA",
-     "t": "KONTINUÁLNÍ krvác. většího char. z nezastavitelné oblasti (GIT, URO, GYN, DC), ekviv. 150 ml/min, AVPU-U (dýchá)",
-     "s": [
-      "Kontinuální závažné nezastavitelné krvácení"
-     ]
-    }
    ]
   },
   {
@@ -2228,29 +5207,6 @@
    "lines": [
     "ZÁVAŽNÉ krvácení z končetin (varixy),",
     "AVPU- P"
-   ],
-   "chips": [
-    {
-     "c": "KRVÁC_Z_VARIXU",
-     "t": "ZÁVAŽNÉ krvácení z končetin (varixy),",
-     "s": [
-      "Krvácení z varixu"
-     ]
-    },
-    {
-     "c": "NEZÁVAŽNÉ_KRVÁC_Z_KONČ",
-     "t": "ZÁVAŽNÉ krvácení z končetin (varixy),",
-     "s": [
-      "Nezávažné krvácení z končetin"
-     ]
-    },
-    {
-     "c": "ZÁVAŽ_KRVÁC_Z_KONČ",
-     "t": "ZÁVAŽNÉ krvácení z končetin (varixy),",
-     "s": [
-      "Závažné krvácení z končetin"
-     ]
-    }
    ]
   },
   {
@@ -2265,36 +5221,6 @@
    "lines": [
     "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe,",
     "ZASTAVITELNÉ neúr. krvácení z končetin, celkový stav dobrý"
-   ],
-   "chips": [
-    {
-     "c": "ENTERORHAGIE",
-     "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe,",
-     "s": [
-      "Enterorhagie"
-     ]
-    },
-    {
-     "c": "HEMATEMÉZA",
-     "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe,",
-     "s": [
-      "Hemateméza"
-     ]
-    },
-    {
-     "c": "MELÉNA",
-     "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe,",
-     "s": [
-      "Meléna"
-     ]
-    },
-    {
-     "c": "JEDNORÁZOVÉ_KRVÁC",
-     "t": "Krvácení MENŠÍHO rozsahu nebo jednorázové - uro/gyn., meléna, hemateméza, enterorhagie, epistaxe,",
-     "s": [
-      "Jednorázové krvácení"
-     ]
-    }
    ]
   },
   {
@@ -2309,36 +5235,6 @@
    "lines": [
     "Náhle vzniklá prudká, intenzivní bolest + alterace celkového stavu s celkovými příznaky (kolaps, dušnost)",
     "NEBO: Tlumení bolesti u paliativního pacienta"
-   ],
-   "chips": [
-    {
-     "c": "UROLOGICKÁ_BOLEST",
-     "t": "Náhle vzniklá prudká, intenzivní bolest + alterace celkového stavu s celkovými příznaky (kolaps, dušnost)",
-     "s": [
-      "Urologická bolest"
-     ]
-    },
-    {
-     "c": "BOLEST_JINÁ",
-     "t": "Náhle vzniklá prudká, intenzivní bolest + alterace celkového stavu s celkovými příznaky (kolaps, dušnost)",
-     "s": [
-      "Bolest jiná"
-     ]
-    },
-    {
-     "c": "BOLEST_ALTERUJÍCÍ_/_ZN",
-     "t": "Náhle vzniklá prudká, intenzivní bolest + alterace celkového stavu s celkovými příznaky (kolaps, dušnost)",
-     "s": [
-      "Bolest alterující / zničující / kolabující"
-     ]
-    },
-    {
-     "c": "TLUMENÍ_BOLESTI_U_PALI",
-     "t": "NEBO: Tlumení bolesti u paliativního pacienta",
-     "s": [
-      "Tlumení bolesti u paliativního pacienta"
-     ]
-    }
    ]
   },
   {
@@ -2353,78 +5249,6 @@
    "lines": [
     "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
     "NEBO: retence/neprůchodný/extrahovaný PMK + bol.břicha"
-   ],
-   "chips": [
-    {
-     "c": "BŘICHO",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Břicho"
-     ]
-    },
-    {
-     "c": "ZÁDA",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Záda"
-     ]
-    },
-    {
-     "c": "DOLNÍ_KONČETINA",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Dolní končetina"
-     ]
-    },
-    {
-     "c": "BOLEST_OPAK",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Bolest opakovaná"
-     ]
-    },
-    {
-     "c": "KOLIKA",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Kolika"
-     ]
-    },
-    {
-     "c": "UROTECHNICKÉ_POTÍŽE",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Urotechnické potíže"
-     ]
-    },
-    {
-     "c": "HLAVA",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Hlava"
-     ]
-    },
-    {
-     "c": "NEREAGUJE_NA_TERAPII",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Nereaguje na terapii"
-     ]
-    },
-    {
-     "c": "HORNÍ_KONČETINA",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Horní končetina"
-     ]
-    },
-    {
-     "c": "BOLEST_ORL_OBLASTI",
-     "t": "Silná bolest / snesitelná / opakovaná / známá / jiné bolesti (hlava, záda, břicho, končetiny, jiná oblast)",
-     "s": [
-      "Bolest ORL oblasti"
-     ]
-    }
    ]
   },
   {
@@ -2438,57 +5262,6 @@
    "kind": "n2",
    "lines": [
     "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu"
-   ],
-   "chips": [
-    {
-     "c": "TEPLOTA_DOSPĚLÝ",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Teplota, Dospělý"
-     ]
-    },
-    {
-     "c": "TEPLOTA_DÍTĚ",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Teplota, Dítě"
-     ]
-    },
-    {
-     "c": "TEPLOTA",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Teplota"
-     ]
-    },
-    {
-     "c": "OPOZICE_VÁZNUTÍ_ŠÍJE",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Opozice (váznutí) šíje"
-     ]
-    },
-    {
-     "c": "ROZVÍJEJÍCÍ_SE_KOŽNÍ_S",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Rozvíjející se kožní skvrny"
-     ]
-    },
-    {
-     "c": "SVĚTLOPLACHOST",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Světloplachost"
-     ]
-    },
-    {
-     "c": "OPOZICE_VÁZNUTÍ_ŠÍJE_D",
-     "t": "Teploty nad 39°C + příznaky pro IMO: světloplachost / váznutí šíje / rozvíjející se kožní skvrny / rychlá progrese stavu",
-     "s": [
-      "Opozice (váznutí) šíje, Dítě"
-     ]
-    }
    ]
   },
   {
@@ -2502,35 +5275,12 @@
    "kind": "n3",
    "lines": [
     "Teploty ostatní"
-   ],
-   "chips": [
-    {
-     "c": "NEREAGUJE_NA_TERAPII_T",
-     "t": "Teploty ostatní",
-     "s": [
-      "Nereaguje na terapii, (Teplota, Dospělý"
-     ]
-    },
-    {
-     "c": "NEREAGUJE_NA_TERAPII_2",
-     "t": "Teploty ostatní",
-     "s": [
-      "Nereaguje na terapii, (Teplota, Dítě"
-     ]
-    },
-    {
-     "c": "NEREAGUJE_NA_TERAPII_D",
-     "t": "Teploty ostatní",
-     "s": [
-      "Nereaguje na terapii, Dospělý"
-     ]
-    }
    ]
   },
   {
    "id": "c049",
    "tile": "stav:zvraceni-prujem",
-   "klasif": "Zvracení / průjem",
+   "klasif": "Zvracení/průjem",
    "n": 3,
    "cmp": false,
    "dyn": false,
@@ -2539,64 +5289,6 @@
    "lines": [
     "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
     "NEBO: nereaguje na základní terapii a je alterace stavu"
-   ],
-   "chips": [
-    {
-     "c": "OPAKOVANÉ_ZVRACENÍ",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Opakované zvracení"
-     ]
-    },
-    {
-     "c": "OPAK_PRŮJEM",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Opakovaný průjem"
-     ]
-    },
-    {
-     "c": "BOLEST_BŘICHA",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Bolest břicha"
-     ]
-    },
-    {
-     "c": "PREKOLAPS",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Prekolaps"
-     ]
-    },
-    {
-     "c": "DEHYDRATACE",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Dehydratace"
-     ]
-    },
-    {
-     "c": "ZHORŠENÍ_STAVU",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Zhoršení stavu"
-     ]
-    },
-    {
-     "c": "TEPLOTA",
-     "t": "Zvracení opakované / průjem opakovaný, další doprovodný příznak s alterací stavu = dehydratace, prekolaps, zhor.stavu",
-     "s": [
-      "Teplota"
-     ]
-    },
-    {
-     "c": "NEREAGUJE_NA_TERAPII",
-     "t": "NEBO: nereaguje na základní terapii a je alterace stavu",
-     "s": [
-      "Nereaguje na terapii"
-     ]
-    }
    ]
   },
   {
@@ -2611,71 +5303,6 @@
    "lines": [
     "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
     "NEBO: sociální případ, nezvládají péči"
-   ],
-   "chips": [
-    {
-     "c": "NEVOLNOST_NESPECIFICKÁ",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Nevolnost (nespecifická)"
-     ]
-    },
-    {
-     "c": "GERIATRICKÝ_PACIENT",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Geriatrický pacient"
-     ]
-    },
-    {
-     "c": "CHRONICKÉ_POLYMORFNÍ_O",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Chronické polymorfní obtíže"
-     ]
-    },
-    {
-     "c": "UROLOGICKÉ_POTÍŽE",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Urologické potíže"
-     ]
-    },
-    {
-     "c": "PREKOLAPS",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Prekolaps"
-     ]
-    },
-    {
-     "c": "NEZVLÁDAJÍ_PÉČI",
-     "t": "NEBO: sociální případ, nezvládají péči",
-     "s": [
-      "Nezvládají péči"
-     ]
-    },
-    {
-     "c": "ONKOLOGICKÝ_PACIENT",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Onkologický pacient"
-     ]
-    },
-    {
-     "c": "NEREAGUJE_NA_TERAPII",
-     "t": "Všeobecné zhoršení stavu, chronické polymorfní obtíže, nespecifikovaná nevolnost, stav nereag. na ordinovanou th.",
-     "s": [
-      "Nereaguje na terapii"
-     ]
-    },
-    {
-     "c": "SOCIÁLNÍ_PŘÍPAD",
-     "t": "NEBO: sociální případ, nezvládají péči",
-     "s": [
-      "Sociální případ"
-     ]
-    }
    ]
   },
   {
@@ -2690,21 +5317,12 @@
    "lines": [
     "Potíže nezařaditelné do určité klasifikace,",
     "NEBO: neodvádějící/vypadlý urokatetr, výměna PMK, bez celkových příznaků, DRNR nedostupná"
-   ],
-   "chips": [
-    {
-     "c": "UROTECHNICKÉ_POTÍŽE",
-     "t": "Potíže nezařaditelné do určité klasifikace,",
-     "s": [
-      "Urotechnické potíže"
-     ]
-    }
    ]
   },
   {
    "id": "c052",
-   "tile": "stav:babybox",
-   "klasif": "Babybox",
+   "tile": "stav:baby-box",
+   "klasif": "Baby box",
    "n": 2,
    "cmp": false,
    "dyn": false,
@@ -2712,13 +5330,6 @@
    "kind": "n2",
    "lines": [
     "Dítě v babyboxu"
-   ],
-   "chips": [
-    {
-     "c": "DÍTĚ_BABYBOXU",
-     "t": "Dítě v babyboxu",
-     "s": []
-    }
    ]
   },
   {
@@ -2735,49 +5346,6 @@
     "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
     "Masivní nezastavitelné krvácení, amputace končetiny",
     "Závažné rozsáhlé popáleniny / poleptání"
-   ],
-   "chips": [
-    {
-     "c": "AMPUTACE_KONČET",
-     "t": "Masivní nezastavitelné krvácení, amputace končetiny",
-     "s": []
-    },
-    {
-     "c": "AVPU-U_NEDÝCHÁ",
-     "t": "Poruchy vědomí = AVPU-U nedýchá",
-     "s": [
-      "AVPU-U",
-      "nedýchá"
-     ]
-    },
-    {
-     "c": "DUŠ_NEMŮŽ_MLUVI",
-     "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "DUŠ_POUZE_SLOVO",
-     "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "MAS_KRVÁ_NEZAST",
-     "t": "Masivní nezastavitelné krvácení, amputace končetiny",
-     "s": [
-      "Masivní krvácení nezastavitelné"
-     ]
-    },
-    {
-     "c": "POPÁL_ROZS/HLUB",
-     "t": "Závažné rozsáhlé popáleniny / poleptání",
-     "s": [
-      "Popálení/poleptání rozsáhlé/hluboké"
-     ]
-    }
    ]
   },
   {
@@ -2802,81 +5370,6 @@
     "Perforační poranění hlavy, krku, hrudníku, břicha, pánve",
     "Pokračující nezastavitelné krvácení většího rozsahu",
     "Dítě - předpoklad potřeby analgezie/sedace"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-U_DÝCHÁ",
-     "t": "Porucha vědomí = AVPU-U dýchá,",
-     "s": [
-      "AVPU-U",
-      "dýchá"
-     ]
-    },
-    {
-     "c": "DÍTĚ_SUSP_ANALG",
-     "t": "Dítě - předpoklad potřeby analgezie/sedace",
-     "s": []
-    },
-    {
-     "c": "DUŠ_POUZE_VĚTU",
-     "t": "Dušnost nekritická, bez známek dušení, schopen říci pouze větu",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "PÁD_DÍTĚ_>3xVÝŠ",
-     "t": "Pád z výše >6 m NEBO: trojnásobek své výšky (děti)",
-     "s": []
-    },
-    {
-     "c": "PÁD_Z_VÝŠE_>6M",
-     "t": "TRIAGE POZITIVNÍ PACIENT: Pád z výše >6 m NEBO: trojnásobek své výšky (děti) Přejetí vozidlem Porucha vědomí = AVPU-U dýchá, Dušnost nekritická, bez známek dušení, schopen říci pouze větu Paréza nebo brnění končetin Otevřená zlomenina Zlomenina 2 a více dlouhých kostí (bérec/stehno/paže) Zavalení těžkými předměty Perforační poranění hlavy, krku, hrudníku, břicha, pánve Pokračující nezastavitelné krvácení většího rozsahu Dítě - předpoklad potřeby analgezie/sedace",
-     "s": []
-    },
-    {
-     "c": "PARÉZ/BRNĚ_KONČ",
-     "t": "Paréza nebo brnění končetin",
-     "s": [
-      "Paréza/brnění končetin"
-     ]
-    },
-    {
-     "c": "PERFO_DUTIN_POR",
-     "t": "Perforační poranění hlavy, krku, hrudníku, břicha, pánve",
-     "s": []
-    },
-    {
-     "c": "POK_KRVÁ_NEZAST",
-     "t": "Pokračující nezastavitelné krvácení většího rozsahu",
-     "s": [
-      "Pokračující krvácení většího rozsahu nezastavitelné"
-     ]
-    },
-    {
-     "c": "PŘEJETÍ_VOZIDLE",
-     "t": "Přejetí vozidlem",
-     "s": []
-    },
-    {
-     "c": "ZAVAL_TĚŽ_PŘED",
-     "t": "Zavalení těžkými předměty",
-     "s": []
-    },
-    {
-     "c": "ZLOM_2_DL_KOST",
-     "t": "Zlomenina 2 a více dlouhých kostí (bérec/stehno/paže)",
-     "s": [
-      "Zlomenina 2 dlouhých kostí (femur, humerus, tibie)"
-     ]
-    },
-    {
-     "c": "ZLOM_OTEVŘ_KOST",
-     "t": "Otevřená zlomenina",
-     "s": [
-      "Otevřená zlomenina"
-     ]
-    }
    ]
   },
   {
@@ -2891,29 +5384,6 @@
    "lines": [
     "AVPU-P, poúrazová zmatenost",
     "Závažné krvácení z končetin"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-P",
-     "t": "AVPU-P, poúrazová zmatenost",
-     "s": [
-      "AVPU-P"
-     ]
-    },
-    {
-     "c": "POÚRAZ_ZMATENOS",
-     "t": "AVPU-P, poúrazová zmatenost",
-     "s": [
-      "Poúrazová zmatenost"
-     ]
-    },
-    {
-     "c": "ZÁVA_KRV_Z_KONČ",
-     "t": "Závažné krvácení z končetin",
-     "s": [
-      "Závažné krvácení z končetin"
-     ]
-    }
    ]
   },
   {
@@ -2933,89 +5403,6 @@
     "Tupé trauma hrudníku, břicha, pánve, zad",
     "Ztrátové poranění prstů",
     "Ošetřitelné poranění bez masivního krvácení"
-   ],
-   "chips": [
-    {
-     "c": "AMPUTACE_PRSTŮ",
-     "t": "Ztrátové poranění prstů",
-     "s": []
-    },
-    {
-     "c": "AVPU-A",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení",
-     "s": [
-      "AVPU-A"
-     ]
-    },
-    {
-     "c": "AVPU-V",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení",
-     "s": [
-      "AVPU-V"
-     ]
-    },
-    {
-     "c": "BEZ_ZÁVAŽ_PŘÍZN",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A",
-     "s": []
-    },
-    {
-     "c": "BOLEST_HRUDNÍKU",
-     "t": "Tupé trauma hrudníku, břicha, pánve, zad",
-     "s": [
-      "Bolest hrudníku"
-     ]
-    },
-    {
-     "c": "KOMOCE_MOZKU",
-     "t": "Komoční syndrom nebo psychický otřes",
-     "s": [
-      "Komoční syndrom"
-     ]
-    },
-    {
-     "c": "KRČEK_STEH_KOST",
-     "t": "Zavřená zlomenina, vykloubení",
-     "s": []
-    },
-    {
-     "c": "LUXACE_KLOUBU",
-     "t": "Zavřená zlomenina, vykloubení",
-     "s": []
-    },
-    {
-     "c": "NEZÁV_KRV_Z_KON",
-     "t": "Ošetřitelné poranění bez masivního krvácení",
-     "s": [
-      "Nezávažné krvácení z končetin"
-     ]
-    },
-    {
-     "c": "OTEVŘENÉ_RÁNY",
-     "t": "Otevřené rány menšího rozsahu",
-     "s": [
-      "Otevřené rány"
-     ]
-    },
-    {
-     "c": "PÁD_Z_VÝŠE_<6M",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení",
-     "s": []
-    },
-    {
-     "c": "PSYCHICKÝ_OTŘES",
-     "t": "Komoční syndrom nebo psychický otřes",
-     "s": [
-      "Psychický otřes"
-     ]
-    },
-    {
-     "c": "ZLOM_ZAVŘENÁ",
-     "t": "Zavřená zlomenina, vykloubení",
-     "s": [
-      "Zavřená zlomenina"
-     ]
-    }
    ]
   },
   {
@@ -3029,29 +5416,6 @@
    "kind": "n1",
    "lines": [
     "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-U",
-     "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
-     "s": [
-      "AVPU-U"
-     ]
-    },
-    {
-     "c": "NA_BŘEHU_PO_TONUTÍ",
-     "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
-     "s": [
-      "Na břehu po tonutí"
-     ]
-    },
-    {
-     "c": "AVPU-A",
-     "t": "Pacient je ještě ve vodě, nebo po tonutí na břehu, v bezvědomí, bezděší, křeče, kritická dušnost, AVPU-U nedýchá",
-     "s": [
-      "AVPU-A"
-     ]
-    }
    ]
   },
   {
@@ -3065,15 +5429,6 @@
    "kind": "n2",
    "lines": [
     "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)"
-   ],
-   "chips": [
-    {
-     "c": "VYKAŠLÁVÁ_VODU",
-     "t": "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-U dýchá, nebo již při vědomí + přítomnost některých závažných okolností: dušnost, vykašlávání, neurol. příznaky (motorické poruchy či poruchy čití končetin)",
-     "s": [
-      "Vykašlává vodu"
-     ]
-    }
    ]
   },
   {
@@ -3087,8 +5442,7 @@
    "kind": "n2di",
    "lines": [
     "Pacient po tonutí, již vytažen z vody, porucha vědomí AVPU-P není přítomná další závažná okolnost"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c060",
@@ -3101,8 +5455,7 @@
    "kind": "n3",
    "lines": [
     "Pacient po tonutí, AVPU-V, AVPU-A, není přítomná další závažná okolnost"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c061",
@@ -3118,29 +5471,6 @@
     "Masivní popáleniny ORL oblasti či očí",
     "NEBO: Výbuch",
     "NEBO: popáleniny + dušnost (nemůže mluvit, schopen říci max slovo)"
-   ],
-   "chips": [
-    {
-     "c": "POPÁLENINY_DÍTĚTE",
-     "t": "Hluboké popáleniny / rozsáhlé popáleniny",
-     "s": [
-      "Popáleniny dítěte"
-     ]
-    },
-    {
-     "c": "POPÁLENÍ/POLEPTÁNÍ_ROZ",
-     "t": "Hluboké popáleniny / rozsáhlé popáleniny",
-     "s": [
-      "Popálení/poleptání rozsáhlé/hluboké"
-     ]
-    },
-    {
-     "c": "VÝBUCH",
-     "t": "NEBO: Výbuch",
-     "s": [
-      "Výbuch"
-     ]
-    }
    ]
   },
   {
@@ -3157,78 +5487,6 @@
     "NEBO: popáleniny El.proudem",
     "NEBO: pop. v predikovatelné oblasti = obličej, krk, genitál",
     "NEBO: závažné popáleniny ORL oblasti či očí"
-   ],
-   "chips": [
-    {
-     "c": "DOLNÍ_KONČETINA",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "Dolní končetina"
-     ]
-    },
-    {
-     "c": "HORNÍ_KONČETINA",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "Horní končetina"
-     ]
-    },
-    {
-     "c": "POPÁLENINY_DOSPĚLÝ_NAD",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "Popáleniny dospělý nad 9%"
-     ]
-    },
-    {
-     "c": "ZÁVAŽ_POPÁLENINY_OBLIČ",
-     "t": "NEBO: závažné popáleniny ORL oblasti či očí",
-     "s": [
-      "Závažné popáleniny obličeje"
-     ]
-    },
-    {
-     "c": "HLAVA",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "Hlava"
-     ]
-    },
-    {
-     "c": "SUSP._MIMOŘÁDNÁ_UDÁLOS",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "SUSP. MIMOŘÁDNÁ UDÁLOST - VYHLAŠ / NEVYHLAŠ MU a podej hlášení z místa na ZOS"
-     ]
-    },
-    {
-     "c": "ASISTENCE_U_ZÁSAHU_HZS",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "Asistence u zásahu HZS"
-     ]
-    },
-    {
-     "c": "LZS_NELZE",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "LZS nelze"
-     ]
-    },
-    {
-     "c": "POPÁLENINY_DOSPĚLÝ_POD",
-     "t": "Popáleniny dětí jakéhokoliv rozsahu, nebo dospělý cca 9% a výše v nepredikované oblasti,",
-     "s": [
-      "Popáleniny dospělý pod 9%"
-     ]
-    },
-    {
-     "c": "ZÁVAŽ_POPÁLENINY_ORL_O",
-     "t": "NEBO: závažné popáleniny ORL oblasti či očí",
-     "s": [
-      "Závažné popáleniny ORL oblasti"
-     ]
-    }
    ]
   },
   {
@@ -3242,15 +5500,6 @@
    "kind": "n3",
    "lines": [
     "Povrchové popáleniny menšího rozsahu a hloubky, nepatřící do skupiny výše, popáleniny dospělého < 9%"
-   ],
-   "chips": [
-    {
-     "c": "POPÁLENINY_POVRCHOVÉ",
-     "t": "Povrchové popáleniny menšího rozsahu a hloubky, nepatřící do skupiny výše, popáleniny dospělého < 9%",
-     "s": [
-      "Popáleniny povrchové"
-     ]
-    }
    ]
   },
   {
@@ -3267,49 +5516,6 @@
     "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
     "Masivní nezastavitelné krvácení, amputace končetiny",
     "Závažné rozsáhlé popáleniny / poleptání"
-   ],
-   "chips": [
-    {
-     "c": "AMPUTACE_KONČET",
-     "t": "Masivní nezastavitelné krvácení, amputace končetiny",
-     "s": []
-    },
-    {
-     "c": "AVPU-U_NEDÝCHÁ",
-     "t": "Poruchy vědomí = AVPU-U nedýchá",
-     "s": [
-      "AVPU-U",
-      "nedýchá"
-     ]
-    },
-    {
-     "c": "DUŠ_NEMŮŽ_MLUVI",
-     "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "DUŠ_POUZE_SLOVO",
-     "t": "Objektivizovaná dušnost v souvisl.s úrazem - nemůže vůbec mluvit,",
-     "s": [
-      "Dušnost kritická"
-     ]
-    },
-    {
-     "c": "MAS_KRVÁ_NEZAST",
-     "t": "Masivní nezastavitelné krvácení, amputace končetiny",
-     "s": [
-      "Masivní krvácení nezastavitelné"
-     ]
-    },
-    {
-     "c": "POPÁL_ROZS/HLUB",
-     "t": "Závažné rozsáhlé popáleniny / poleptání",
-     "s": [
-      "Popálení/poleptání rozsáhlé/hluboké"
-     ]
-    }
    ]
   },
   {
@@ -3337,91 +5543,6 @@
     "Otevřená zlomenina",
     "Zlomenina 2 a více dlouhých kostí (bérec/stehno/paže)",
     "Dítě - předpoklad potřeby analgezie/sedace"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-U_DÝCHÁ",
-     "t": "Porucha vědomí = AVPU-U dýchá",
-     "s": [
-      "AVPU-U",
-      "dýchá"
-     ]
-    },
-    {
-     "c": "ČEL_NÁR_VYS_RYC",
-     "t": "Čelní náraz ve vysoké rychlosti bez zn stavu",
-     "s": []
-    },
-    {
-     "c": "DÍTĚ_SUSP_ANALG",
-     "t": "Dítě - předpoklad potřeby analgezie/sedace",
-     "s": []
-    },
-    {
-     "c": "DUŠ_POUZE_VĚTU",
-     "t": "Dušnost nekritická, bez známek dušení, schopen říci pouze větu",
-     "s": [
-      "Dušnost"
-     ]
-    },
-    {
-     "c": "KATAPULT_Z_VOZI",
-     "t": "Katapultáž z vozidla",
-     "s": []
-    },
-    {
-     "c": "PARÉZ/BRNĚ_KONČ",
-     "t": "Paréza nebo brnění končetin",
-     "s": [
-      "Paréza/brnění končetin"
-     ]
-    },
-    {
-     "c": "PERFO_DUTIN_POR",
-     "t": "Perforační poranění hlavy, krku, hrudníku, břicha, pánve",
-     "s": []
-    },
-    {
-     "c": "POK_KRVÁ_NEZAST",
-     "t": "Pokračující nezastavitelné krvácení většího rozsahu",
-     "s": [
-      "Pokračující krvácení většího rozsahu nezastavitelné"
-     ]
-    },
-    {
-     "c": "PŘEJETÍ_VOZIDLE",
-     "t": "Přejetí vozidlem",
-     "s": []
-    },
-    {
-     "c": "SRAŽENÍ_VOZIDLE",
-     "t": "Sražení vozidlem rychlostí >35 km/hod (chodec,cyklista,moto)",
-     "s": []
-    },
-    {
-     "c": "ZAKLÍNĚNÍ_VE_VO",
-     "t": "Zaklínění ve vozidle",
-     "s": []
-    },
-    {
-     "c": "ZAVAL_TĚŽ_PŘED",
-     "t": "Zavalení těžkými předměty",
-     "s": []
-    },
-    {
-     "c": "ZLOM_2_DL_KOST",
-     "t": "Zlomenina 2 a více dlouhých kostí (bérec/stehno/paže)",
-     "s": [
-      "Zlomenina 2 dlouhých kostí (femur, humerus, tibie)"
-     ]
-    },
-    {
-     "c": "ZLOM_OTEVŘ_KOST",
-     "t": "Otevřená zlomenina",
-     "s": [
-      "Otevřená zlomenina"
-     ]
-    }
    ]
   },
   {
@@ -3437,34 +5558,6 @@
     "AVPU-P, poúrazová zmatenost",
     "Závažné krvácení z končetin",
     "Rotace vozidla přes střechu"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-P",
-     "t": "AVPU-P, poúrazová zmatenost",
-     "s": [
-      "AVPU-P"
-     ]
-    },
-    {
-     "c": "POÚRAZ_ZMATENOS",
-     "t": "AVPU-P, poúrazová zmatenost",
-     "s": [
-      "Poúrazová zmatenost"
-     ]
-    },
-    {
-     "c": "ROTACE_PŘES_STŘ",
-     "t": "Rotace vozidla přes střechu",
-     "s": []
-    },
-    {
-     "c": "ZÁVA_KRV_Z_KONČ",
-     "t": "Závažné krvácení z končetin",
-     "s": [
-      "Závažné krvácení z končetin"
-     ]
-    }
    ]
   },
   {
@@ -3485,74 +5578,6 @@
     "Ztrátové poranění prstů",
     "Ošetřitelné poranění bez masivního krvácení",
     "NEBO: Pacient bez viditelného poranění a není triage pozitivní"
-   ],
-   "chips": [
-    {
-     "c": "AMPUTACE_PRSTŮ",
-     "t": "Ztrátové poranění prstů",
-     "s": []
-    },
-    {
-     "c": "AVPU-A",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení NEBO: Pacient bez viditelného poranění a není triage pozitivní",
-     "s": [
-      "AVPU-A"
-     ]
-    },
-    {
-     "c": "AVPU-V",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A Komoční syndrom nebo psychický otřes Otevřené rány menšího rozsahu Zavřená zlomenina, vykloubení Tupé trauma hrudníku, břicha, pánve, zad Ztrátové poranění prstů Ošetřitelné poranění bez masivního krvácení NEBO: Pacient bez viditelného poranění a není triage pozitivní",
-     "s": [
-      "AVPU-V"
-     ]
-    },
-    {
-     "c": "BEZ_ZÁVAŽ_PŘÍZN",
-     "t": "Bez závažné poruchy vědomí = AVPU-V, AVPU-A",
-     "s": []
-    },
-    {
-     "c": "BOLEST_HRUDNÍKU",
-     "t": "Tupé trauma hrudníku, břicha, pánve, zad",
-     "s": [
-      "Bolest hrudníku"
-     ]
-    },
-    {
-     "c": "KOMOCE_MOZKU",
-     "t": "Komoční syndrom nebo psychický otřes",
-     "s": [
-      "Komoční syndrom"
-     ]
-    },
-    {
-     "c": "NEZÁV_KRV_Z_KON",
-     "t": "Ošetřitelné poranění bez masivního krvácení",
-     "s": [
-      "Nezávažné krvácení z končetin"
-     ]
-    },
-    {
-     "c": "OTEVŘENÉ_RÁNY",
-     "t": "Otevřené rány menšího rozsahu",
-     "s": [
-      "Otevřené rány"
-     ]
-    },
-    {
-     "c": "PSYCHICKÝ_OTŘES",
-     "t": "Komoční syndrom nebo psychický otřes",
-     "s": [
-      "Psychický otřes"
-     ]
-    },
-    {
-     "c": "ZLOM_ZAVŘENÁ",
-     "t": "Zavřená zlomenina, vykloubení",
-     "s": [
-      "Zavřená zlomenina"
-     ]
-    }
    ]
   },
   {
@@ -3567,29 +5592,6 @@
    "lines": [
     "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá,",
     "NEBO: kritická dušnost, nejsou jisté známky smrti,"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-U",
-     "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá,",
-     "s": [
-      "AVPU-U"
-     ]
-    },
-    {
-     "c": "NALEZEN_STÁLE_VISÍCÍ",
-     "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá,",
-     "s": [
-      "Nalezen stále visící"
-     ]
-    },
-    {
-     "c": "AVPU-A",
-     "t": "Nalezen oběšený, nebo stále visící, por. vědomí, AVPU-U nedýchá,",
-     "s": [
-      "AVPU-A"
-     ]
-    }
    ]
   },
   {
@@ -3603,15 +5605,6 @@
    "kind": "n2",
    "lines": [
     "Stavy po oběšení, porucha vědomí, AVPU-U dýchá, nebo již při vědomí, komunikuje + další závažný příznak (nekritická dušnost, paréza končetin, psychiatrické přízn.),"
-   ],
-   "chips": [
-    {
-     "c": "SCHOPEN_ŘÍCI_POUZE_VĚT",
-     "t": "Stavy po oběšení, porucha vědomí, AVPU-U dýchá, nebo již při vědomí, komunikuje + další závažný příznak (nekritická dušnost, paréza končetin, psychiatrické přízn.),",
-     "s": [
-      "schopen říci pouze větu"
-     ]
-    }
    ]
   },
   {
@@ -3625,8 +5618,7 @@
    "kind": "n2di",
    "lines": [
     "Porucha vědomí AVPU-P není přítomná další závažná okolnost"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c071",
@@ -3639,8 +5631,7 @@
    "kind": "n3",
    "lines": [
     "Pacient po oběšení, AVPU-V, AVPU-A, není přítomná další závažná okolnost"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c072",
@@ -3653,43 +5644,6 @@
    "kind": "n1",
    "lines": [
     "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá"
-   ],
-   "chips": [
-    {
-     "c": "AVPU-A",
-     "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
-     "s": [
-      "AVPU-A"
-     ]
-    },
-    {
-     "c": "AVPU-V",
-     "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
-     "s": [
-      "AVPU-V"
-     ]
-    },
-    {
-     "c": "AVPU-U",
-     "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
-     "s": [
-      "AVPU-U"
-     ]
-    },
-    {
-     "c": "AVPU-P",
-     "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
-     "s": [
-      "AVPU-P"
-     ]
-    },
-    {
-     "c": "DUŠ",
-     "t": "Kritický stav - poruchy vědomí, nereaguje na bolest ani oslovení, nedýchá normálně nebo dušnost - nemůže mluvit, schopen říci pouze slovo AVPU-U nedýchá",
-     "s": [
-      "Dušnost"
-     ]
-    }
    ]
   },
   {
@@ -3703,8 +5657,7 @@
    "kind": "n2",
    "lines": [
     "Závažný stav - nereaguje na oslovení ani bolest, dýchá normálně, nekritická dušnost, schopen říci pouze větu, AVPU-U dýchá"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c074",
@@ -3717,8 +5670,7 @@
    "kind": "n2di",
    "lines": [
     "Závažný stav - nereaguje na oslovení, ale reaguje na bolest slovní reakcí, AVPU-P, dušnost udrží konverzaci"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c075",
@@ -3731,28 +5683,12 @@
    "kind": "n3",
    "lines": [
     "Nezávažný stav - probuditelný, reaguje na oslovení, bez dušnosti, pravděpodobně v souvislosti s alkoholem, AVPU-V, AVPU-A"
-   ],
-   "chips": [
-    {
-     "c": "ALKOHOL",
-     "t": "Nezávažný stav - probuditelný, reaguje na oslovení, bez dušnosti, pravděpodobně v souvislosti s alkoholem, AVPU-V, AVPU-A",
-     "s": [
-      "Alkohol"
-     ]
-    },
-    {
-     "c": "DROGY",
-     "t": "Nezávažný stav - probuditelný, reaguje na oslovení, bez dušnosti, pravděpodobně v souvislosti s alkoholem, AVPU-V, AVPU-A",
-     "s": [
-      "Drogy"
-     ]
-    }
    ]
   },
   {
    "id": "c076",
    "tile": "dej:mu-matra-722",
-   "klasif": "MU – MATRA 722",
+   "klasif": "MU - MATRA 722",
    "n": 1,
    "cmp": false,
    "dyn": false,
@@ -3760,42 +5696,12 @@
    "kind": "n1",
    "lines": [
     "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin"
-   ],
-   "chips": [
-    {
-     "c": "SUSP._MIMOŘÁDNÁ_UDÁLOS",
-     "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
-     "s": [
-      "SUSP. MIMOŘÁDNÁ UDÁLOST - VYHLAŠ / NEVYHLAŠ MU a podej hlášení z místa na ZOS"
-     ]
-    },
-    {
-     "c": "STŘELNÉ_PORANĚNÍ",
-     "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
-     "s": [
-      "Střelné poranění"
-     ]
-    },
-    {
-     "c": "NAPADENÍ",
-     "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
-     "s": [
-      "Napadení"
-     ]
-    },
-    {
-     "c": "VÝBUCH",
-     "t": "Postižení více jak 15 osob NEBO: 5 a více vyslaných výjezd.skupin",
-     "s": [
-      "Výbuch"
-     ]
-    }
    ]
   },
   {
    "id": "c077",
-   "tile": "dej:vysoce-nebezpecna-nakaza-vnn",
-   "klasif": "Vysoce nebezpečná nákaza (VNN)",
+   "tile": "dej:vnn",
+   "klasif": "VNN",
    "n": 1,
    "cmp": false,
    "dyn": false,
@@ -3803,21 +5709,12 @@
    "kind": "n1",
    "lines": [
     "VNN + kritický stav (por.vědomí, kritická dušnost)"
-   ],
-   "chips": [
-    {
-     "c": "VNN_+_KRITICKÝ_STAV",
-     "t": "VNN + kritický stav (por.vědomí, kritická dušnost)",
-     "s": [
-      "Dušnost"
-     ]
-    }
    ]
   },
   {
    "id": "c078",
-   "tile": "dej:vysoce-nebezpecna-nakaza-vnn",
-   "klasif": "Vysoce nebezpečná nákaza (VNN)",
+   "tile": "dej:vnn",
+   "klasif": "VNN",
    "n": 2,
    "cmp": false,
    "dyn": false,
@@ -3825,21 +5722,12 @@
    "kind": "n2",
    "lines": [
     "VNN + závažný stav (reaguje na oslovení,nekritická dušnost)"
-   ],
-   "chips": [
-    {
-     "c": "VNN_+_ZÁVAŽ_STAV",
-     "t": "VNN + závažný stav (reaguje na oslovení,nekritická dušnost)",
-     "s": [
-      "Dušnost"
-     ]
-    }
    ]
   },
   {
    "id": "c079",
-   "tile": "dej:vysoce-nebezpecna-nakaza-vnn",
-   "klasif": "Vysoce nebezpečná nákaza (VNN)",
+   "tile": "dej:vnn",
+   "klasif": "VNN",
    "n": 3,
    "cmp": false,
    "dyn": false,
@@ -3847,16 +5735,6 @@
    "kind": "n3",
    "lines": [
     "VNN + nezáv.stav (při vědomí, bez dušnosti, stav dobrý)"
-   ],
-   "chips": [
-    {
-     "c": "VNN_+_NEZÁV.STAV",
-     "t": "VNN + nezáv.stav (při vědomí, bez dušnosti, stav dobrý)",
-     "s": [
-      "při vědomí",
-      "Dušnost"
-     ]
-    }
    ]
   },
   {
@@ -3871,18 +5749,6 @@
    "lines": [
     "Nebezpečí časového prodlení",
     "Nesnese odkladu (= akutní)"
-   ],
-   "chips": [
-    {
-     "c": "NEBEZPEČÍ_ČASOVÉHO",
-     "t": "Nebezpečí časového prodlení",
-     "s": []
-    },
-    {
-     "c": "NESNESE_ODKLADU",
-     "t": "Nesnese odkladu (= akutní)",
-     "s": []
-    }
    ]
   },
   {
@@ -3896,13 +5762,6 @@
    "kind": "n2",
    "lines": [
     "Převoz na specializované pracoviště"
-   ],
-   "chips": [
-    {
-     "c": "PŘEVOZ_SPECIALIZOVANÉ",
-     "t": "Převoz na specializované pracoviště",
-     "s": []
-    }
    ]
   },
   {
@@ -3916,13 +5775,6 @@
    "kind": "n3",
    "lines": [
     "Bez doplňujícího popisu v tabulce"
-   ],
-   "chips": [
-    {
-     "c": "PŘEVOZ_N3_RZP",
-     "t": "Bez doplňujícího popisu v tabulce",
-     "s": []
-    }
    ]
   },
   {
@@ -3938,23 +5790,6 @@
     "Bez nebezpečí časového prodlení",
     "Snese odkladu (= plánovaný)",
     "Převoz z nižšího na vyšší pracoviště"
-   ],
-   "chips": [
-    {
-     "c": "NEBEZPEČÍ_ČASOVÉHO_2",
-     "t": "Bez nebezpečí časového prodlení",
-     "s": []
-    },
-    {
-     "c": "SNESE_ODKLADU",
-     "t": "Snese odkladu (= plánovaný)",
-     "s": []
-    },
-    {
-     "c": "PŘEVOZ_NIŽŠÍHO_VYŠŠÍ",
-     "t": "Převoz z nižšího na vyšší pracoviště",
-     "s": []
-    }
    ]
   },
   {
@@ -3968,13 +5803,6 @@
    "kind": "n3",
    "lines": [
     "Převoz z vyššího na nižší pracoviště"
-   ],
-   "chips": [
-    {
-     "c": "PŘEVOZ_VYŠŠÍHO_NIŽŠÍ",
-     "t": "Převoz z vyššího na nižší pracoviště",
-     "s": []
-    }
    ]
   },
   {
@@ -3988,13 +5816,6 @@
    "kind": "n4",
    "lines": [
     "Bez doplňujícího popisu v tabulce"
-   ],
-   "chips": [
-    {
-     "c": "PŘEVOZ_N4_RZP",
-     "t": "Bez doplňujícího popisu v tabulce",
-     "s": []
-    }
    ]
   },
   {
@@ -4008,8 +5829,7 @@
    "kind": "n1",
    "lines": [
     "Požadavek od RZP posádky na vyslání lékaře ke vstřícné jízdě po zahájení transportu posádky - RESUSCITACE /ANAFYLAXE"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c087",
@@ -4022,8 +5842,7 @@
    "kind": "n2",
    "lines": [
     "Požadavek od RZP posádky na vyslání lékaře ke vstřícné jízdě po zahájení transportu posádky - ZHORŠENÍ STAVU"
-   ],
-   "chips": []
+   ]
   },
   {
    "id": "c088",
@@ -4037,71 +5856,6 @@
    "lines": [
     "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
     "NEBO: Jízda RZP mimo zajišťovanou oblast posádkou o jedné posádce RZP na výjezdovém stanovišti"
-   ],
-   "chips": [
-    {
-     "c": "PÁD",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Pád"
-     ]
-    },
-    {
-     "c": "BŘICHO",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Břicho"
-     ]
-    },
-    {
-     "c": "HLAVA",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Hlava"
-     ]
-    },
-    {
-     "c": "ZÁDA",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Záda"
-     ]
-    },
-    {
-     "c": "DOLNÍ_KONČETINA",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Dolní končetina"
-     ]
-    },
-    {
-     "c": "OTEVŘENÉ_RÁNY",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Otevřené rány"
-     ]
-    },
-    {
-     "c": "PREKOLAPS",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Prekolaps"
-     ]
-    },
-    {
-     "c": "OPAKOVANÉ_ZVRACENÍ",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Opakované zvracení"
-     ]
-    },
-    {
-     "c": "VERTIGO",
-     "t": "Není k dispozici žádná další dostupná RZP posádka na témže výjezdovém stanovišti;",
-     "s": [
-      "Vertigo"
-     ]
-    }
    ]
   },
   {
@@ -4115,29 +5869,6 @@
    "kind": "n3",
    "lines": [
     "Posouzení stavu lékařem ZZS JčK v blízkém dosahu základny na žádost PČR, NEBO: dojezd posádky RZP za lékařem ZZS JčK na základnu k posouzení stavu"
-   ],
-   "chips": [
-    {
-     "c": "NA_ŽÁDOST_PČR",
-     "t": "Posouzení stavu lékařem ZZS JčK v blízkém dosahu základny na žádost PČR, NEBO: dojezd posádky RZP za lékařem ZZS JčK na základnu k posouzení stavu",
-     "s": [
-      "Na žádost PČR"
-     ]
-    },
-    {
-     "c": "PČR",
-     "t": "Posouzení stavu lékařem ZZS JčK v blízkém dosahu základny na žádost PČR, NEBO: dojezd posádky RZP za lékařem ZZS JčK na základnu k posouzení stavu",
-     "s": [
-      "PČR"
-     ]
-    },
-    {
-     "c": "SUICIDÁLNÍ_ÚMYSLY",
-     "t": "Posouzení stavu lékařem ZZS JčK v blízkém dosahu základny na žádost PČR, NEBO: dojezd posádky RZP za lékařem ZZS JčK na základnu k posouzení stavu",
-     "s": [
-      "Suicidální úmysly"
-     ]
-    }
    ]
   },
   {
@@ -4153,50 +5884,6 @@
     "Akutní asistence, otevírání bytu, info uvnitř je osoba, nekomunikuje, NEBO: asistence u policejního či hasičského zásahu, např. rozsáhlý požár; NENÍ ZNÁMÁ INFORMACE",
     "O ZDRAVOTNÍM STAVU;",
     "Reakce ze strany ZOS na tísňové zprávy / volání bez možnosti ověřit zdravotní stav (eCALL, SMS, autom.volání)"
-   ],
-   "chips": [
-    {
-     "c": "ASISTENCE_U_ZÁSAHU_HZS",
-     "t": "Akutní asistence, otevírání bytu, info uvnitř je osoba, nekomunikuje, NEBO: asistence u policejního či hasičského zásahu, např. rozsáhlý požár; NENÍ ZNÁMÁ INFORMACE",
-     "s": [
-      "Asistence u zásahu HZS"
-     ]
-    },
-    {
-     "c": "OTEVÍRÁNÍ_BYTU",
-     "t": "Akutní asistence, otevírání bytu, info uvnitř je osoba, nekomunikuje, NEBO: asistence u policejního či hasičského zásahu, např. rozsáhlý požár; NENÍ ZNÁMÁ INFORMACE",
-     "s": [
-      "Otevírání bytu"
-     ]
-    },
-    {
-     "c": "ASISTENCE_U_ZÁSAHU_PČR",
-     "t": "Akutní asistence, otevírání bytu, info uvnitř je osoba, nekomunikuje, NEBO: asistence u policejního či hasičského zásahu, např. rozsáhlý požár; NENÍ ZNÁMÁ INFORMACE",
-     "s": [
-      "Asistence u zásahu PČR"
-     ]
-    },
-    {
-     "c": "ECALL_-_BEZ_MOŽNOSTI_O",
-     "t": "Reakce ze strany ZOS na tísňové zprávy / volání bez možnosti ověřit zdravotní stav (eCALL, SMS, autom.volání)",
-     "s": [
-      "eCALL - bez možnosti ověřit stav"
-     ]
-    },
-    {
-     "c": "ASISTENCE_U_ZÁSAHU_MĚP",
-     "t": "Akutní asistence, otevírání bytu, info uvnitř je osoba, nekomunikuje, NEBO: asistence u policejního či hasičského zásahu, např. rozsáhlý požár; NENÍ ZNÁMÁ INFORMACE",
-     "s": [
-      "Asistence u zásahu MěP"
-     ]
-    },
-    {
-     "c": "AUTOMATICKÉ_VOLÁNÍ_-_B",
-     "t": "Reakce ze strany ZOS na tísňové zprávy / volání bez možnosti ověřit zdravotní stav (eCALL, SMS, autom.volání)",
-     "s": [
-      "Automatické volání - bez možnosti ověřit stav"
-     ]
-    }
    ]
   },
   {
@@ -4210,13 +5897,6 @@
    "kind": "n4",
    "lines": [
     "Technická jízda"
-   ],
-   "chips": [
-    {
-     "c": "TECHNICKÁ_JÍZDA",
-     "t": "Technická jízda",
-     "s": []
-    }
    ]
   }
  ]

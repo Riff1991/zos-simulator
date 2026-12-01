@@ -99,19 +99,15 @@ function kiChipHtml(x, cls) { return `<button type="button" class="ki-chip ${cls
 function kiRenderChips() {
   const e = $('ki-chips'); if (!e) return;
   const u = kInst(); let h = '';
-  const KIND_CLS = { n1: 'c-red', n2: 'c-blue', n2di: 'c-mag', n3: 'c-green', n4: 'c-n4' };
+  const COL_CLS = { red: 'c-red', blue: 'c-blue', mag: 'c-mag', green: 'c-green', teal: 'c-teal', orange: 'c-orange', olive: 'c-olive', yellow: 'u-yel', gray: 'u-gray' };
   h += CT_CIHLY.UNIVERSAL.map(x => (x.cls === 'u-empty' ? `<span class="ki-chip u-empty">${x.c}</span>` : kiChipHtml(x, x.cls))).join('');
-  if (kf.klasif) {
-    const d = u.chipsFor(kf.klasif);
-    for (const g of d.groups) h += g.chips.map(x => kiChipHtml(x, KIND_CLS[g.kind])).join('');
-    h += d.gray.map((c, i) => kiChipHtml({ id: 'g:' + kf.klasif + ':' + c, c, t: c }, 'u-gray')).join('');
-  }
+  if (kf.klasif) h += u.chipsFor(kf.klasif).tiles.map(x => kiChipHtml(x, COL_CLS[x.col])).join('');
   e.innerHTML = h;
   kiSelText();
 }
 function kiSelText() {
   const e = $('ki-seltxt'); if (!e) return; const u = kInst();
-  e.innerHTML = [...kf.sel].map(id => { const x = u.chip(id); return x ? `<span class="ki-st ${x.kind}">${kiTxt(x.t)}</span>` : ''; }).join('');
+  e.innerHTML = [...kf.sel].map(id => { const x = u.chip(id); return x && (x.kind || x.doctor) ? `<span class="ki-st ${x.kind || 'doc'}">${kiTxt(x.t)}</span>` : ''; }).join('');
 }
 // označené cihly se dělí: do Upřesnění jdou příznaky ze skutečného katalogu (AVPU-A, při vědomí, Poúrazová zmatenost, Hlava, Horní končetina, Otevřené rány …),
 // cihla bez příznaku v katalogu (+PČR, +HZS, DR_NA_ŽÁDOST, TRANSPORT_PAC, SpO2_<74% …) jde jen jako štítek #… do Poznámky
@@ -119,7 +115,6 @@ const kiCodes = () => {
   const u = kInst(), sym = [], note = [], add = (arr, v) => { if (v && !arr.includes(v)) arr.push(v); };
   for (const id of kf.sel) {
     if (id.startsWith('u:')) { const x = CT_CIHLY.UNIVERSAL[Number(id.slice(2))]; if (!x || x.cls === 'u-empty') continue; const sy = CT_CIHLY.UNIV_SYM[x.c]; if (sy) add(sym, sy); else add(note, x.c.replace(/^\+ /, '+')); }
-    else if (id.startsWith('g:')) { const code = id.split(':').slice(2).join(':'), sy = u.graySym(code); if (sy) add(sym, sy); else add(note, code); }
     else { const x = u.chip(id); if (!x) continue; if (x.s && x.s.length) x.s.forEach(v => add(sym, v)); else add(note, x.c); }
   }
   for (const l of kf.lok) add(sym, l);
@@ -284,7 +279,7 @@ function kiAct(a, el) {
     case 'ct-ki-jiny': toast('Předání jinému operátorovi není v cvičení k dispozici.', ''); break;
     case 'ct-ki-sek': toast('Sekundární převoz se z příjmu hovoru nezakládá.', ''); break;
     case 'ct-ki-tisk': toast('Tisk není v cvičení k dispozici.', ''); break;
-    case 'ct-ki-mu': toast('Mimořádná událost: vyber klasifikaci „MU – MATRA 722“ nebo cihlu SUSP_MU.', ''); break;
+    case 'ct-ki-mu': toast('Mimořádná událost: vyber klasifikaci „MU - MATRA 722“ nebo cihlu SUSP_MU.', ''); break;
     case 'ct-ki-sluc': { const m = $('ki-merge'); m.hidden = !m.hidden; break; }
     case 'ct-ki-end': kiEnd(d.why); break;
   }
