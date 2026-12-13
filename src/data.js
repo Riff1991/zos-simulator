@@ -42,7 +42,7 @@ const ZOS_DATA = {
     { id: 'lhenice', oblast: 'PT', name: 'Lhenice', short: 'Lhenice', lat: 48.99077189376434, lon: 14.148132311860344, day: { rzp: 1, rv: 0 }, night: { rzp: 1, rv: 0 } },
 
     { id: 'st', oblast: 'ST', name: 'Strakonice', short: 'ST', lat: 49.2614, lon: 13.9022, day: { rzp: 3, rv: 1 }, night: { rzp: 2, rv: 1 } },
-    { id: 'blatna', oblast: 'ST', name: 'Blatná', short: 'Blatná', lat: 49.4247, lon: 13.8844, day: { rzp: 1, rv: 0 }, night: { rzp: 1, rv: 0 }, flexRlp: true },
+    { id: 'blatna', oblast: 'ST', name: 'Blatná', short: 'Blatná', lat: 49.429877, lon: 13.872060, day: { rzp: 1, rv: 0 }, night: { rzp: 1, rv: 0 }, flexRlp: true },
     { id: 'vodnany', oblast: 'ST', name: 'Vodňany', short: 'Vodňany', lat: 49.14646, lon: 14.1767, day: { rzp: 1, rv: 0 }, night: { rzp: 1, rv: 0 }, zzum: true, zzumConfirmed: false },
 
     { id: 'pi', oblast: 'PI', name: 'Písek', short: 'PI', lat: 49.3088, lon: 14.1475, day: { rzp: 3, rv: 1 }, night: { rzp: 2, rv: 1 } },

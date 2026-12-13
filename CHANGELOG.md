@@ -8,6 +8,13 @@ Formát: nejnovější verze nahoře. Každá verze má balíček pro Mac v sekc
 
 ---
 
+## v0.41.1 – 2026-12-13
+- **Tlačítka jdou kliknout i při zrychleném čase.** Panel se už nepřekreslí pod stisknutým tlačítkem (projevovalo se hlavně u „Řešit MU (401)“).
+- **Cizí LZS:** když soused souhlasí a vrtulník zrovna nejde vyslat, souhlas neplatí jen na chvíli – dlaždice zůstane „souhlasí“ a ukáže se důvod. Pokud k případu už LZS letí, o další se nežádá. Po přesměrování vrtulníku jinam jde k původnímu případu poslat náhradní.
+- **Blatná:** základna přesunuta na nové souřadnice (49.429877, 13.872060).
+
+---
+
 ## v0.41.0 – 2026-12-01
 - **Dlaždice všech klasifikací přesně podle skutečné obrazovky:** 33 klasifikací se stejnými kódy, barvami a pořadím (dosud jen Dušnost, Arytmie, Křečové stavy a částečně Trauma a Dopravní nehoda). Přibyla klasifikace Ostatní; názvy jsou jako v systému (Baby box, VNN, MU - MATRA 722, Zvracení/průjem). Ostatní, Technická jízda a VNN mají jen univerzální cihly.
 - **Opravená doporučení naléhavosti:** AVPU-A u Intoxikace, Poruchy vědomí, Oběšení a Tonutí už nedoporučí N1 (je zelená, AVPU-P růžová); CHRČÍ a POUŽITÍ_AED u Poruchy vědomí jsou červené.

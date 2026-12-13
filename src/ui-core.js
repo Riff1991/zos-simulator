@@ -100,7 +100,13 @@ let vb = { x: 30, y: 30, w: 970, h: 940 };
 let lastT = performance.now(), seenLog = 0, saveAt = 0, modalOpen = false, audio = null, sugOpen = true;
 const okresCache = {};
 
-function setHTML(el, h) { if (el._h !== h) { el.innerHTML = h; el._h = h; } }
+// Dokud hráč drží stisknuté tlačítko, panel pod ním se nepřekresluje – při zrychleném čase se jinak prvek vymění
+// mezi stiskem a puštěním a klik se ztratí. Překreslí se hned při dalším kroku po puštění.
+let pressed = null;
+document.addEventListener('pointerdown', ev => { pressed = ev.target.closest('button, a, input, select, summary, label, [data-act]'); }, true);
+for (const type of ['pointerup', 'pointercancel', 'dragend']) document.addEventListener(type, () => setTimeout(() => { pressed = null; }, 0), true);
+window.addEventListener('blur', () => { pressed = null; });
+function setHTML(el, h) { if (el._h !== h && !(pressed && el.contains(pressed))) { el.innerHTML = h; el._h = h; } }
 function pad(n) { return String(n).padStart(2, '0'); }
 function clockAt(t) {
   const sec = Math.floor((sim.s.startHour * 3600 + t) % 86400);

@@ -13,6 +13,7 @@ class SimNeighbors {
     if (c.nbBusyUntil && t < c.nbBusyUntil) return { ok: false, msg: `${c.name} před chvílí odmítla; zkus jiného souseda nebo později.` };
     if (c.state !== 'off' || c.supportRequested) return { ok: false, msg: `${c.name} už není k dispozici.` };
     if (c.externalLzs) {
+      if (cs.lzsActive && !cs.mu) return { ok: false, msg: 'K případu už byla vyslána LZS.' };
       if (this._ownLzsFlyable()) return { ok: false, msg: 'Vlastní LZS je dostupná.' };
       if (c.externalDayOnly && !this._isLzsDay()) return { ok: false, msg: `${c.name} je v simulaci dostupná jen v denní době.` };
     } else {
@@ -43,7 +44,8 @@ class SimNeighbors {
       this.L('alert', `${nb.sign}: souhlasí – ${c.name} k ${cs.num}.`, cs.id, c.id);
       if (c.externalLzs) { // žádost a vyslání jsou jeden krok
         const r = this.assign(cs.id, c.id);
-        if (!r.ok) { this.L('warn', `${c.name}: ${r.msg || 'vyslání se nepodařilo'}`, cs.id, c.id); this._nbRelease(c); }
+        // souhlas souseda platí dál, i když vyslání teď nejde: dlaždice zůstane „souhlasí“ a dispečer vidí důvod
+        if (!r.ok) this.L('warn', `${c.name}: souhlasí, ale vyslat teď nejde – ${r.msg || 'vyslání se nepodařilo'}`, cs.id, c.id);
       } else this.L('req', `${cs.num}: ${c.name} čeká na vyslání – vyber ji v nabídce posádek nebo přetáhni dlaždici znovu na případ.`, cs.id, c.id);
     } else {
       const reasons = c.externalLzs ? ['LZS je na jiném letu', 'vrtulník je v technické přípravě', 'posádka je mimo dosah počasí'] : ['nemáme volnou posádku', 'posádka je na výjezdu', 'posádka je na převozu'];
@@ -294,6 +296,8 @@ class SimNeighbors {
     if (old) {
       old.crews = old.crews.filter(x => x !== c.id);
       if (c.caseRole !== 'heli-transfer' && old.initialDispatchRequired && !old.crews.some(id => { const k = this.crewOf(id); return k && k.type === c.type && k.caseRole !== 'heli-transfer'; })) old.initialDispatchSent = old.initialDispatchSent.filter(x => x !== c.type);
+      // vrtulník přesměrovaný jinam k původnímu případu neletí – jinak by k němu už nešlo poslat žádný další
+      if (c.type === 'LZS' && !old.crews.some(id => { const k = this.crewOf(id); return k && k.type === 'LZS'; })) { old.lzsActive = false; old.lzsState = 'přesměrována'; old.lzsTransferRequired = false; old.lzsPatientToHospital = false; old.lzsLandedAt = null; old.lzsReadyAt = null; }
       old.pen += pen; s.agg.diversions++;
       const a = old.asg.find(x => x.crewId === c.id && !x.diverted); if (a) a.diverted = true;
       if (!this._busyCrews(old).length) { old.status = old.arrived ? 'active' : 'waiting'; old.waitSince = s.t; old.escAt = s.t + 1500; if (old.firstAssign != null && !old.arrived) { old.firstAssign = null; } }
